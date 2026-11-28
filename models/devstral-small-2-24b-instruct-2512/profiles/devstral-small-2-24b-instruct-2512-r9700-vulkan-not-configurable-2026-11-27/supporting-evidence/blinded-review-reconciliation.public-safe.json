@@ -1,0 +1,28 @@
+{
+  "kind": "post-finalization-independent-scientific-verification",
+  "original_record_sha256": "4e3715b1b5f508ab13b639923a6e916f7bca2a0760b3a77d12e9410a4d017384",
+  "transformation": "Only the local filesystem path of the pinned fixture is replaced by a non-path description. Every hash, binding, review identity, qualification statement, limitation statement and preserved-field value is retained verbatim; the original acceptance status field is retained unmodified even though the owner explicitly accepted this reconciliation on 2026-11-28.",
+  "acceptance_note": "The owner explicitly accepted this reconciliation, with its disclosed limitation, in the direct decision delivered 2026-11-28T12:58:44Z (private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2). It remains external post-finalization verification, not an imported second framework review.",
+  "campaign": "devstral-r9700-vulkan-native-2026-11-27",
+  "section": "baseline",
+  "section_manifest_sha256": "cadbcefe4b353d6554e65b4e67dfb1358965f2d7510834f1a928a9e0e025f63e",
+  "original_packet_sha256": "689aa405a98ddeb9f4097b4261f9bb1af0717075de932525c7833416c81bb2e3",
+  "original_review_id": "878fca192abc6175eee3d1c3f0e822c9b4902fc3f24d9d23ef420d27056de9d6",
+  "original_delivery_sha256": "91acfcea16973e0be3098856a683215de60cdb34ad1339f0faf15bbab4e7cf2f",
+  "original_response_sha256": "a729285a54f0e5ffc7b57ac07fbf79cd34864d684eb2211cf616cfa4165ee4c7",
+  "original_finding": "The primary blinded review explicitly observed that frozen Family A gate definitions were absent from its delivery but assigned PASS. The original review and finalized section remain unchanged.",
+  "reconciliation": "The independent fixture-complete PASS supports the original PASS. This is external post-finalization verification, not a review imported into the sealed section; the original packet hash does not cover the added gates. The owner must review this record and its digest before any acceptance or publication.",
+  "acceptance": "PENDING_HUMAN_REVIEW",
+  "supplement": {
+    "delivery_sha256": "b105dff95663ee4041753c3b6554bee2fa9fe7c5ab3c62b4c02094e6ef30e41c",
+    "response_sha256": "f0f40b2a1da3eca5108ff23e94b80030ea2d816bd3278a159b8e9f0db4f549dd",
+    "pinned_fixture": "Frozen WELP Family A fixture 'fixtures/useful_context/family-a.json' of the canonical WELP framework source; the fixture bytes are pinned by the hash below and are not republished here.",
+    "pinned_fixture_sha256": "23839a30cf605ed51a0b23776fc899abd2b63f936b1693646bc5e8df29e3f5a4",
+    "reviewer": "batch04-blinded-evaluator-04",
+    "independence": "Separate OMP worker BlindRubric04 received only the anonymous supplemental delivery and assignment instructions; no campaign or model identity or prior judgment was disclosed in its task.",
+    "qualification_fixture_sha256": "e3381f63e48ec60701d606afd368ffa9c6b3744af0b7ee15790ef518e27b0b91",
+    "qualification_check": "All eleven expected dispositions and exact visible-answer quotations passed welp_next.review.validate_reviewer; supplemental packet identity and quotations also passed _verdict.",
+    "disposition": "PASS",
+    "response_revision": "The first response quoted prompt rather than visible-answer text in TQ10; it is preserved as response-initial.json. An independent scientific reviewer then found the TQ09 rationale misstated the truncation point; the prior response is preserved as response-before-tq09.json. The blinded evaluator corrected both without changing dispositions, and the current response passed framework qualification validation."
+  }
+}
