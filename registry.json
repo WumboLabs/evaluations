@@ -6682,7 +6682,7 @@
       },
       "body_source": {
         "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
-        "sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+        "sha256": "2e1616bf2ddc6c7b10601b89e3daad182b971e4c59c02d1b6c1e6c54cd4b6192",
         "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
       },
       "publication_state": "published",
@@ -6691,9 +6691,10 @@
         "campaign": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
         "published_date": "2026-11-28",
         "report_role": "Public-safe derivative; original local scientific evidence governs",
-        "published_report_sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+        "published_report_sha256": "2e1616bf2ddc6c7b10601b89e3daad182b971e4c59c02d1b6c1e6c54cd4b6192",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      }
+      },
+      "_pending_evidence_commit": true
     },
     {
       "slug": "eval-nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
@@ -6730,7 +6731,7 @@
       },
       "body_source": {
         "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md",
-        "sha256": "cfaaede336ed4ad46647ed7e716ec90fd3dbfc659174da590f283c621031574f",
+        "sha256": "f998125a66ff2037ee0491cc20cce05aee24a2332d4b80fae9aeac405cd4a044",
         "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
       },
       "publication_state": "published",
@@ -6739,9 +6740,10 @@
         "campaign": "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
         "published_date": "2026-11-28",
         "report_role": "Public-safe derivative; original local scientific evidence governs",
-        "published_report_sha256": "cfaaede336ed4ad46647ed7e716ec90fd3dbfc659174da590f283c621031574f",
+        "published_report_sha256": "f998125a66ff2037ee0491cc20cce05aee24a2332d4b80fae9aeac405cd4a044",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      }
+      },
+      "_pending_evidence_commit": true
     },
     {
       "slug": "eval-devstral-r9700-vulkan-native-2026-11-27",
@@ -6782,7 +6784,7 @@
       },
       "body_source": {
         "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
-        "sha256": "e1201f55385b7822c277af0d0b3e48d0e4d19552e8f61f025ed5c12df7d374fe",
+        "sha256": "c356473153935fb388b577f9cf1c38c099806973b8e04c86eb57f4fce942d475",
         "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
       },
       "publication_state": "published",
@@ -6791,9 +6793,10 @@
         "campaign": "devstral-r9700-vulkan-native-2026-11-27",
         "published_date": "2026-11-28",
         "report_role": "Public-safe derivative; original local scientific evidence governs",
-        "published_report_sha256": "e1201f55385b7822c277af0d0b3e48d0e4d19552e8f61f025ed5c12df7d374fe",
+        "published_report_sha256": "c356473153935fb388b577f9cf1c38c099806973b8e04c86eb57f4fce942d475",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      }
+      },
+      "_pending_evidence_commit": true
     },
     {
       "slug": "eval-nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
@@ -6834,7 +6837,7 @@
       },
       "body_source": {
         "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
-        "sha256": "826299d56aa8433e28bf33e29c12312858db7649d5e813e4bf589542bcdcc7cd",
+        "sha256": "b4e2312ce91cc17aad6ad03db5706576e2704f48ae3b1500f15b5449bbea06c9",
         "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
       },
       "publication_state": "published",
@@ -6843,9 +6846,10 @@
         "campaign": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
         "published_date": "2026-11-28",
         "report_role": "Public-safe derivative; original local scientific evidence governs",
-        "published_report_sha256": "826299d56aa8433e28bf33e29c12312858db7649d5e813e4bf589542bcdcc7cd",
+        "published_report_sha256": "b4e2312ce91cc17aad6ad03db5706576e2704f48ae3b1500f15b5449bbea06c9",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      }
+      },
+      "_pending_evidence_commit": true
     },
     {
       "slug": "eval-gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
@@ -6886,7 +6890,7 @@
       },
       "body_source": {
         "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
-        "sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+        "sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
         "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
       },
       "publication_state": "published",
@@ -6895,9 +6899,10 @@
         "campaign": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
         "published_date": "2026-11-28",
         "report_role": "Public-safe derivative; original local scientific evidence governs",
-        "published_report_sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+        "published_report_sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      }
+      },
+      "_pending_evidence_commit": true
     }
   ],
   "shared_events": [
