@@ -1104,17 +1104,19 @@
         "performance": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
         "capabilities": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
         "serving-profile": null,
-        "specialized": null,
+        "specialized": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
         "practical-use": null,
         "context": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
         "reliability": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
-          "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17"
+          "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17",
+          "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27"
         ],
         "event_ids": [
-          "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17"
+          "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
+          "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27"
         ]
       },
       "context_summary": "Six controlled Family A checks passed; both Multi-Document checks failed on source attribution. The 16,384-token configured capacity is not a validated useful-context default."
@@ -1134,17 +1136,19 @@
         "performance": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
         "capabilities": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
         "serving-profile": null,
-        "specialized": null,
+        "specialized": "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
         "practical-use": null,
         "context": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
         "reliability": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
-          "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17"
+          "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17",
+          "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27"
         ],
         "event_ids": [
-          "nanbeige42-3b-rtx5070-cuda-on-2026-11-17"
+          "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
+          "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27"
         ]
       },
       "context_summary": "Six bounded Practical Context checks passed, one failed and one was budget-limited. The 16,384-token configured capacity is not a validated useful-context default."
@@ -1178,6 +1182,96 @@
         ]
       },
       "context_summary": "Both 3K controlled checks and both Multi-Document checks passed; all four 4K/8K controlled checks were budget-limited. The 16,384-token configured capacity is not a validated useful-context default."
+    },
+    {
+      "model_id": "devstral-small-2-24b-instruct-2512",
+      "display_name": "Devstral Small 2 24B",
+      "vendor": "Mistral AI",
+      "weight": 34,
+      "website_slug": "devstral-small-2-24b-instruct-2512",
+      "website_url": "https://wumbolabs.dev/evaluations/devstral-small-2-24b-instruct-2512/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "devstral-r9700-vulkan-native-2026-11-27",
+        "capabilities": "devstral-r9700-vulkan-native-2026-11-27",
+        "serving-profile": null,
+        "specialized": "devstral-r9700-vulkan-native-2026-11-27",
+        "practical-use": null,
+        "context": "devstral-r9700-vulkan-native-2026-11-27",
+        "reliability": "devstral-r9700-vulkan-native-2026-11-27",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27"
+        ],
+        "event_ids": [
+          "devstral-r9700-vulkan-native-2026-11-27"
+        ]
+      },
+      "context_summary": "All six controlled Family A context checks passed; both Multi-Document checks failed. The 16,384-token configured capacity is not a validated useful-context default."
+    },
+    {
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "display_name": "Nemotron 3.5 Bolt E4B",
+      "vendor": "NVIDIA",
+      "weight": 35,
+      "website_slug": "nemotron-35-bolt-e4b",
+      "website_url": "https://wumbolabs.dev/evaluations/nemotron-35-bolt-e4b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "capabilities": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "serving-profile": null,
+        "specialized": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "practical-use": null,
+        "context": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "reliability": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+        ],
+        "event_ids": [
+          "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+        ]
+      },
+      "context_summary": "All six controlled Family A context checks and both Multi-Document checks passed. The 16,384-token configured capacity is not a validated useful-context default."
+    },
+    {
+      "model_id": "gemma-4-31b-it",
+      "display_name": "Gemma 4 31B IT",
+      "vendor": "Google",
+      "weight": 36,
+      "website_slug": "gemma-4-31b-it",
+      "website_url": "https://wumbolabs.dev/evaluations/gemma-4-31b-it/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+        "capabilities": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+        "serving-profile": null,
+        "specialized": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+        "practical-use": null,
+        "context": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+        "reliability": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
+        ],
+        "event_ids": [
+          "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
+        ]
+      },
+      "context_summary": "All six controlled Family A context checks passed; both Multi-Document checks failed. The 16,384-token configured capacity is not a validated useful-context default."
     }
   ],
   "profiles": [
@@ -2627,6 +2721,126 @@
         "kind": "native",
         "published_date": "2026-11-18",
         "note": "Native tested profile for the accepted event; original profile revision 3150011b557095fe496cb98af82c7b049c101074aee762fe47016506d037e927."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen3-coder-30b-a3b-instruct",
+      "model_display_name": "Qwen3-Coder-30B-A3B-Instruct",
+      "profile_id": "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP, native non-thinking",
+      "runtime_family": "llama.cpp (HIP)",
+      "runtime_version": "b11311-f7b384c1e5c5b2c5b321a4a7cefea04b15b54cb7",
+      "artifact": "ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF; revision ef85c7f175f00be8af4e1de0c14e59ce7e5d0db3; GGUF Q4_K_M; sha256 f6050b4da22869aa3fb9d94bb3314e9fc5a027d4741c1f97761c387d6b2b2335",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / HIP",
+      "deployment_topology": "llama.cpp, HIP, AMD Radeon AI PRO R9700, native non-thinking; configured 16384 tokens, not validation at full capacity. No serving recommendation assigned.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/qwen3-coder-30b-a3b-instruct/profiles/qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27",
+      "event_ids": [
+        "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-28",
+        "note": "Native tested profile for the accepted event; original profile revision ae81e97569c656645872679bcd29e923aeb3d4a55166b397c067efe38b157201."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nanbeige4.2-3b",
+      "model_display_name": "Nanbeige4.2-3B",
+      "profile_id": "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27",
+      "profile_display_name": "Q8_0: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, native reasoning ON with preserved thinking and XML tools",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b11827-970b51ce7c9ba5fff0726c5e9994f1c2f0e4eedc",
+      "artifact": "bartowski/Nanbeige_Nanbeige4.2-3B-GGUF; revision 17562eefe9752007209148d5f7a6e275fc8d8077; GGUF Q8_0; sha256 837ba713ef3a3b5c9aee82e5dcba07600ea7db36ae392419f982b3bfaec04ef2",
+      "artifact_precision": "Q8_0",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "llama.cpp, CUDA, NVIDIA GeForce RTX 5070, native reasoning ON with preserved thinking and XML tools; configured 16384 tokens, not validation at full capacity. No serving recommendation assigned.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nanbeige4.2-3b/profiles/nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27",
+      "event_ids": [
+        "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-28",
+        "note": "Native tested profile for the accepted event; original profile revision bb68134687d9d49b2e31f3e89f107b36a95a987d3639f950dbbfb33da2f558d9."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "devstral-small-2-24b-instruct-2512",
+      "model_display_name": "Devstral Small 2 24B",
+      "profile_id": "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, native non-configurable (FlashAttention off, artifact-embedded chat template)",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF; revision 027695770ae1de77c2f6fb19f8e1ba9d65fcd15d; GGUF Q4_K_M; sha256 bfd11c8679c6b81eb43763505465d7dcfa72e460ab1c220ecc235a3efadd7f7f",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "llama.cpp, Vulkan, AMD Radeon AI PRO R9700, FlashAttention off, artifact-embedded chat template (differs from the current publisher-source template); configured 16384 tokens, not validation at full capacity. No serving recommendation assigned.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/devstral-small-2-24b-instruct-2512/profiles/devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27",
+      "event_ids": [
+        "devstral-r9700-vulkan-native-2026-11-27"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-28",
+        "note": "Native tested profile for the accepted event; original profile revision f34dc65c9f88202c071f14281591d4bee9f0dde74d52a9fbc85ad250480924ed."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "model_display_name": "Nemotron 3.5 Bolt E4B",
+      "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+      "profile_display_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB; revision 1db54d5b12533ff1bcaa8e42cf4c667988a1f1be; GGUF Q4_K_M; sha256 c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "llama.cpp, CUDA, NVIDIA GeForce RTX 5070, reasoning OFF (thinking disabled); configured 16384 tokens, not validation at full capacity. No serving recommendation assigned.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemotron-3.5-bolt-e4b/profiles/nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+      "event_ids": [
+        "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-28",
+        "note": "Native tested profile for the accepted event; original profile revision 507bcb2adea1f7a9040292901bd9a3857105929e03841f1de7e62b502950adb7."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "gemma-4-31b-it",
+      "model_display_name": "Gemma 4 31B IT",
+      "profile_id": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+      "profile_display_name": "Q5_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, reasoning OFF (thinking disabled), FlashAttention on (model-specific)",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "bartowski/google_gemma-4-31B-it-GGUF; revision 619aca7589c72be65dd968de8602ad23d68b5c14; GGUF Q5_K_M; sha256 9f6882d4780880c96f2292c7daf5d5f18fa7e3678cecc47fc22649e93ce6f693",
+      "artifact_precision": "Q5_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "llama.cpp, Vulkan, AMD Radeon AI PRO R9700, reasoning OFF (thinking disabled), FlashAttention on as a model-specific qualified deployment; configured 16384 tokens, not validation at full capacity. No serving recommendation assigned.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/gemma-4-31b-it/profiles/gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+      "event_ids": [
+        "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-28",
+        "note": "Native tested profile for the accepted event; original profile revision a93702f29e52b6893d74743d337e4f9149eb4126e3f2b27845c760d16acb18b4."
       }
     }
   ],
@@ -6432,6 +6646,258 @@
         "published_report_sha256": "7c2d8e3dbb5a9b7ecd359e9b53ccd8c5b362f07d9a8e3a3415b181f2e4edebd1",
         "note": "Direct owner scientific acceptance 2026-11-18 UTC with private decision-source SHA-256 891b97683f05246b5c8321af0cb0b1e02ebe1218549229cda04f5abf835dbd3c. All accepted outcomes retained; Advanced Tool Use is limited to the frozen simulator."
       }
+    },
+    {
+      "slug": "eval-qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+      "event_id": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen3-Coder-30B-A3B-Instruct: corrective Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED corrective coding-advanced/2; historical /1 deferral unchanged",
+      "event_date": "2026-11-27",
+      "record_date": "2026-11-27",
+      "model_id": "qwen3-coder-30b-a3b-instruct",
+      "profile_id": "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP, native non-thinking",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / HIP",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "specialized"
+      ],
+      "headline": "Corrective Advanced Coding: 3/3 PASS (coding-advanced/2). Historical Advanced Coding deferral unchanged.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "hand-authored",
+      "event_path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/website-publication.json",
+        "sha256": "985952d7b85ee08620d55e4c73d7cdf32cc75c84412cc4b4a25f03e749a1cda1",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "body_source": {
+        "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
+        "sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+        "published_date": "2026-11-28",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+        "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+      }
+    },
+    {
+      "slug": "eval-nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
+      "event_id": "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
+      "event_type": "welp-recharacterization",
+      "event_title": "Nanbeige4.2-3B: corrective Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED corrective coding-advanced/2; historical /1 deferral unchanged",
+      "event_date": "2026-11-27",
+      "record_date": "2026-11-27",
+      "model_id": "nanbeige4.2-3b",
+      "profile_id": "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27",
+      "profile_name": "Q8_0: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, native reasoning ON with preserved thinking and XML tools",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "specialized"
+      ],
+      "headline": "Corrective Advanced Coding: 3/3 PASS (coding-advanced/2). Historical Advanced Coding deferral unchanged.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "hand-authored",
+      "event_path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md"
+      },
+      "source": {
+        "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/website-publication.json",
+        "sha256": "30e5dc7561e374944f9c875e375d8715c455eef2d405fbf822d255d55f0bff87",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "body_source": {
+        "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md",
+        "sha256": "cfaaede336ed4ad46647ed7e716ec90fd3dbfc659174da590f283c621031574f",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
+        "published_date": "2026-11-28",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "cfaaede336ed4ad46647ed7e716ec90fd3dbfc659174da590f283c621031574f",
+        "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+      }
+    },
+    {
+      "slug": "eval-devstral-r9700-vulkan-native-2026-11-27",
+      "event_id": "devstral-r9700-vulkan-native-2026-11-27",
+      "event_type": "welp-recharacterization",
+      "event_title": "Devstral Small 2 24B: Model/Core and corrective Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED baseline and corrective Advanced Coding; blinded-review reconciliation disclosed",
+      "event_date": "2026-11-27",
+      "record_date": "2026-11-27",
+      "model_id": "devstral-small-2-24b-instruct-2512",
+      "profile_id": "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, native non-configurable (FlashAttention off, artifact-embedded chat template)",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 61 identities; 42 PASS, 19 FAIL. Advanced Coding: 3/3 PASS (corrective coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "hand-authored",
+      "event_path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md"
+      },
+      "source": {
+        "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/website-publication.json",
+        "sha256": "d7e23623cb139f5a323891c1908505686cb0c8d30beacb2cefaa2fc028125c5d",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "body_source": {
+        "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
+        "sha256": "e1201f55385b7822c277af0d0b3e48d0e4d19552e8f61f025ed5c12df7d374fe",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "devstral-r9700-vulkan-native-2026-11-27",
+        "published_date": "2026-11-28",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "e1201f55385b7822c277af0d0b3e48d0e4d19552e8f61f025ed5c12df7d374fe",
+        "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+      }
+    },
+    {
+      "slug": "eval-nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+      "event_id": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+      "event_type": "welp-recharacterization",
+      "event_title": "Nemotron 3.5 Bolt E4B: Model/Core and Advanced Tool Use",
+      "event_kicker": "HUMAN_ACCEPTED baseline and Advanced Tool Use; frozen-simulator specialist result",
+      "event_date": "2026-11-27",
+      "record_date": "2026-11-27",
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+      "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 CUDA, reasoning OFF (thinking disabled)",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 61 identities; 48 PASS, 13 FAIL. Advanced Tool Use: 3/3 PASS (frozen simulator).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "hand-authored",
+      "event_path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md"
+      },
+      "source": {
+        "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/website-publication.json",
+        "sha256": "f886e8a081876dd57c12744c8e20300f7a36d2b78b6f221ef3810b8636cc5d1c",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "body_source": {
+        "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
+        "sha256": "826299d56aa8433e28bf33e29c12312858db7649d5e813e4bf589542bcdcc7cd",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "published_date": "2026-11-28",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "826299d56aa8433e28bf33e29c12312858db7649d5e813e4bf589542bcdcc7cd",
+        "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+      }
+    },
+    {
+      "slug": "eval-gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+      "event_id": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+      "event_type": "welp-recharacterization",
+      "event_title": "Gemma 4 31B IT: Model/Core and corrective Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED baseline and corrective Advanced Coding; model-specific Vulkan FlashAttention-on deployment",
+      "event_date": "2026-11-27",
+      "record_date": "2026-11-27",
+      "model_id": "gemma-4-31b-it",
+      "profile_id": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+      "profile_name": "Q5_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, reasoning OFF (thinking disabled), FlashAttention on (model-specific)",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 61 identities; 49 PASS, 12 FAIL. Advanced Coding: 3/3 PASS (corrective coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "hand-authored",
+      "event_path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md"
+      },
+      "source": {
+        "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/website-publication.json",
+        "sha256": "65ac9fff712b6b4d87426c784fbb464ba57ffb6b9af9064f335f663a1a931bb5",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "body_source": {
+        "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
+        "sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+      },
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+        "published_date": "2026-11-28",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+        "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+      }
     }
   ],
   "shared_events": [
@@ -7417,6 +7883,11 @@
     "occamy10-r9700-hip-on-2026-11-17",
     "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
     "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
-    "muse-glimmer-30b-r9700-hip-high-2026-11-17"
+    "muse-glimmer-30b-r9700-hip-high-2026-11-17",
+    "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+    "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
+    "devstral-r9700-vulkan-native-2026-11-27",
+    "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
   ]
 }

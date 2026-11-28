@@ -13,17 +13,19 @@
     "performance": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
     "capabilities": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
     "serving-profile": null,
-    "specialized": null,
+    "specialized": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
     "practical-use": null,
     "context": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
     "reliability": "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
     "recommended_profile_id": null,
     "classification": null,
     "profile_ids": [
-      "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17"
+      "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-17",
+      "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27"
     ],
     "event_ids": [
-      "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17"
+      "qwen3-coder-30b-a3b-instruct-r9700-hip-native-2026-11-17",
+      "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27"
     ]
   },
   "context_summary": "Six controlled Family A checks passed; both Multi-Document checks failed on source attribution. The 16,384-token configured capacity is not a validated useful-context default."

@@ -1,0 +1,52 @@
+{
+  "slug": "eval-devstral-r9700-vulkan-native-2026-11-27",
+  "event_id": "devstral-r9700-vulkan-native-2026-11-27",
+  "event_type": "welp-recharacterization",
+  "event_title": "Devstral Small 2 24B: Model/Core and corrective Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED baseline and corrective Advanced Coding; blinded-review reconciliation disclosed",
+  "event_date": "2026-11-27",
+  "record_date": "2026-11-27",
+  "model_id": "devstral-small-2-24b-instruct-2512",
+  "profile_id": "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, native non-configurable (FlashAttention off, artifact-embedded chat template)",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 61 identities; 42 PASS, 19 FAIL. Advanced Coding: 3/3 PASS (corrective coding-advanced/2).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "hand-authored",
+  "event_path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+    "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md"
+  },
+  "source": {
+    "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/website-publication.json",
+    "sha256": "d7e23623cb139f5a323891c1908505686cb0c8d30beacb2cefaa2fc028125c5d",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+  },
+  "body_source": {
+    "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
+    "sha256": "e1201f55385b7822c277af0d0b3e48d0e4d19552e8f61f025ed5c12df7d374fe",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+  },
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "devstral-r9700-vulkan-native-2026-11-27",
+    "published_date": "2026-11-28",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "e1201f55385b7822c277af0d0b3e48d0e4d19552e8f61f025ed5c12df7d374fe",
+    "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+  }
+}

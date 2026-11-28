@@ -1,0 +1,48 @@
+{
+  "slug": "eval-qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+  "event_id": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen3-Coder-30B-A3B-Instruct: corrective Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED corrective coding-advanced/2; historical /1 deferral unchanged",
+  "event_date": "2026-11-27",
+  "record_date": "2026-11-27",
+  "model_id": "qwen3-coder-30b-a3b-instruct",
+  "profile_id": "qwen3-coder-30b-a3b-instruct-r9700-hip-not-configurable-2026-11-27",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP, native non-thinking",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / HIP",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "specialized"
+  ],
+  "headline": "Corrective Advanced Coding: 3/3 PASS (coding-advanced/2). Historical Advanced Coding deferral unchanged.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "hand-authored",
+  "event_path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+    "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/website-publication.json",
+    "sha256": "985952d7b85ee08620d55e4c73d7cdf32cc75c84412cc4b4a25f03e749a1cda1",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+  },
+  "body_source": {
+    "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
+    "sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+  },
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
+    "published_date": "2026-11-28",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+    "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+  }
+}

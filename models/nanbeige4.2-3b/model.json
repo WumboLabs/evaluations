@@ -13,17 +13,19 @@
     "performance": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
     "capabilities": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
     "serving-profile": null,
-    "specialized": null,
+    "specialized": "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
     "practical-use": null,
     "context": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
     "reliability": "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
     "recommended_profile_id": null,
     "classification": null,
     "profile_ids": [
-      "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17"
+      "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-17",
+      "nanbeige4.2-3b-rtx5070-cuda-on-2026-11-27"
     ],
     "event_ids": [
-      "nanbeige42-3b-rtx5070-cuda-on-2026-11-17"
+      "nanbeige42-3b-rtx5070-cuda-on-2026-11-17",
+      "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27"
     ]
   },
   "context_summary": "Six bounded Practical Context checks passed, one failed and one was budget-limited. The 16,384-token configured capacity is not a validated useful-context default."

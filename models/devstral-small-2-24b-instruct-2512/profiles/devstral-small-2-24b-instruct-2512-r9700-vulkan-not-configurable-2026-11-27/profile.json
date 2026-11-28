@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "devstral-small-2-24b-instruct-2512",
+  "model_display_name": "Devstral Small 2 24B",
+  "profile_id": "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27",
+  "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, native non-configurable (FlashAttention off, artifact-embedded chat template)",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "bartowski/mistralai_Devstral-Small-2-24B-Instruct-2512-GGUF; revision 027695770ae1de77c2f6fb19f8e1ba9d65fcd15d; GGUF Q4_K_M; sha256 bfd11c8679c6b81eb43763505465d7dcfa72e460ab1c220ecc235a3efadd7f7f",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "llama.cpp, Vulkan, AMD Radeon AI PRO R9700, FlashAttention off, artifact-embedded chat template (differs from the current publisher-source template); configured 16384 tokens, not validation at full capacity. No serving recommendation assigned.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/devstral-small-2-24b-instruct-2512/profiles/devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27",
+  "event_ids": [
+    "devstral-r9700-vulkan-native-2026-11-27"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-11-28",
+    "note": "Native tested profile for the accepted event; original profile revision f34dc65c9f88202c071f14281591d4bee9f0dde74d52a9fbc85ad250480924ed."
+  }
+}

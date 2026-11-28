@@ -1,0 +1,52 @@
+{
+  "slug": "eval-gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+  "event_id": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+  "event_type": "welp-recharacterization",
+  "event_title": "Gemma 4 31B IT: Model/Core and corrective Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED baseline and corrective Advanced Coding; model-specific Vulkan FlashAttention-on deployment",
+  "event_date": "2026-11-27",
+  "record_date": "2026-11-27",
+  "model_id": "gemma-4-31b-it",
+  "profile_id": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+  "profile_name": "Q5_K_M: llama.cpp / AMD Radeon AI PRO R9700 Vulkan, reasoning OFF (thinking disabled), FlashAttention on (model-specific)",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 61 identities; 49 PASS, 12 FAIL. Advanced Coding: 3/3 PASS (corrective coding-advanced/2).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "hand-authored",
+  "event_path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+    "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md"
+  },
+  "source": {
+    "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/website-publication.json",
+    "sha256": "65ac9fff712b6b4d87426c784fbb464ba57ffb6b9af9064f335f663a1a931bb5",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+  },
+  "body_source": {
+    "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
+    "sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+  },
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "published_date": "2026-11-28",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+    "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
+  }
+}

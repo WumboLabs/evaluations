@@ -1,0 +1,30 @@
+{
+  "model_id": "devstral-small-2-24b-instruct-2512",
+  "display_name": "Devstral Small 2 24B",
+  "vendor": "Mistral AI",
+  "weight": 34,
+  "website_slug": "devstral-small-2-24b-instruct-2512",
+  "website_url": "https://wumbolabs.dev/evaluations/devstral-small-2-24b-instruct-2512/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "devstral-r9700-vulkan-native-2026-11-27",
+    "capabilities": "devstral-r9700-vulkan-native-2026-11-27",
+    "serving-profile": null,
+    "specialized": "devstral-r9700-vulkan-native-2026-11-27",
+    "practical-use": null,
+    "context": "devstral-r9700-vulkan-native-2026-11-27",
+    "reliability": "devstral-r9700-vulkan-native-2026-11-27",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "devstral-small-2-24b-instruct-2512-r9700-vulkan-not-configurable-2026-11-27"
+    ],
+    "event_ids": [
+      "devstral-r9700-vulkan-native-2026-11-27"
+    ]
+  },
+  "context_summary": "All six controlled Family A context checks passed; both Multi-Document checks failed. The 16,384-token configured capacity is not a validated useful-context default."
+}

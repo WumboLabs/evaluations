@@ -1,0 +1,30 @@
+{
+  "model_id": "nemotron-3.5-bolt-e4b",
+  "display_name": "Nemotron 3.5 Bolt E4B",
+  "vendor": "NVIDIA",
+  "weight": 35,
+  "website_slug": "nemotron-35-bolt-e4b",
+  "website_url": "https://wumbolabs.dev/evaluations/nemotron-35-bolt-e4b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "capabilities": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "serving-profile": null,
+    "specialized": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "practical-use": null,
+    "context": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "reliability": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+    ],
+    "event_ids": [
+      "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+    ]
+  },
+  "context_summary": "All six controlled Family A context checks and both Multi-Document checks passed. The 16,384-token configured capacity is not a validated useful-context default."
+}

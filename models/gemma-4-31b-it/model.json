@@ -1,0 +1,30 @@
+{
+  "model_id": "gemma-4-31b-it",
+  "display_name": "Gemma 4 31B IT",
+  "vendor": "Google",
+  "weight": 36,
+  "website_slug": "gemma-4-31b-it",
+  "website_url": "https://wumbolabs.dev/evaluations/gemma-4-31b-it/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "capabilities": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "serving-profile": null,
+    "specialized": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "practical-use": null,
+    "context": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "reliability": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
+    ],
+    "event_ids": [
+      "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
+    ]
+  },
+  "context_summary": "All six controlled Family A context checks passed; both Multi-Document checks failed. The 16,384-token configured capacity is not a validated useful-context default."
+}
