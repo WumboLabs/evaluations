@@ -12,7 +12,7 @@
 
 [Public scientific report](REPORT.md) · [Event metadata](event.json)
 
-**Exact citation:** https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md
+**Exact citation:** https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md
 
 **Browse results:** [Devstral Small 2 24B](https://wumbolabs.dev/evaluations/devstral-small-2-24b-instruct-2512/)
 
@@ -21,4 +21,4 @@ The report retains its originally published scope; a public summary is not repre
 ## Provenance
 
 - [Original public structured export](https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/website-publication.json)
-- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md)
+- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md)

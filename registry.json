@@ -6671,9 +6671,9 @@
       "canonical_evidence": {
         "state": "published",
         "repo": "WumboLabs/evaluations",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
         "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
-        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md"
+        "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md"
       },
       "source": {
         "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/website-publication.json",
@@ -6683,7 +6683,7 @@
       "body_source": {
         "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
         "sha256": "2e1616bf2ddc6c7b10601b89e3daad182b971e4c59c02d1b6c1e6c54cd4b6192",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
       },
       "publication_state": "published",
       "publication_provenance": {
@@ -6693,8 +6693,7 @@
         "report_role": "Public-safe derivative; original local scientific evidence governs",
         "published_report_sha256": "2e1616bf2ddc6c7b10601b89e3daad182b971e4c59c02d1b6c1e6c54cd4b6192",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      },
-      "_pending_evidence_commit": true
+      }
     },
     {
       "slug": "eval-nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
@@ -6720,9 +6719,9 @@
       "canonical_evidence": {
         "state": "published",
         "repo": "WumboLabs/evaluations",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
         "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md",
-        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md"
+        "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md"
       },
       "source": {
         "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/website-publication.json",
@@ -6732,7 +6731,7 @@
       "body_source": {
         "path": "models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md",
         "sha256": "f998125a66ff2037ee0491cc20cce05aee24a2332d4b80fae9aeac405cd4a044",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
       },
       "publication_state": "published",
       "publication_provenance": {
@@ -6742,8 +6741,7 @@
         "report_role": "Public-safe derivative; original local scientific evidence governs",
         "published_report_sha256": "f998125a66ff2037ee0491cc20cce05aee24a2332d4b80fae9aeac405cd4a044",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      },
-      "_pending_evidence_commit": true
+      }
     },
     {
       "slug": "eval-devstral-r9700-vulkan-native-2026-11-27",
@@ -6773,9 +6771,9 @@
       "canonical_evidence": {
         "state": "published",
         "repo": "WumboLabs/evaluations",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
         "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
-        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md"
+        "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md"
       },
       "source": {
         "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/website-publication.json",
@@ -6785,7 +6783,7 @@
       "body_source": {
         "path": "models/devstral-small-2-24b-instruct-2512/events/devstral-r9700-vulkan-native-2026-11-27/REPORT.md",
         "sha256": "c356473153935fb388b577f9cf1c38c099806973b8e04c86eb57f4fce942d475",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
       },
       "publication_state": "published",
       "publication_provenance": {
@@ -6795,8 +6793,7 @@
         "report_role": "Public-safe derivative; original local scientific evidence governs",
         "published_report_sha256": "c356473153935fb388b577f9cf1c38c099806973b8e04c86eb57f4fce942d475",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      },
-      "_pending_evidence_commit": true
+      }
     },
     {
       "slug": "eval-nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
@@ -6826,9 +6823,9 @@
       "canonical_evidence": {
         "state": "published",
         "repo": "WumboLabs/evaluations",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
         "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
-        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md"
+        "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md"
       },
       "source": {
         "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/website-publication.json",
@@ -6838,7 +6835,7 @@
       "body_source": {
         "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
         "sha256": "b4e2312ce91cc17aad6ad03db5706576e2704f48ae3b1500f15b5449bbea06c9",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
       },
       "publication_state": "published",
       "publication_provenance": {
@@ -6848,8 +6845,7 @@
         "report_role": "Public-safe derivative; original local scientific evidence governs",
         "published_report_sha256": "b4e2312ce91cc17aad6ad03db5706576e2704f48ae3b1500f15b5449bbea06c9",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      },
-      "_pending_evidence_commit": true
+      }
     },
     {
       "slug": "eval-gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
@@ -6879,9 +6875,9 @@
       "canonical_evidence": {
         "state": "published",
         "repo": "WumboLabs/evaluations",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
         "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
-        "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md"
+        "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md"
       },
       "source": {
         "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/website-publication.json",
@@ -6891,7 +6887,7 @@
       "body_source": {
         "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
         "sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
-        "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+        "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
       },
       "publication_state": "published",
       "publication_provenance": {
@@ -6901,8 +6897,7 @@
         "report_role": "Public-safe derivative; original local scientific evidence governs",
         "published_report_sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
-      },
-      "_pending_evidence_commit": true
+      }
     }
   ],
   "shared_events": [

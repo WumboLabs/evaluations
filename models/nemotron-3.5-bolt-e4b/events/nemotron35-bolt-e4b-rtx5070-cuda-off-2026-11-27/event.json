@@ -26,9 +26,9 @@
   "canonical_evidence": {
     "state": "published",
     "repo": "WumboLabs/evaluations",
-    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+    "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
     "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
-    "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md"
+    "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md"
   },
   "source": {
     "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/website-publication.json",
@@ -37,8 +37,8 @@
   },
   "body_source": {
     "path": "models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md",
-    "sha256": "826299d56aa8433e28bf33e29c12312858db7649d5e813e4bf589542bcdcc7cd",
-    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+    "sha256": "b4e2312ce91cc17aad6ad03db5706576e2704f48ae3b1500f15b5449bbea06c9",
+    "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
   },
   "publication_state": "published",
   "publication_provenance": {
@@ -46,7 +46,7 @@
     "campaign": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
     "published_date": "2026-11-28",
     "report_role": "Public-safe derivative; original local scientific evidence governs",
-    "published_report_sha256": "826299d56aa8433e28bf33e29c12312858db7649d5e813e4bf589542bcdcc7cd",
+    "published_report_sha256": "b4e2312ce91cc17aad6ad03db5706576e2704f48ae3b1500f15b5449bbea06c9",
     "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
   }
 }

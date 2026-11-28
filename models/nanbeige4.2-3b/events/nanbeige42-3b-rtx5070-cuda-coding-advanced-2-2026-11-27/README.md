@@ -12,7 +12,7 @@
 
 [Public scientific report](REPORT.md) · [Event metadata](event.json)
 
-**Exact citation:** https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md
+**Exact citation:** https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md
 
 **Browse results:** [Nanbeige4.2-3B](https://wumbolabs.dev/evaluations/nanbeige4-2-3b/)
 
@@ -21,4 +21,4 @@ The report retains its originally published scope; a public summary is not repre
 ## Provenance
 
 - [Original public structured export](https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/website-publication.json)
-- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md)
+- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nanbeige4.2-3b/events/nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27/REPORT.md)

@@ -22,9 +22,9 @@
   "canonical_evidence": {
     "state": "published",
     "repo": "WumboLabs/evaluations",
-    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+    "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
     "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
-    "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md"
+    "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md"
   },
   "source": {
     "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/website-publication.json",
@@ -33,8 +33,8 @@
   },
   "body_source": {
     "path": "models/qwen3-coder-30b-a3b-instruct/events/qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27/REPORT.md",
-    "sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
-    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+    "sha256": "2e1616bf2ddc6c7b10601b89e3daad182b971e4c59c02d1b6c1e6c54cd4b6192",
+    "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
   },
   "publication_state": "published",
   "publication_provenance": {
@@ -42,7 +42,7 @@
     "campaign": "qwen3-coder-30b-a3b-instruct-r9700-hip-coding-advanced-2-2026-11-27",
     "published_date": "2026-11-28",
     "report_role": "Public-safe derivative; original local scientific evidence governs",
-    "published_report_sha256": "5cee4a7ca9d936e020379e244089bd53ca0a01050d7595fd2db5a6f6931d7d7f",
+    "published_report_sha256": "2e1616bf2ddc6c7b10601b89e3daad182b971e4c59c02d1b6c1e6c54cd4b6192",
     "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
   }
 }

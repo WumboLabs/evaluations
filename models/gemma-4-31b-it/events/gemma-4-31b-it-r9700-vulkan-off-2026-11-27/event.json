@@ -26,9 +26,9 @@
   "canonical_evidence": {
     "state": "published",
     "repo": "WumboLabs/evaluations",
-    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b",
+    "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296",
     "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
-    "url": "https://github.com/WumboLabs/evaluations/blob/92906a38562272c0824bdd4a5e7118811d7a5b9b/models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md"
+    "url": "https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md"
   },
   "source": {
     "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/website-publication.json",
@@ -37,8 +37,8 @@
   },
   "body_source": {
     "path": "models/gemma-4-31b-it/events/gemma-4-31b-it-r9700-vulkan-off-2026-11-27/REPORT.md",
-    "sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
-    "commit": "92906a38562272c0824bdd4a5e7118811d7a5b9b"
+    "sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
+    "commit": "d6aa6cecea86ed619d04927bc8017ae0ebded296"
   },
   "publication_state": "published",
   "publication_provenance": {
@@ -46,7 +46,7 @@
     "campaign": "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
     "published_date": "2026-11-28",
     "report_role": "Public-safe derivative; original local scientific evidence governs",
-    "published_report_sha256": "99445d6001d5836bdbe10eb88310ebffaf631bc9b0c654e0ed8dd7c8d5832d7d",
+    "published_report_sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
     "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
   }
 }
