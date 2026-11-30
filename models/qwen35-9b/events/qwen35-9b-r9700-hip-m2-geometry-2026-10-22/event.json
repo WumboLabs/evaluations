@@ -21,7 +21,7 @@
     "performance"
   ],
   "hardware": "AMD Radeon AI PRO R9700",
-  "headline": "Accepted reference-family baseline: 61 fixed identities under frozen 16K wide geometry, six BUDGET_LIMITED non-evaluables and five scored FAILs retained as first-class findings; no model classification assigned (thresholds uncalibrated).",
+  "headline": "Accepted reference-family baseline: 61 recorded identities under frozen 16K wide geometry; 53 scored capability units (47 PASS, 6 FAIL). Two performance workloads and six BUDGET_LIMITED non-evaluable units are outside the scored capability denominator. No model classification assigned (thresholds uncalibrated).",
   "model_id": "qwen35-9b",
   "profile_id": "qwen35-9b-r9700-hip-on-2026-10-22",
   "profile_name": "Q4_K_M (Unsloth publisher GGUF) — Unsloth Q4_K_M GGUF, llama.cpp HIP on AMD Radeon AI PRO R9700, thinking-on, qualified wide16k-C0 sampler",
@@ -29,7 +29,7 @@
   "publication_provenance": {
     "campaign": "qwen35-9b-r9700-hip-m2-geometry-2026-10-22",
     "kind": "native",
-    "note": "Native current-WELP v1.0 event. Scientific acceptance recorded via welp-scientific-acceptance/1 (see website-publication.json scientific_acceptance; review_source_sha256 ad697f53f0c4ddfbb89e9c04eb0caa4da1eecc88019c708ee8a1b2461e5e8cc4 binds the private owner decision source). Pinned at the registry commit: canonical_evidence cites the event-introduction commit carrying REPORT.md bytes; source pins the website-publication.json bytes at that commit. Website disposition stays WEBSITE_READY until a fresh accepted-export update records the immutable citation and flips WEBSITE_PUBLISHED.",
+    "note": "Native current-WELP v1.0 event. Scientific acceptance recorded via welp-scientific-acceptance/1 (see website-publication.json scientific_acceptance; review_source_sha256 ad697f53f0c4ddfbb89e9c04eb0caa4da1eecc88019c708ee8a1b2461e5e8cc4 binds the private owner decision source). Pinned at the registry commit: canonical_evidence cites the event-introduction commit carrying REPORT.md bytes; source pins the website-publication.json bytes at that commit. Website disposition stays WEBSITE_READY until a fresh accepted-export update records the immutable citation and flips WEBSITE_PUBLISHED. Owner-authorized registry headline correction (2026-11-30): see ERRATUM-2026-11-30.md in this event directory; no scientific evidence changed.",
     "published_report_sha256": "088c87083754a0b1ebb337aa64aab1f3870b2e4cc698f414a997c6a8d016726f",
     "report_role": "public-safe derivative of the local campaign evidence; the campaign bundle governs",
     "published_date": "2026-11-11"
