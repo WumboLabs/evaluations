@@ -1,0 +1,73 @@
+{
+  "campaign_id": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+  "profile_id": "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_revision": "3dfd36d4c7fc5aa51ce81ce5cf735067add63644bf5fd8715d3e33d03d9c5e4b",
+  "section_manifests": {
+    "baseline": "3313987aab03567dbd810c11dd04a7223f44fc99597fe9846c1a0029d21f5dd9",
+    "coding": "71259abde563a2b685fd2b58cd8319516537757a29fdc0323dd90fc19b4d0d18"
+  },
+  "artifact_sha256": "ecc4d5b8107fc219e23c494b2d107552137637b6c6002ee713e0ba8af7fa2755",
+  "inherited_kernel_label": "7.3.4-200.fc44.x86_64",
+  "execution_kernel_version": "7.3.6-200.fc44.x86_64",
+  "execution_kernel_source": {
+    "role": "Initial platform baseline check, before scored windows; session-level guards corroborate deployment, not an independent per-window kernel measurement.",
+    "recorded_utc": "2026-11-29T02:44:43.397Z",
+    "sha256": "237a19c71035f4d9db47006787e9b24dcb94e4e830ea88541e6d96c46273b57a"
+  },
+  "scored_windows": [
+    {
+      "window": "mellum-baseline-a2",
+      "section": "baseline",
+      "started_utc": "2026-11-29T02:48:45.764+00:00",
+      "finished_utc": "2026-11-29T02:53:57.779+00:00",
+      "client_returncode": 130,
+      "record_sha256": {
+        "session_result": "273c0f14f98147203a2c29ab72721fa2dc648e1c4464023f1666181b6cb7a3fb",
+        "guard_result": "f188fb2854e31076f73f89b6dae0f4a04e7b40d0c546138eaca914b4338e28a8",
+        "serving_log": "aa6bd9ff14710cdbe711b5b19fcb762c35854750bbd0f41dc297235914ce5cf4"
+      }
+    },
+    {
+      "window": "mellum-baseline-a3",
+      "section": "baseline",
+      "started_utc": "2026-11-29T03:01:00.129+00:00",
+      "finished_utc": "2026-11-29T03:03:10.283+00:00",
+      "client_returncode": 0,
+      "record_sha256": {
+        "session_result": "abbeaae36e461c683fa90cb3037c5fea17fcce67d9dc9d936a6d88b6312511c9",
+        "guard_result": "907fdafed042251de09ecd82e59ca0c7755f06cd0de8c6ee537316b8b0ab56a1",
+        "serving_log": "23f9b80ae8ec5e3e19b1961b22457a63dd3f1fd916274ed83074b9ffb390576d"
+      }
+    },
+    {
+      "window": "mellum-coding-a1",
+      "section": "coding",
+      "started_utc": "2026-11-29T03:33:19.207+00:00",
+      "finished_utc": "2026-11-29T03:33:45.898+00:00",
+      "client_returncode": 0,
+      "record_sha256": {
+        "session_result": "32a8129bb5a7b3cf08055167efc63c06231aa620122badedb8ae7c344c8a6c34",
+        "guard_result": "16cb66f0e75f8358b032fd72c1b98a33f4ad0de6c4801e937343161252d4ab4b",
+        "serving_log": "d0d665fcc00685b20160ee4a1276e706dac9fba7ff75b2ce1af8181e0be2bbe1"
+      }
+    }
+  ],
+  "runtime": {
+    "engine": {
+      "name": "llama.cpp",
+      "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+    },
+    "gpu": "AMD Radeon AI PRO R9700",
+    "backend": "HIP-noFA",
+    "flash_attention": "disabled",
+    "native_reasoning": "ON",
+    "gpu_layers": "29/29",
+    "configured_context_tokens": 16384,
+    "serve_model_id": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M"
+  },
+  "runtime_limitation": {
+    "source_report_sha256": "02d1c31fe9d35297139b9e42fe34bf28c375b8e81ca405c4f417861ceac6f8e4",
+    "finding": "Separate b12556 R9700 qualification retained a reproducible large-N MUL_MAT numerical failure on both HIP variants. This event is scoped to the explicitly qualified HIP-noFA candidate and evaluated configuration. It does not promote HIP or establish universal kernel correctness."
+  },
+  "preservation": "Attribution reconciliation only. Deployment profiles, original attempts and section manifests were not rewritten."
+}

@@ -1,0 +1,73 @@
+{
+  "campaign_id": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+  "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_revision": "3d2a7ba48261a3fa43687ccc4eb0a598d0961bffa73dd7b47c175f4b6f6f44d4",
+  "section_manifests": {
+    "baseline": "6b4c55d81cf47ccb3a954a81ff1609416fa4d6f558195f8c52902741b5911467",
+    "coding": "190b2c5cc51b452abd8fb0a20e704099b117b2e0b0841860c9a4af30e85a5b91"
+  },
+  "artifact_sha256": "8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+  "inherited_kernel_label": "7.3.4-200.fc44.x86_64",
+  "execution_kernel_version": "7.3.6-200.fc44.x86_64",
+  "execution_kernel_source": {
+    "role": "Initial platform baseline check, before scored windows; session-level guards corroborate deployment, not an independent per-window kernel measurement.",
+    "recorded_utc": "2026-11-29T02:44:43.397Z",
+    "sha256": "237a19c71035f4d9db47006787e9b24dcb94e4e830ea88541e6d96c46273b57a"
+  },
+  "scored_windows": [
+    {
+      "window": "lfm3-baseline-a1",
+      "section": "baseline",
+      "started_utc": "2026-11-29T03:03:40.943+00:00",
+      "finished_utc": "2026-11-29T03:08:42.708+00:00",
+      "client_returncode": 130,
+      "record_sha256": {
+        "session_result": "832e4744b15512801a31e13095f4d6ab801b96c3f8517e17b8abf5dd8f684a6a",
+        "guard_result": "dbddf6808ffbcbac9355ce85511da7cd9e4c57ab01a4d500cfe8677e6cede964",
+        "serving_log": "5fd481b526c37cb8c7093989a5d203d29b1fa8c39c540f23852cb6153a26fc4c"
+      }
+    },
+    {
+      "window": "lfm3-baseline-a2",
+      "section": "baseline",
+      "started_utc": "2026-11-29T03:15:00.304+00:00",
+      "finished_utc": "2026-11-29T03:15:46.500+00:00",
+      "client_returncode": 0,
+      "record_sha256": {
+        "session_result": "9fdd9b01c3da541904cafcbcd2d84b7ea8d9f7ed95ad804f3ccfa64df86aec74",
+        "guard_result": "24f6899277b19b889898f15df63a9169a301666624429c0f3b1b3aeee41d93d9",
+        "serving_log": "af3743bbbd19801046ac976d6edf4bc88bbd3176c3c374540752dca5759c0e75"
+      }
+    },
+    {
+      "window": "lfm3-coding-a1",
+      "section": "coding",
+      "started_utc": "2026-11-29T03:34:03.407+00:00",
+      "finished_utc": "2026-11-29T03:34:48.500+00:00",
+      "client_returncode": 0,
+      "record_sha256": {
+        "session_result": "487d584d701763c91d9b48175237d0190f352c8f095e9ed745c02d5198614de3",
+        "guard_result": "621c8eba2239350254fe464673c14ec35a4963ea088bdbf6bde0884a0023548c",
+        "serving_log": "000581cfbe8123024bc101e58e8ea882a764d54489ec3ce16313d5dbebe04b80"
+      }
+    }
+  ],
+  "runtime": {
+    "engine": {
+      "name": "llama.cpp",
+      "version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7"
+    },
+    "gpu": "AMD Radeon AI PRO R9700",
+    "backend": "HIP-noFA",
+    "flash_attention": "disabled",
+    "native_reasoning": "ON",
+    "gpu_layers": "25/25",
+    "configured_context_tokens": 16384,
+    "serve_model_id": "LFM3-1.7B-Q8_0"
+  },
+  "runtime_limitation": {
+    "source_report_sha256": "02d1c31fe9d35297139b9e42fe34bf28c375b8e81ca405c4f417861ceac6f8e4",
+    "finding": "Separate b12556 R9700 qualification retained a reproducible large-N MUL_MAT numerical failure on both HIP variants. This event is scoped to the explicitly qualified HIP-noFA candidate and evaluated configuration. It does not promote HIP or establish universal kernel correctness."
+  },
+  "preservation": "Attribution reconciliation only. Deployment profiles, original attempts and section manifests were not rewritten."
+}
