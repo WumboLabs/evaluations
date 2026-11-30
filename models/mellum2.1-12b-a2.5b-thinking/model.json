@@ -1,0 +1,30 @@
+{
+  "model_id": "mellum2.1-12b-a2.5b-thinking",
+  "display_name": "Mellum2.1-12B-A2.5B-Thinking",
+  "vendor": "JetBrains",
+  "weight": 37,
+  "website_slug": "mellum2.1-12b-a2.5b-thinking",
+  "website_url": "https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "capabilities": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "serving-profile": null,
+    "specialized": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "practical-use": null,
+    "context": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "reliability": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28"
+    ],
+    "event_ids": [
+      "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05"
+    ]
+  },
+  "context_summary": "All eight native practical-context/3 checkpoints are bounded probes: 99.109–99.744% of task-specific targets; largest rendered prompt 8,171 tokens. Configured 16,384 tokens is neither a validated useful-context default nor a maximum-context result."
+}

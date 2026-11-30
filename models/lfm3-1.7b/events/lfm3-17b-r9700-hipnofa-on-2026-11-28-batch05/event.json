@@ -1,0 +1,52 @@
+{
+  "slug": "eval-lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+  "event_id": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+  "event_type": "welp-recharacterization",
+  "event_title": "LFM3-1.7B: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED Model/Core and Advanced Coding; model-specific qualified HIP-noFA candidate",
+  "event_date": "2026-11-28",
+  "record_date": "2026-11-28",
+  "model_id": "lfm3-1.7b",
+  "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_name": "Q8_0: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 49 PASS, 6 FAIL, 4 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3/3 PASS (coding-advanced/2).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+    "published_date": "2026-11-30",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "a7d519d3d598867dda2009cc3b55528b453c876c85d1e815e97f95a3cee3f1d0",
+    "note": "Direct owner scientific acceptance (2026-11-30 UTC), decision-source SHA-256 90d6c68dc15060d9b7511243431561c302a7c30cc46699192a1672c08525a9e3. Execution attribution SHA-256 b623a6d280858fb0df7602a2da26ad5f0f3797379fc9140ecfffd4732e8f25a3. Website publication DEFERRED_BY_OWNER."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae",
+    "path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/2798b731bdc686f0e47b7c36b477aa89aa7f90ae/models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md"
+  },
+  "source": {
+    "path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/website-publication.json",
+    "sha256": "c33784190692e4bee33b037e4d2f37d3630d12612b1e578dc3c46b3c662db4b0",
+    "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+  },
+  "body_source": {
+    "path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+    "sha256": "a7d519d3d598867dda2009cc3b55528b453c876c85d1e815e97f95a3cee3f1d0",
+    "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+  }
+}

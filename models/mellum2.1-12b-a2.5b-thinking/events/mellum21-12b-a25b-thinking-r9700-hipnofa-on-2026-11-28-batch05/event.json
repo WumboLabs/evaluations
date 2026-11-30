@@ -1,0 +1,52 @@
+{
+  "slug": "eval-mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+  "event_id": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+  "event_type": "welp-recharacterization",
+  "event_title": "Mellum2.1-12B-A2.5B-Thinking: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED Model/Core and Advanced Coding; model-specific qualified HIP-noFA candidate",
+  "event_date": "2026-11-28",
+  "record_date": "2026-11-28",
+  "model_id": "mellum2.1-12b-a2.5b-thinking",
+  "profile_id": "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 49 PASS, 8 FAIL, 2 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3/3 PASS (coding-advanced/2).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "published_date": "2026-11-30",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "a9ec3e0a1ba81da7f228bdfad3e50df18e47b5b86cc302295e77f638accb3834",
+    "note": "Direct owner scientific acceptance (2026-11-30 UTC), decision-source SHA-256 90d6c68dc15060d9b7511243431561c302a7c30cc46699192a1672c08525a9e3. Execution attribution SHA-256 2f1bfc28a2b3b7b60d06da66cefec0dfdc87cb4d13aa775d20c32bcc5fb9d715. Website publication DEFERRED_BY_OWNER."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae",
+    "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/2798b731bdc686f0e47b7c36b477aa89aa7f90ae/models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md"
+  },
+  "source": {
+    "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/website-publication.json",
+    "sha256": "533a36c486062c4b0513a8d64132c2f2c22cad7a87e08083d071742a80e36a72",
+    "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+  },
+  "body_source": {
+    "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+    "sha256": "a9ec3e0a1ba81da7f228bdfad3e50df18e47b5b86cc302295e77f638accb3834",
+    "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+  }
+}

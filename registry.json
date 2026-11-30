@@ -1272,6 +1272,66 @@
         ]
       },
       "context_summary": "All six controlled Family A context checks passed; both Multi-Document checks failed. The 16,384-token configured capacity is not a validated useful-context default."
+    },
+    {
+      "model_id": "mellum2.1-12b-a2.5b-thinking",
+      "display_name": "Mellum2.1-12B-A2.5B-Thinking",
+      "vendor": "JetBrains",
+      "weight": 37,
+      "website_slug": "mellum2.1-12b-a2.5b-thinking",
+      "website_url": "https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "capabilities": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "serving-profile": null,
+        "specialized": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "practical-use": null,
+        "context": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "reliability": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28"
+        ],
+        "event_ids": [
+          "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05"
+        ]
+      },
+      "context_summary": "All eight native practical-context/3 checkpoints are bounded probes: 99.109–99.744% of task-specific targets; largest rendered prompt 8,171 tokens. Configured 16,384 tokens is neither a validated useful-context default nor a maximum-context result."
+    },
+    {
+      "model_id": "lfm3-1.7b",
+      "display_name": "LFM3-1.7B",
+      "vendor": "Liquid AI",
+      "weight": 38,
+      "website_slug": "lfm3-1.7b",
+      "website_url": "https://wumbolabs.dev/evaluations/lfm3-1.7b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "capabilities": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "serving-profile": null,
+        "specialized": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "practical-use": null,
+        "context": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "reliability": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28"
+        ],
+        "event_ids": [
+          "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
+        ]
+      },
+      "context_summary": "All eight native practical-context/3 checkpoints are bounded probes: 99.056–99.597% of task-specific targets; largest rendered prompt 8,159 tokens. Configured 16,384 tokens is neither a validated useful-context default nor a maximum-context result."
     }
   ],
   "profiles": [
@@ -2841,6 +2901,54 @@
         "kind": "native",
         "published_date": "2026-11-28",
         "note": "Native tested profile for the accepted event; original profile revision a93702f29e52b6893d74743d337e4f9149eb4126e3f2b27845c760d16acb18b4."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "mellum2.1-12b-a2.5b-thinking",
+      "model_display_name": "Mellum2.1-12B-A2.5B-Thinking",
+      "profile_id": "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+      "runtime_family": "llama.cpp (HIP-noFA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF; revision 42f68c5f53975b7b88bd6dca61161ae88dc3c149; GGUF Q4_K_M; sha256 ecc4d5b8107fc219e23c494b2d107552137637b6c6002ee713e0ba8af7fa2755",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / HIP-noFA",
+      "deployment_topology": "Native reasoning ON, FlashAttention off, all transformer layers GPU-resident, one slot, 16384 tokens configured; actual kernel 7.3.6-200.fc44.x86_64. Bounded model-specific candidate, not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+      "event_ids": [
+        "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-30",
+        "note": "Original evaluated profile revision 3dfd36d4c7fc5aa51ce81ce5cf735067add63644bf5fd8715d3e33d03d9c5e4b; execution-attribution reconciliation SHA-256 2f1bfc28a2b3b7b60d06da66cefec0dfdc87cb4d13aa775d20c32bcc5fb9d715."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "lfm3-1.7b",
+      "model_display_name": "LFM3-1.7B",
+      "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+      "profile_display_name": "Q8_0: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+      "runtime_family": "llama.cpp (HIP-noFA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "LiquidAI/LFM3-1.7B-GGUF; revision cd0c74c575b5c416f3011b5b4c298077f26ca8c2; GGUF Q8_0; sha256 8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+      "artifact_precision": "Q8_0",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / HIP-noFA",
+      "deployment_topology": "Native reasoning ON, FlashAttention off, all transformer layers GPU-resident, one slot, 16384 tokens configured; actual kernel 7.3.6-200.fc44.x86_64. Bounded model-specific candidate, not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+      "event_ids": [
+        "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-11-30",
+        "note": "Original evaluated profile revision 3d2a7ba48261a3fa43687ccc4eb0a598d0961bffa73dd7b47c175f4b6f6f44d4; execution-attribution reconciliation SHA-256 b623a6d280858fb0df7602a2da26ad5f0f3797379fc9140ecfffd4732e8f25a3."
       }
     }
   ],
@@ -6898,6 +7006,110 @@
         "published_report_sha256": "b7ee5cd5eb5cea66c313c02fe103e8728e0e94396abd873b153a860e9cb0b951",
         "note": "Direct owner scientific acceptance 2026-11-28 UTC with private decision-source SHA-256 a76ccf29e6db88c0f415676f121d0438002bdb6511ebd37b5f6af9c5324105a2. All accepted outcomes retained; the two Batch 04 reconciliations are explicitly accepted and disclosed with their limitations; no execution-time source hash is claimed."
       }
+    },
+    {
+      "slug": "eval-mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+      "event_id": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+      "event_type": "welp-recharacterization",
+      "event_title": "Mellum2.1-12B-A2.5B-Thinking: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED Model/Core and Advanced Coding; model-specific qualified HIP-noFA candidate",
+      "event_date": "2026-11-28",
+      "record_date": "2026-11-28",
+      "model_id": "mellum2.1-12b-a2.5b-thinking",
+      "profile_id": "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 49 PASS, 8 FAIL, 2 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3/3 PASS (coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "published_date": "2026-11-30",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "a9ec3e0a1ba81da7f228bdfad3e50df18e47b5b86cc302295e77f638accb3834",
+        "note": "Direct owner scientific acceptance (2026-11-30 UTC), decision-source SHA-256 90d6c68dc15060d9b7511243431561c302a7c30cc46699192a1672c08525a9e3. Execution attribution SHA-256 2f1bfc28a2b3b7b60d06da66cefec0dfdc87cb4d13aa775d20c32bcc5fb9d715. Website publication DEFERRED_BY_OWNER."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae",
+        "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/2798b731bdc686f0e47b7c36b477aa89aa7f90ae/models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md"
+      },
+      "source": {
+        "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/website-publication.json",
+        "sha256": "533a36c486062c4b0513a8d64132c2f2c22cad7a87e08083d071742a80e36a72",
+        "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+      },
+      "body_source": {
+        "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+        "sha256": "a9ec3e0a1ba81da7f228bdfad3e50df18e47b5b86cc302295e77f638accb3834",
+        "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+      }
+    },
+    {
+      "slug": "eval-lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+      "event_id": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+      "event_type": "welp-recharacterization",
+      "event_title": "LFM3-1.7B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED Model/Core and Advanced Coding; model-specific qualified HIP-noFA candidate",
+      "event_date": "2026-11-28",
+      "record_date": "2026-11-28",
+      "model_id": "lfm3-1.7b",
+      "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+      "profile_name": "Q8_0: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 49 PASS, 6 FAIL, 4 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3/3 PASS (coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "published_date": "2026-11-30",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "a7d519d3d598867dda2009cc3b55528b453c876c85d1e815e97f95a3cee3f1d0",
+        "note": "Direct owner scientific acceptance (2026-11-30 UTC), decision-source SHA-256 90d6c68dc15060d9b7511243431561c302a7c30cc46699192a1672c08525a9e3. Execution attribution SHA-256 b623a6d280858fb0df7602a2da26ad5f0f3797379fc9140ecfffd4732e8f25a3. Website publication DEFERRED_BY_OWNER."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae",
+        "path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/2798b731bdc686f0e47b7c36b477aa89aa7f90ae/models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md"
+      },
+      "source": {
+        "path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/website-publication.json",
+        "sha256": "c33784190692e4bee33b037e4d2f37d3630d12612b1e578dc3c46b3c662db4b0",
+        "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+      },
+      "body_source": {
+        "path": "models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md",
+        "sha256": "a7d519d3d598867dda2009cc3b55528b453c876c85d1e815e97f95a3cee3f1d0",
+        "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
+      }
     }
   ],
   "shared_events": [
@@ -7888,6 +8100,8 @@
     "nanbeige42-3b-rtx5070-cuda-coding-advanced-2-2026-11-27",
     "devstral-r9700-vulkan-native-2026-11-27",
     "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
-    "gemma-4-31b-it-r9700-vulkan-off-2026-11-27"
+    "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
+    "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
   ]
 }

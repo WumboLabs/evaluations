@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "lfm3-1.7b",
+  "model_display_name": "LFM3-1.7B",
+  "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_display_name": "Q8_0: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+  "runtime_family": "llama.cpp (HIP-noFA)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "LiquidAI/LFM3-1.7B-GGUF; revision cd0c74c575b5c416f3011b5b4c298077f26ca8c2; GGUF Q8_0; sha256 8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6",
+  "artifact_precision": "Q8_0",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / HIP-noFA",
+  "deployment_topology": "Native reasoning ON, FlashAttention off, all transformer layers GPU-resident, one slot, 16384 tokens configured; actual kernel 7.3.6-200.fc44.x86_64. Bounded model-specific candidate, not a serving recommendation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+  "event_ids": [
+    "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-11-30",
+    "note": "Original evaluated profile revision 3d2a7ba48261a3fa43687ccc4eb0a598d0961bffa73dd7b47c175f4b6f6f44d4; execution-attribution reconciliation SHA-256 b623a6d280858fb0df7602a2da26ad5f0f3797379fc9140ecfffd4732e8f25a3."
+  }
+}
