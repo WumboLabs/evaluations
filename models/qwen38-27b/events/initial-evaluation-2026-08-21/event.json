@@ -55,8 +55,8 @@
     "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
   },
   "body_source": {
-    "path": "models/qwen38-27b/events/initial-evaluation-2026-08-21/WEBSITE-SUMMARY.md",
-    "sha256": "b015aab4b5c7c06e59991491ae68ca11decfc137006af587b4f450d537e5b407",
-    "commit": "479cb50c197f8ea0dd905a68ffd61f632f49c652"
+    "path": "models/qwen38-27b/events/initial-evaluation-2026-08-21/WEBSITE-SUMMARY-CORRECTED.md",
+    "sha256": "eda75d90bcd5a908b30034ba37e4dab61eeb5381e808177c8ec50c62f4600fe3",
+    "commit": "e695e53837b8c5565ecb2d4779f6fc8886c9723e"
   }
 }
