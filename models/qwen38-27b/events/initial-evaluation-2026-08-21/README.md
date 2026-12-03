@@ -21,4 +21,4 @@ The report retains its originally published scope; a public summary is not repre
 ## Provenance
 
 - [WumboLabs/eval-qwen3.8-27b-llamacpp @ `2f8d9fa9f9433cb64fcd416492e3a73c3a5773c7` — `reports/comparison.md`](https://github.com/WumboLabs/eval-qwen3.8-27b-llamacpp/blob/2f8d9fa9f9433cb64fcd416492e3a73c3a5773c7/reports/comparison.md)
-- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/479cb50c197f8ea0dd905a68ffd61f632f49c652/models/qwen38-27b/events/initial-evaluation-2026-08-21/WEBSITE-SUMMARY.md)
+- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/e695e53837b8c5565ecb2d4779f6fc8886c9723e/models/qwen38-27b/events/initial-evaluation-2026-08-21/WEBSITE-SUMMARY-CORRECTED.md)
