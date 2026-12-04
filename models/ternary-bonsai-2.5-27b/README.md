@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [ternary-bonsai-2-5-27b-localmaxxing-2026-12-04](events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04/REPORT.md)
 - 2026-12-03 — [Ternary Bonsai 2.5 27B: Model/Core and Advanced Coding](events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/) — NOT_ASSIGNED; [ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03](events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

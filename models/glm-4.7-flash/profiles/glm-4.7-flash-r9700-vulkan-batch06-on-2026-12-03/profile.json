@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
   "event_ids": [
-    "glm-47-flash-r9700-vulkan-batch06-2026-12-03"
+    "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "glm-4-7-flash-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

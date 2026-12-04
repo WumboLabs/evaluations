@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/lfm3-1-7b-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [lfm3-1-7b-localmaxxing-2026-12-04](events/lfm3-1-7b-localmaxxing-2026-12-04/REPORT.md)
 - 2026-11-28 — [LFM3-1.7B: Model/Core and Advanced Coding](events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/) — NOT_ASSIGNED; [lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05](events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

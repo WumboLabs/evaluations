@@ -1,0 +1,41 @@
+{
+  "slug": "arete-27b-localmaxxing-2026-12-04",
+  "event_id": "arete-27b-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "arete-27b",
+  "profile_id": "arete-27b-r9700-vulkan-batch07-on-2026-12-03",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "headline": "30.96 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q4_K_M); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/arete-27b/events/arete-27b-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "1ce42012ae67ca4cd5b824ded2da5a72cfaedf0d4ef51c6b3faa92eee5f682cc",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/arete-27b/events/arete-27b-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/arete-27b/events/arete-27b-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "1ce42012ae67ca4cd5b824ded2da5a72cfaedf0d4ef51c6b3faa92eee5f682cc",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

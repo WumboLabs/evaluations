@@ -4,6 +4,7 @@
 
 | Profile ID | Model | Status | Runtime / artifact |
 |---|---|---|---|
+| [spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04](models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04/) | Spark-X2.6-4B | specialized | llama.cpp (CUDA) / XHToken/Spark-X2.6-4B-GGUF; revision 9d716770ac7477776de5f891f70cdf98b003a5cd; GGUF Q4_K_M; 3543441312 bytes; sha256 91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9 |
 | [gemma-4-12b-llamacpp-qat-q4-0](models/gemma-4-12b/profiles/gemma-4-12b-llamacpp-qat-q4-0/) | Gemma 4 12B IT | current | llama.cpp / google/gemma-4-12b-it-qat-q4_0-gguf (QAT UD-Q4_K_XL packaging) |
 | [qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver](models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-distill-llamacpp-q4q5q6-wumboserver/) | Qwen3.8-9B (Empero Distill) | benchmark-only | llama.cpp / empero-ai/Qwen3.8-9B-Distill-GGUF Q4_K_M / Q5_K_M / Q6_K |
 | [qwen3.8-9b-empero-vendor-battery](models/qwen3.8-9b-empero/profiles/qwen3.8-9b-empero-vendor-battery/) | Qwen3.8-9B (Empero) | specialized-test | llama.cpp/vLLM / empero-ai/Qwen3.8-9B-GGUF@760121cd70bb4c36b2b5ec58eb765e0df5987efe (Q8_0) + base Q4 lane |

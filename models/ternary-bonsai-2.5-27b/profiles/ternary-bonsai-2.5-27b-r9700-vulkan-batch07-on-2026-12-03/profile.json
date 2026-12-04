@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
   "event_ids": [
-    "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03"
+    "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "ternary-bonsai-2-5-27b-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

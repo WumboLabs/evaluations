@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
   "event_ids": [
-    "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03"
+    "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+    "qwen4-35b-a3b-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

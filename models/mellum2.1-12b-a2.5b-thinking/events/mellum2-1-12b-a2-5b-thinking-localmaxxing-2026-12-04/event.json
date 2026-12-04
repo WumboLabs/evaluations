@@ -1,0 +1,41 @@
+{
+  "slug": "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+  "event_id": "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "mellum2.1-12b-a2.5b-thinking",
+  "profile_id": "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+  "headline": "130.83 tok/s native generation on AMD Radeon AI PRO R9700 / HIP-noFA (Q4_K_M); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "04ae37cc861d8d0474132350eb1e23f69ac0d7e570aca011743e701d41c3daca",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "04ae37cc861d8d0474132350eb1e23f69ac0d7e570aca011743e701d41c3daca",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

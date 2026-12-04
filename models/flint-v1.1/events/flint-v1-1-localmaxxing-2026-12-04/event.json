@@ -1,0 +1,41 @@
+{
+  "slug": "flint-v1-1-localmaxxing-2026-12-04",
+  "event_id": "flint-v1-1-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "flint-v1.1",
+  "profile_id": "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+  "profile_name": "UD-Q4_K_XL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning available, not configurable",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "headline": "105.51 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (UD-Q4_K_XL); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "5c60854f2b8f81a0a96803234d67906971ec44364d2a402276062a5ef474f217",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "5c60854f2b8f81a0a96803234d67906971ec44364d2a402276062a5ef474f217",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

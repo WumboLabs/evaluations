@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04](events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/REPORT.md)
 - 2026-12-03 — [NVIDIA Nemotron 3.5 Lightning 30B-A3B: Model/Core and Advanced Coding](events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/) — NOT_ASSIGNED; [nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03](events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

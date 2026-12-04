@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-12-03 — [Qwen4-35B-A3B: Model/Core and Advanced Coding](../../../../models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/)
 
 ## Provenance
 

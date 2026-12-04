@@ -1,0 +1,41 @@
+{
+  "slug": "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+  "event_id": "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "nemotron-3.5-lightning-30b-a3b",
+  "profile_id": "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
+  "profile_name": "Q4_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "headline": "129.65 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q4_0); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "e6cfd0f93b6bee0af5f09798e3fd80011d94c2e0c05b4bbed38cbd3d9bf98714",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "e6cfd0f93b6bee0af5f09798e3fd80011d94c2e0c05b4bbed38cbd3d9bf98714",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

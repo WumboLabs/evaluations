@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
   "event_ids": [
-    "flint-v11-r9700-vulkan-batch06-2026-12-03"
+    "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "flint-v1-1-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

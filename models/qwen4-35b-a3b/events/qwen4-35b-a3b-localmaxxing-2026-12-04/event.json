@@ -1,0 +1,41 @@
+{
+  "slug": "qwen4-35b-a3b-localmaxxing-2026-12-04",
+  "event_id": "qwen4-35b-a3b-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "qwen4-35b-a3b",
+  "profile_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+  "profile_name": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "headline": "95.62 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (UD-IQ4_XS); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "8dd408cc368fcae92400e5e46b53472d2fc6a4909d279909cd91191bed018df7",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "8dd408cc368fcae92400e5e46b53472d2fc6a4909d279909cd91191bed018df7",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

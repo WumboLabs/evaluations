@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/glm-4-7-flash-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [glm-4-7-flash-localmaxxing-2026-12-04](events/glm-4-7-flash-localmaxxing-2026-12-04/REPORT.md)
 - 2026-12-03 — [GLM-4.7-Flash: Model/Core and Advanced Coding](events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/) — NOT_ASSIGNED; [glm-47-flash-r9700-vulkan-batch06-2026-12-03](events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-12-03 — [Arete-27B: Model/Core and Advanced Coding](../../../../models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/arete-27b/events/arete-27b-localmaxxing-2026-12-04/)
 
 ## Provenance
 

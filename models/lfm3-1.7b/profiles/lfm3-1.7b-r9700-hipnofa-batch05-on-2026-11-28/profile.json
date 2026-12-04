@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
   "event_ids": [
-    "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
+    "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+    "lfm3-1-7b-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

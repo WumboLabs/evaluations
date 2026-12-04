@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-11-28 — [Mellum2.1-12B-A2.5B-Thinking: Model/Core and Advanced Coding](../../../../models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/)
 
 [Supporting public evidence](supporting-evidence/) retains unindexed historical reports and reproduction artifacts without inventing new event identities.
 

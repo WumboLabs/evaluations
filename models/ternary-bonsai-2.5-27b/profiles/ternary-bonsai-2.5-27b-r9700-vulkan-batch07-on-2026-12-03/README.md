@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-12-03 — [Ternary Bonsai 2.5 27B: Model/Core and Advanced Coding](../../../../models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/ternary-bonsai-2.5-27b/events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04/)
 
 ## Provenance
 

@@ -1577,6 +1577,30 @@
   "profiles": [
     {
       "schema": "wumbolabs-eval-profile/2",
+      "model_id": "spark-x2.6-4b",
+      "model_display_name": "Spark-X2.6-4B",
+      "profile_id": "spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04",
+      "profile_display_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, dedicated LocalMaxxing",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "XHToken/Spark-X2.6-4B-GGUF; revision 9d716770ac7477776de5f891f70cdf98b003a5cd; GGUF Q4_K_M; 3543441312 bytes; sha256 91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning on (high); FlashAttention off; one slot; 16384 configured tokens; NVIDIA 595.112.07; dedicated LocalMaxxing benchmark, not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "specialized",
+      "profile_path": "models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04",
+      "event_ids": [
+        "spark-x2-6-4b-localmaxxing-2026-12-04"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Dedicated LocalMaxxing only; not the historical Spark WELP operating conditions."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
       "model_id": "gemma-4-12b",
       "model_display_name": "Gemma 4 12B IT",
       "profile_id": "gemma-4-12b-llamacpp-qat-q4-0",
@@ -3159,7 +3183,8 @@
       "current_status": "current",
       "profile_path": "models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
       "event_ids": [
-        "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05"
+        "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+        "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3183,7 +3208,8 @@
       "current_status": "current",
       "profile_path": "models/lfm3-1.7b/profiles/lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
       "event_ids": [
-        "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
+        "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+        "lfm3-1-7b-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3207,7 +3233,8 @@
       "current_status": "current",
       "profile_path": "models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
       "event_ids": [
-        "flint-v11-r9700-vulkan-batch06-2026-12-03"
+        "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "flint-v1-1-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3231,7 +3258,8 @@
       "current_status": "current",
       "profile_path": "models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
       "event_ids": [
-        "glm-47-flash-r9700-vulkan-batch06-2026-12-03"
+        "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "glm-4-7-flash-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3255,7 +3283,8 @@
       "current_status": "current",
       "profile_path": "models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
       "event_ids": [
-        "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03"
+        "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3303,7 +3332,8 @@
       "current_status": "current",
       "profile_path": "models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
       "event_ids": [
-        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03"
+        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "qwen4-35b-a3b-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3327,7 +3357,8 @@
       "current_status": "current",
       "profile_path": "models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03",
       "event_ids": [
-        "daisyrose-27b-r9700-vulkan-batch07-2026-12-03"
+        "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "daisyrose-27b-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3351,7 +3382,8 @@
       "current_status": "current",
       "profile_path": "models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
       "event_ids": [
-        "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03"
+        "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "ternary-bonsai-2-5-27b-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3375,7 +3407,8 @@
       "current_status": "current",
       "profile_path": "models/arete-27b/profiles/arete-27b-r9700-vulkan-batch07-on-2026-12-03",
       "event_ids": [
-        "arete-27b-r9700-vulkan-batch07-2026-12-03"
+        "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "arete-27b-localmaxxing-2026-12-04"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -3385,6 +3418,416 @@
     }
   ],
   "records": [
+    {
+      "slug": "qwen4-35b-a3b-localmaxxing-2026-12-04",
+      "event_id": "qwen4-35b-a3b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "qwen4-35b-a3b",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+      "profile_name": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "95.62 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (UD-IQ4_XS); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "8dd408cc368fcae92400e5e46b53472d2fc6a4909d279909cd91191bed018df7",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "8dd408cc368fcae92400e5e46b53472d2fc6a4909d279909cd91191bed018df7",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "daisyrose-27b-localmaxxing-2026-12-04",
+      "event_id": "daisyrose-27b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "daisyrose-27b",
+      "profile_id": "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "32.22 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/daisyrose-27b/events/daisyrose-27b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "03f6bd5801071a7d2c625b4a8380c50db7d8859407b454cccc95c3460b7f8a7a",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/daisyrose-27b/events/daisyrose-27b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/daisyrose-27b/events/daisyrose-27b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "03f6bd5801071a7d2c625b4a8380c50db7d8859407b454cccc95c3460b7f8a7a",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "ternary-bonsai-2-5-27b-localmaxxing-2026-12-04",
+      "event_id": "ternary-bonsai-2-5-27b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "ternary-bonsai-2.5-27b",
+      "profile_id": "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_name": "Q2_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "51.08 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q2_0); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "806f360a28cbb2fd317428bba98b94dd43bcc302a56404f7e7d252b3658b62bc",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-2-5-27b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "806f360a28cbb2fd317428bba98b94dd43bcc302a56404f7e7d252b3658b62bc",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "arete-27b-localmaxxing-2026-12-04",
+      "event_id": "arete-27b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "arete-27b",
+      "profile_id": "arete-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "30.96 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/arete-27b/events/arete-27b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "1ce42012ae67ca4cd5b824ded2da5a72cfaedf0d4ef51c6b3faa92eee5f682cc",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/arete-27b/events/arete-27b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/arete-27b/events/arete-27b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "1ce42012ae67ca4cd5b824ded2da5a72cfaedf0d4ef51c6b3faa92eee5f682cc",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "flint-v1-1-localmaxxing-2026-12-04",
+      "event_id": "flint-v1-1-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "flint-v1.1",
+      "profile_id": "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+      "profile_name": "UD-Q4_K_XL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning available, not configurable",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "105.51 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (UD-Q4_K_XL); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "5c60854f2b8f81a0a96803234d67906971ec44364d2a402276062a5ef474f217",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "5c60854f2b8f81a0a96803234d67906971ec44364d2a402276062a5ef474f217",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "glm-4-7-flash-localmaxxing-2026-12-04",
+      "event_id": "glm-4-7-flash-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "glm-4.7-flash",
+      "profile_id": "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "113.66 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/glm-4.7-flash/events/glm-4-7-flash-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "92353e6cefe7d36e96281d77333aea6275b6ad8365af435dd2680bf7424cc1e4",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/glm-4.7-flash/events/glm-4-7-flash-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/glm-4.7-flash/events/glm-4-7-flash-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "92353e6cefe7d36e96281d77333aea6275b6ad8365af435dd2680bf7424cc1e4",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+      "event_id": "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "nemotron-3.5-lightning-30b-a3b",
+      "profile_id": "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
+      "profile_name": "Q4_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "headline": "129.65 tok/s native generation on AMD Radeon AI PRO R9700 / Vulkan (Q4_0); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "e6cfd0f93b6bee0af5f09798e3fd80011d94c2e0c05b4bbed38cbd3d9bf98714",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "e6cfd0f93b6bee0af5f09798e3fd80011d94c2e0c05b4bbed38cbd3d9bf98714",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "spark-x2-6-4b-localmaxxing-2026-12-04",
+      "event_id": "spark-x2-6-4b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "spark-x2.6-4b",
+      "profile_id": "spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04",
+      "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, dedicated LocalMaxxing",
+      "profile_status": "specialized",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "105.56 tok/s native generation on NVIDIA GeForce RTX 5070 / CUDA (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/spark-x2.6-4b/events/spark-x2-6-4b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "492f6a40e563eeea45a32e07279a39e4a7d6577a5de78d1398ec82e3df32aadc",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/spark-x2.6-4b/events/spark-x2-6-4b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/spark-x2.6-4b/events/spark-x2-6-4b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "492f6a40e563eeea45a32e07279a39e4a7d6577a5de78d1398ec82e3df32aadc",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+      "event_id": "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "mellum2.1-12b-a2.5b-thinking",
+      "profile_id": "mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+      "headline": "130.83 tok/s native generation on AMD Radeon AI PRO R9700 / HIP-noFA (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "04ae37cc861d8d0474132350eb1e23f69ac0d7e570aca011743e701d41c3daca",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/mellum2.1-12b-a2.5b-thinking/events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "04ae37cc861d8d0474132350eb1e23f69ac0d7e570aca011743e701d41c3daca",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
+    {
+      "slug": "lfm3-1-7b-localmaxxing-2026-12-04",
+      "event_id": "lfm3-1-7b-localmaxxing-2026-12-04",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "lfm3-1.7b",
+      "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+      "profile_name": "Q8_0: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+      "headline": "184.84 tok/s native generation on AMD Radeon AI PRO R9700 / HIP-noFA (Q8_0); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "095e2ea1cad97323c1ba5d5da8fdba87a8163961dfb5db729d33ded773a8a81c",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "path": "models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04/REPORT.md",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      },
+      "body_source": {
+        "path": "models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04/REPORT.md",
+        "sha256": "095e2ea1cad97323c1ba5d5da8fdba87a8163961dfb5db729d33ded773a8a81c",
+        "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+      }
+    },
     {
       "slug": "qwen3.8-27b",
       "event_id": "initial-evaluation-2026-08-21",
@@ -8867,6 +9310,16 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "qwen4-35b-a3b-localmaxxing-2026-12-04",
+    "daisyrose-27b-localmaxxing-2026-12-04",
+    "ternary-bonsai-2-5-27b-localmaxxing-2026-12-04",
+    "arete-27b-localmaxxing-2026-12-04",
+    "flint-v1-1-localmaxxing-2026-12-04",
+    "glm-4-7-flash-localmaxxing-2026-12-04",
+    "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04",
+    "spark-x2-6-4b-localmaxxing-2026-12-04",
+    "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04",
+    "lfm3-1-7b-localmaxxing-2026-12-04",
     "ling-3-0-tiny-rtx5070-welp-reasoning-off-20260925",
     "ling-3-0-tiny-rtx5070-welp-reasoning-on-20260925",
     "ling-3-0-tiny-rtx5070-welp-characterization-20260924",

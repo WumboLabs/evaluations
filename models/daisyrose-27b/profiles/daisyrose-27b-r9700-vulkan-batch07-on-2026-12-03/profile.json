@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03",
   "event_ids": [
-    "daisyrose-27b-r9700-vulkan-batch07-2026-12-03"
+    "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "daisyrose-27b-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

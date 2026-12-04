@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/flint-v1-1-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [flint-v1-1-localmaxxing-2026-12-04](events/flint-v1-1-localmaxxing-2026-12-04/REPORT.md)
 - 2026-12-03 — [Recursive Flint v1.1: Model/Core and Advanced Coding](events/flint-v11-r9700-vulkan-batch06-2026-12-03/) — NOT_ASSIGNED; [flint-v11-r9700-vulkan-batch06-2026-12-03](events/flint-v11-r9700-vulkan-batch06-2026-12-03/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

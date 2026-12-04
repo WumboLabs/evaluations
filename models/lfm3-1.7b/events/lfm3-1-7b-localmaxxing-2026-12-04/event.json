@@ -1,0 +1,41 @@
+{
+  "slug": "lfm3-1-7b-localmaxxing-2026-12-04",
+  "event_id": "lfm3-1-7b-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "lfm3-1.7b",
+  "profile_id": "lfm3-1.7b-r9700-hipnofa-batch05-on-2026-11-28",
+  "profile_name": "Q8_0: llama.cpp / AMD Radeon AI PRO R9700 HIP-noFA, native reasoning ON",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "AMD Radeon AI PRO R9700 / HIP-noFA",
+  "headline": "184.84 tok/s native generation on AMD Radeon AI PRO R9700 / HIP-noFA (Q8_0); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "095e2ea1cad97323c1ba5d5da8fdba87a8163961dfb5db729d33ded773a8a81c",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "095e2ea1cad97323c1ba5d5da8fdba87a8163961dfb5db729d33ded773a8a81c",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "spark-x2-6-4b-localmaxxing-2026-12-04",
+  "event_id": "spark-x2-6-4b-localmaxxing-2026-12-04",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "spark-x2.6-4b",
+  "profile_id": "spark-x2.6-4b-rtx5070-cuda-localmaxxing-2026-12-04",
+  "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, dedicated LocalMaxxing",
+  "profile_status": "specialized",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "headline": "105.56 tok/s native generation on NVIDIA GeForce RTX 5070 / CUDA (Q4_K_M); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/spark-x2.6-4b/events/spark-x2-6-4b-localmaxxing-2026-12-04",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "492f6a40e563eeea45a32e07279a39e4a7d6577a5de78d1398ec82e3df32aadc",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not scientific acceptance or a WELP result."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "path": "models/spark-x2.6-4b/events/spark-x2-6-4b-localmaxxing-2026-12-04/REPORT.md",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  },
+  "body_source": {
+    "path": "models/spark-x2.6-4b/events/spark-x2-6-4b-localmaxxing-2026-12-04/REPORT.md",
+    "sha256": "492f6a40e563eeea45a32e07279a39e4a7d6577a5de78d1398ec82e3df32aadc",
+    "commit": "e3978d741f0e05b1e159cb7d832573a2d1ef39a8"
+  }
+}

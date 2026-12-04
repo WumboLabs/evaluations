@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-11-28 — [LFM3-1.7B: Model/Core and Advanced Coding](../../../../models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/lfm3-1.7b/events/lfm3-1-7b-localmaxxing-2026-12-04/)
 
 [Supporting public evidence](supporting-evidence/) retains unindexed historical reports and reproduction artifacts without inventing new event identities.
 

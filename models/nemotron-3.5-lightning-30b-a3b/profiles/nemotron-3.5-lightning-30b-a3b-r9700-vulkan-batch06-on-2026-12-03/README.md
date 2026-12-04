@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-12-03 — [NVIDIA Nemotron 3.5 Lightning 30B-A3B: Model/Core and Advanced Coding](../../../../models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/nemotron-3.5-lightning-30b-a3b/events/nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04/)
 
 ## Provenance
 

@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
   "event_ids": [
-    "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03"
+    "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+    "nemotron-3-5-lightning-30b-a3b-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

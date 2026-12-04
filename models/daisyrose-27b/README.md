@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/daisyrose-27b-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [daisyrose-27b-localmaxxing-2026-12-04](events/daisyrose-27b-localmaxxing-2026-12-04/REPORT.md)
 - 2026-12-03 — [DaisyRose-27B: Model/Core and Advanced Coding](events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03/) — NOT_ASSIGNED; [daisyrose-27b-r9700-vulkan-batch07-2026-12-03](events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

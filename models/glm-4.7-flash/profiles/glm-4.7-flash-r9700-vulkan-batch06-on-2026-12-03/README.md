@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-12-03 — [GLM-4.7-Flash: Model/Core and Advanced Coding](../../../../models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/glm-4.7-flash/events/glm-4-7-flash-localmaxxing-2026-12-04/)
 
 ## Provenance
 

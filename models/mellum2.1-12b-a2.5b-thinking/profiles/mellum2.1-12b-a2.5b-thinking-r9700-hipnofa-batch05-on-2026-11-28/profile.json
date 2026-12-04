@@ -14,7 +14,8 @@
   "current_status": "current",
   "profile_path": "models/mellum2.1-12b-a2.5b-thinking/profiles/mellum2.1-12b-a2.5b-thinking-r9700-hipnofa-batch05-on-2026-11-28",
   "event_ids": [
-    "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05"
+    "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
+    "mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04"
   ],
   "publication_provenance": {
     "kind": "native",

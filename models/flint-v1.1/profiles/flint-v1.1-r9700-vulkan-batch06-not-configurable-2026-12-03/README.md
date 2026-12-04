@@ -17,6 +17,7 @@
 ## Events
 
 - 2026-12-03 — [Recursive Flint v1.1: Model/Core and Advanced Coding](../../../../models/flint-v1.1/events/flint-v11-r9700-vulkan-batch06-2026-12-03/)
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](../../../../models/flint-v1.1/events/flint-v1-1-localmaxxing-2026-12-04/)
 
 ## Provenance
 

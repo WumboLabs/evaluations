@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-04 — [Dedicated LocalMaxxing speed benchmark](events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04](events/mellum2-1-12b-a2-5b-thinking-localmaxxing-2026-12-04/REPORT.md)
 - 2026-11-28 — [Mellum2.1-12B-A2.5B-Thinking: Model/Core and Advanced Coding](events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/) — NOT_ASSIGNED; [mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05](events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.
