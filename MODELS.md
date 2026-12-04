@@ -48,3 +48,7 @@
 | [GLM-4.7-Flash](models/glm-4.7-flash/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/glm-4-7-flash/) |
 | [NVIDIA Nemotron 3.5 Lightning 30B-A3B](models/nemotron-3.5-lightning-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-lightning-30b-a3b/) |
 | [Spark-X2.6-4B](models/spark-x2.6-4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/spark-x2-6-4b/) |
+| [Qwen4-35B-A3B](models/qwen4-35b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen4-35b-a3b/) |
+| [DaisyRose-27B](models/daisyrose-27b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/daisyrose-27b/) |
+| [Ternary Bonsai 2.5 27B](models/ternary-bonsai-2.5-27b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/ternary-bonsai-2-5-27b/) |
+| [Arete-27B](models/arete-27b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/arete-27b/) |

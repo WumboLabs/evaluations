@@ -1,0 +1,30 @@
+{
+  "model_id": "ternary-bonsai-2.5-27b",
+  "display_name": "Ternary Bonsai 2.5 27B",
+  "vendor": "PrismML",
+  "weight": 45,
+  "website_slug": "ternary-bonsai-2-5-27b",
+  "website_url": "https://wumbolabs.dev/evaluations/ternary-bonsai-2-5-27b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "capabilities": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "serving-profile": null,
+    "specialized": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "practical-use": null,
+    "context": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "reliability": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03"
+    ],
+    "event_ids": [
+      "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03"
+    ]
+  },
+  "context_summary": "8/8 Practical Context probes passed (practical-context/3). Measured 99.219–99.719% of task-specific prompt targets; largest rendered prompt 8,169 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

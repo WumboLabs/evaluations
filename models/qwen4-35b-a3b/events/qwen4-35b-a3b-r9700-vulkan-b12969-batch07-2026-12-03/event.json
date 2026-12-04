@@ -1,0 +1,52 @@
+{
+  "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+  "event_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+  "event_date": "2026-12-03",
+  "record_date": "2026-12-03",
+  "model_id": "qwen4-35b-a3b",
+  "profile_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+  "profile_name": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 50 PASS / 9 FAIL / 0 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED across three frozen tasks.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "7535d3b45a6faff6262ebfccaabe26256155240fe4b708938416fc323e8e5ce0",
+    "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376",
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/website-publication.json",
+    "sha256": "9f8a3e24f9c0a60ab2bee92d9cf543b3d54d00d32226da4fff97477f5e2a4371",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376"
+  },
+  "body_source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md",
+    "sha256": "7535d3b45a6faff6262ebfccaabe26256155240fe4b708938416fc323e8e5ce0",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376"
+  }
+}

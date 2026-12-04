@@ -1,0 +1,30 @@
+{
+  "model_id": "daisyrose-27b",
+  "display_name": "DaisyRose-27B",
+  "vendor": "RadixArk",
+  "weight": 44,
+  "website_slug": "daisyrose-27b",
+  "website_url": "https://wumbolabs.dev/evaluations/daisyrose-27b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "capabilities": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "serving-profile": null,
+    "specialized": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "practical-use": null,
+    "context": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "reliability": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03"
+    ],
+    "event_ids": [
+      "daisyrose-27b-r9700-vulkan-batch07-2026-12-03"
+    ]
+  },
+  "context_summary": "8/8 Practical Context probes passed (practical-context/3). Measured 99.219–99.719% of task-specific prompt targets; largest rendered prompt 8,169 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

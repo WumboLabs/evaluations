@@ -1452,6 +1452,126 @@
         ]
       },
       "context_summary": "Eight bounded practical-context/3 probes; 99.040–99.683% of task-specific targets, largest rendered prompt 8,166 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "qwen4-35b-a3b",
+      "display_name": "Qwen4-35B-A3B",
+      "vendor": "Qwen",
+      "weight": 43,
+      "website_slug": "qwen4-35b-a3b",
+      "website_url": "https://wumbolabs.dev/evaluations/qwen4-35b-a3b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "capabilities": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "serving-profile": null,
+        "specialized": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "practical-use": null,
+        "context": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "reliability": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03"
+        ],
+        "event_ids": [
+          "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03"
+        ]
+      },
+      "context_summary": "7/8 Practical Context probes passed (practical-context/3). Measured 99.170–99.658% of task-specific prompt targets; largest rendered prompt 8,164 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "daisyrose-27b",
+      "display_name": "DaisyRose-27B",
+      "vendor": "RadixArk",
+      "weight": 44,
+      "website_slug": "daisyrose-27b",
+      "website_url": "https://wumbolabs.dev/evaluations/daisyrose-27b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "capabilities": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "serving-profile": null,
+        "specialized": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "practical-use": null,
+        "context": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "reliability": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03"
+        ],
+        "event_ids": [
+          "daisyrose-27b-r9700-vulkan-batch07-2026-12-03"
+        ]
+      },
+      "context_summary": "8/8 Practical Context probes passed (practical-context/3). Measured 99.219–99.719% of task-specific prompt targets; largest rendered prompt 8,169 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "ternary-bonsai-2.5-27b",
+      "display_name": "Ternary Bonsai 2.5 27B",
+      "vendor": "PrismML",
+      "weight": 45,
+      "website_slug": "ternary-bonsai-2-5-27b",
+      "website_url": "https://wumbolabs.dev/evaluations/ternary-bonsai-2-5-27b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "capabilities": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "serving-profile": null,
+        "specialized": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "practical-use": null,
+        "context": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "reliability": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03"
+        ],
+        "event_ids": [
+          "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03"
+        ]
+      },
+      "context_summary": "8/8 Practical Context probes passed (practical-context/3). Measured 99.219–99.719% of task-specific prompt targets; largest rendered prompt 8,169 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "arete-27b",
+      "display_name": "Arete-27B",
+      "vendor": "Nous Research",
+      "weight": 46,
+      "website_slug": "arete-27b",
+      "website_url": "https://wumbolabs.dev/evaluations/arete-27b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "capabilities": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "serving-profile": null,
+        "specialized": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "practical-use": null,
+        "context": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "reliability": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "arete-27b-r9700-vulkan-batch07-on-2026-12-03"
+        ],
+        "event_ids": [
+          "arete-27b-r9700-vulkan-batch07-2026-12-03"
+        ]
+      },
+      "context_summary": "8/8 Practical Context probes passed (practical-context/3). Measured 99.219–99.719% of task-specific prompt targets; largest rendered prompt 8,169 tokens. Configured 16,384 is not a useful-context default or maximum."
     }
   ],
   "profiles": [
@@ -3165,6 +3285,102 @@
         "kind": "native",
         "published_date": "2026-12-04",
         "note": "Original evaluated profile revision a7a77469f1ee1d6e087b1eedd9f411c7040f26320c6151914d799703f7929e19; website publication DEFERRED_BY_OWNER."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen4-35b-a3b",
+      "model_display_name": "Qwen4-35B-A3B",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+      "profile_display_name": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12969-74e7f44650e264c311e777cd894e24f9847dc050",
+      "artifact": "unsloth/Qwen4-35B-A3B-GGUF; revision 0813a7b787906bca5b033be7a99fc952497374c5; GGUF UD-IQ4_XS; 20,516,282,464 bytes, SHA-256 513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c; 11,520,258,240 bytes, SHA-256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+      "artifact_precision": "UD-IQ4_XS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning ON, native high default; FlashAttention on; one slot; 16,384 configured tokens. 42/42 layers GPU-offloaded; n-gram table explicitly CPU-mapped, not proven resident in physical RAM. Kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+      "event_ids": [
+        "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision ec1753dddf70df5ad3d13a1eb1a4a5caca04994be647773cd744f12f66d2d9c0."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "daisyrose-27b",
+      "model_display_name": "DaisyRose-27B",
+      "profile_id": "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "RadixArk/DaisyRose-27B-GGUF; revision 2d4e6ad913f39b085e4eb5a60a32718399b8cb8e; GGUF Q4_K_M; 16,619,308,512 bytes, SHA-256 620ce36cbec7634d41e0edfdb60fd1508979bf15e2628dd891a38e97ddaf8148",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning ON, native xhigh; FlashAttention on; one slot; 16,384 configured tokens. 66/66 layers GPU-offloaded. Kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/daisyrose-27b/profiles/daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "event_ids": [
+        "daisyrose-27b-r9700-vulkan-batch07-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision e3073df18786708272d629ea41fc881505c8f26734f3e4e8f97ebd2fb707ca61."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "ternary-bonsai-2.5-27b",
+      "model_display_name": "Ternary Bonsai 2.5 27B",
+      "profile_id": "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_display_name": "Q2_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF; revision 28a7093cc25bc151cc2b284c5570f12ce343fdcf; GGUF Q2_0; 7,673,194,848 bytes, SHA-256 84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+      "artifact_precision": "Q2_0",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning ON, native xhigh; FlashAttention on; one slot; 16,384 configured tokens. 65/65 layers GPU-offloaded; official upstream-compatible Hadamard-basis Q2_0 packing. Kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/ternary-bonsai-2.5-27b/profiles/ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "event_ids": [
+        "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision 67744c3a00a6342ce367aae0ece1d397e2d628a72bc596f7924bbc07806dd9b2."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "arete-27b",
+      "model_display_name": "Arete-27B",
+      "profile_id": "arete-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "bartowski/NousResearch_Arete-27B-GGUF; revision 9762c8502a79bd2b8634735d75f426b9febe092c; GGUF Q4_K_M; 17,203,416,064 bytes, SHA-256 6f186a1fe0c4f741acb3a35b5df96bc2fc7279651f48500246e56079418f091b",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning ON, native xhigh; FlashAttention on; one slot; 16,384 configured tokens. 65/65 layers GPU-offloaded. Kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/arete-27b/profiles/arete-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "event_ids": [
+        "arete-27b-r9700-vulkan-batch07-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision 62dbf63886f0c4c48ce4d53ec811866699d19fd5ccb8a70a643ac5869edd5b79."
       }
     }
   ],
@@ -7534,6 +7750,214 @@
         "sha256": "af4dc48311fe9cdab51baebd301fd42cb2afc94d6c18f077dbab6e18d9555189",
         "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568"
       }
+    },
+    {
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+      "event_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen4-35B-A3B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "qwen4-35b-a3b",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+      "profile_name": "UD-IQ4_XS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native high default",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 50 PASS / 9 FAIL / 0 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED across three frozen tasks.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "7535d3b45a6faff6262ebfccaabe26256155240fe4b708938416fc323e8e5ce0",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376",
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/website-publication.json",
+        "sha256": "9f8a3e24f9c0a60ab2bee92d9cf543b3d54d00d32226da4fff97477f5e2a4371",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      },
+      "body_source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03/REPORT.md",
+        "sha256": "7535d3b45a6faff6262ebfccaabe26256155240fe4b708938416fc323e8e5ce0",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      }
+    },
+    {
+      "slug": "eval-daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+      "event_id": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "DaisyRose-27B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "daisyrose-27b",
+      "profile_id": "daisyrose-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 54 PASS / 4 FAIL / 1 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 2 PASS / 0 FAIL / 1 BUDGET_LIMITED across three frozen tasks.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/daisyrose-27b/events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "fe0f20a1b874c8e7ee19c25701907a2fb486e44504bdce8209c0574cba0011fd",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376",
+        "path": "models/daisyrose-27b/events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/daisyrose-27b/events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/daisyrose-27b/events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03/website-publication.json",
+        "sha256": "e6b1fccab2dfa7df2a904b50f383faa6ea705d53d2c9e6b9e0c1d29c2e7cf43e",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      },
+      "body_source": {
+        "path": "models/daisyrose-27b/events/daisyrose-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+        "sha256": "fe0f20a1b874c8e7ee19c25701907a2fb486e44504bdce8209c0574cba0011fd",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      }
+    },
+    {
+      "slug": "eval-ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+      "event_id": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "Ternary Bonsai 2.5 27B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "ternary-bonsai-2.5-27b",
+      "profile_id": "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_name": "Q2_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 54 PASS / 3 FAIL / 2 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED across three frozen tasks.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "709c0d7aff11a9801bb9aaae0bc50a134909148e8c4d546487a23c805a317357",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376",
+        "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/website-publication.json",
+        "sha256": "13b5f53b6dc39a87b4448c83b657b2598d87ea3e745c95b71a03b6f11cf1e68b",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      },
+      "body_source": {
+        "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+        "sha256": "709c0d7aff11a9801bb9aaae0bc50a134909148e8c4d546487a23c805a317357",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      }
+    },
+    {
+      "slug": "eval-arete-27b-r9700-vulkan-batch07-2026-12-03",
+      "event_id": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "Arete-27B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "arete-27b",
+      "profile_id": "arete-27b-r9700-vulkan-batch07-on-2026-12-03",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 55 PASS / 4 FAIL / 0 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED across three frozen tasks.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "43ca9af5db6be4d5168b5f3d18122fcf5fc55edbd0cbed542508d4edc44c6f47",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376",
+        "path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/website-publication.json",
+        "sha256": "d1d9135c31a70b048177204ce8f1d72370d15055d29b9da5da23b5b3f833b371",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      },
+      "body_source": {
+        "path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+        "sha256": "43ca9af5db6be4d5168b5f3d18122fcf5fc55edbd0cbed542508d4edc44c6f47",
+        "commit": "934bbf07d56800d4793951a160a797f89df58376"
+      }
     }
   ],
   "shared_events": [
@@ -8530,6 +8954,10 @@
     "flint-v11-r9700-vulkan-batch06-2026-12-03",
     "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
     "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
-    "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
+    "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+    "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
+    "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "arete-27b-r9700-vulkan-batch07-2026-12-03"
   ]
 }

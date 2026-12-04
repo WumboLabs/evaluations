@@ -1,0 +1,52 @@
+{
+  "slug": "eval-ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+  "event_id": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+  "event_type": "welp-recharacterization",
+  "event_title": "Ternary Bonsai 2.5 27B: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+  "event_date": "2026-12-03",
+  "record_date": "2026-12-03",
+  "model_id": "ternary-bonsai-2.5-27b",
+  "profile_id": "ternary-bonsai-2.5-27b-r9700-vulkan-batch07-on-2026-12-03",
+  "profile_name": "Q2_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 54 PASS / 3 FAIL / 2 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED across three frozen tasks.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "709c0d7aff11a9801bb9aaae0bc50a134909148e8c4d546487a23c805a317357",
+    "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376",
+    "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md"
+  },
+  "source": {
+    "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/website-publication.json",
+    "sha256": "13b5f53b6dc39a87b4448c83b657b2598d87ea3e745c95b71a03b6f11cf1e68b",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376"
+  },
+  "body_source": {
+    "path": "models/ternary-bonsai-2.5-27b/events/ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+    "sha256": "709c0d7aff11a9801bb9aaae0bc50a134909148e8c4d546487a23c805a317357",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "eval-arete-27b-r9700-vulkan-batch07-2026-12-03",
+  "event_id": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+  "event_type": "welp-recharacterization",
+  "event_title": "Arete-27B: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment",
+  "event_date": "2026-12-03",
+  "record_date": "2026-12-03",
+  "model_id": "arete-27b",
+  "profile_id": "arete-27b-r9700-vulkan-batch07-on-2026-12-03",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, reasoning ON, native xhigh",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 55 PASS / 4 FAIL / 0 BUDGET_LIMITED across 59 capabilities; two measured performance workloads. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED across three frozen tasks.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "arete-27b-r9700-vulkan-batch07-2026-12-03",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "43ca9af5db6be4d5168b5f3d18122fcf5fc55edbd0cbed542508d4edc44c6f47",
+    "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 43c7c4e61fb4bfdaf30a2f0d4bdc0b3fa07ae86f796b70e4dbd8af3ba08a2c7d."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376",
+    "path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/934bbf07d56800d4793951a160a797f89df58376/models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md"
+  },
+  "source": {
+    "path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/website-publication.json",
+    "sha256": "d1d9135c31a70b048177204ce8f1d72370d15055d29b9da5da23b5b3f833b371",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376"
+  },
+  "body_source": {
+    "path": "models/arete-27b/events/arete-27b-r9700-vulkan-batch07-2026-12-03/REPORT.md",
+    "sha256": "43ca9af5db6be4d5168b5f3d18122fcf5fc55edbd0cbed542508d4edc44c6f47",
+    "commit": "934bbf07d56800d4793951a160a797f89df58376"
+  }
+}
