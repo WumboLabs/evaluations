@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "flint-v1.1",
+  "model_display_name": "Recursive Flint v1.1",
+  "profile_id": "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+  "profile_display_name": "UD-Q4_K_XL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning available, not configurable",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "unsloth/flint-v1.1-GGUF; revision 3a53d35c54c9cc25c24d535df4d262e10ab04b33; GGUF UD-Q4_K_XL; 25105479424 bytes; sha256 22053cd4ac82aeb5b2cef4254e0d729635e0e9741796633788fbb9a06e577d59",
+  "artifact_precision": "UD-Q4_K_XL",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "Native reasoning available, not configurable; FlashAttention on; 50/50 transformer layers GPU-resident; one slot; 16384 configured tokens; kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+  "event_ids": [
+    "flint-v11-r9700-vulkan-batch06-2026-12-03"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "note": "Original evaluated profile revision 69bd315b8db313995abdd9e259f9f08135d0169067938e517da427bd29156249; website publication DEFERRED_BY_OWNER."
+  }
+}

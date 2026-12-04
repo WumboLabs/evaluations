@@ -1332,6 +1332,96 @@
         ]
       },
       "context_summary": "All eight native practical-context/3 checkpoints are bounded probes: 99.056–99.597% of task-specific targets; largest rendered prompt 8,159 tokens. Configured 16,384 tokens is neither a validated useful-context default nor a maximum-context result."
+    },
+    {
+      "model_id": "flint-v1.1",
+      "display_name": "Recursive Flint v1.1",
+      "vendor": "RecursiveSI",
+      "weight": 39,
+      "website_slug": "flint-v1-1",
+      "website_url": "https://wumbolabs.dev/evaluations/flint-v1-1/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "capabilities": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "serving-profile": null,
+        "specialized": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "practical-use": null,
+        "context": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "reliability": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03"
+        ],
+        "event_ids": [
+          "flint-v11-r9700-vulkan-batch06-2026-12-03"
+        ]
+      },
+      "context_summary": "Eight bounded practical-context/3 probes; 99.084–99.674% of task-specific targets, largest rendered prompt 8,148 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "glm-4.7-flash",
+      "display_name": "GLM-4.7-Flash",
+      "vendor": "Z.ai",
+      "weight": 40,
+      "website_slug": "glm-4-7-flash",
+      "website_url": "https://wumbolabs.dev/evaluations/glm-4-7-flash/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "capabilities": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "serving-profile": null,
+        "specialized": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "practical-use": null,
+        "context": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "reliability": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03"
+        ],
+        "event_ids": [
+          "glm-47-flash-r9700-vulkan-batch06-2026-12-03"
+        ]
+      },
+      "context_summary": "Eight bounded practical-context/3 probes; 99.105–99.548% of task-specific targets, largest rendered prompt 8,155 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "nemotron-3.5-lightning-30b-a3b",
+      "display_name": "NVIDIA Nemotron 3.5 Lightning 30B-A3B",
+      "vendor": "NVIDIA",
+      "weight": 41,
+      "website_slug": "nemotron-3-5-lightning-30b-a3b",
+      "website_url": "https://wumbolabs.dev/evaluations/nemotron-3-5-lightning-30b-a3b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "capabilities": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "serving-profile": null,
+        "specialized": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "practical-use": null,
+        "context": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "reliability": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03"
+        ],
+        "event_ids": [
+          "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03"
+        ]
+      },
+      "context_summary": "Eight bounded practical-context/3 probes; 99.137–99.731% of task-specific targets, largest rendered prompt 8,170 tokens. Configured 16,384 is not a useful-context default or maximum."
     }
   ],
   "profiles": [
@@ -2949,6 +3039,78 @@
         "kind": "native",
         "published_date": "2026-11-30",
         "note": "Original evaluated profile revision 3d2a7ba48261a3fa43687ccc4eb0a598d0961bffa73dd7b47c175f4b6f6f44d4; execution-attribution reconciliation SHA-256 b623a6d280858fb0df7602a2da26ad5f0f3797379fc9140ecfffd4732e8f25a3."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "flint-v1.1",
+      "model_display_name": "Recursive Flint v1.1",
+      "profile_id": "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+      "profile_display_name": "UD-Q4_K_XL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning available, not configurable",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "unsloth/flint-v1.1-GGUF; revision 3a53d35c54c9cc25c24d535df4d262e10ab04b33; GGUF UD-Q4_K_XL; 25105479424 bytes; sha256 22053cd4ac82aeb5b2cef4254e0d729635e0e9741796633788fbb9a06e577d59",
+      "artifact_precision": "UD-Q4_K_XL",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning available, not configurable; FlashAttention on; 50/50 transformer layers GPU-resident; one slot; 16384 configured tokens; kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/flint-v1.1/profiles/flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+      "event_ids": [
+        "flint-v11-r9700-vulkan-batch06-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision 69bd315b8db313995abdd9e259f9f08135d0169067938e517da427bd29156249; website publication DEFERRED_BY_OWNER."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "glm-4.7-flash",
+      "model_display_name": "GLM-4.7-Flash",
+      "profile_id": "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "unsloth/GLM-4.7-Flash-GGUF; revision 0d32489ecb9db6d2a4fc93bd27ef01519f95474d; GGUF Q4_K_M; 18312339808 bytes; sha256 29837ed2c0fc5f51981adf8ac8083fcf80743c598381f13e9f06cbad0498b174",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning ON; FlashAttention on; 48/48 transformer layers GPU-resident; one slot; 16384 configured tokens; kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/glm-4.7-flash/profiles/glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
+      "event_ids": [
+        "glm-47-flash-r9700-vulkan-batch06-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision 1790d0e50cc3bbfe4510ff3a079055487c52093e6cdb58ae832825df498c5f1f; website publication DEFERRED_BY_OWNER."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemotron-3.5-lightning-30b-a3b",
+      "model_display_name": "NVIDIA Nemotron 3.5 Lightning 30B-A3B",
+      "profile_id": "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
+      "profile_display_name": "Q4_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF; revision 75d8aba6a80eb9481ae3802f39ed8abb06d6e2e0; GGUF Q4_0; 18898091616 bytes; sha256 b09a3de2c7459c63590e23f4ddc52670d12dc7c28fd834e71cb6c917423b133b",
+      "artifact_precision": "Q4_0",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "Native reasoning ON; FlashAttention on; 53/53 transformer layers GPU-resident; one slot; 16384 configured tokens; kernel 7.3.6-200.fc44.x86_64; Mesa RADV 26.2.8-1.fc44. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemotron-3.5-lightning-30b-a3b/profiles/nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
+      "event_ids": [
+        "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision cad697db03a54ceda3a999eddb7de07de68be24f7e6866b197ab393de7742ea5; website publication DEFERRED_BY_OWNER."
       }
     }
   ],
@@ -7110,6 +7272,162 @@
         "sha256": "a7d519d3d598867dda2009cc3b55528b453c876c85d1e815e97f95a3cee3f1d0",
         "commit": "2798b731bdc686f0e47b7c36b477aa89aa7f90ae"
       }
+    },
+    {
+      "slug": "eval-flint-v11-r9700-vulkan-batch06-2026-12-03",
+      "event_id": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "Recursive Flint v1.1: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment; website DEFERRED_BY_OWNER",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "flint-v1.1",
+      "profile_id": "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03",
+      "profile_name": "UD-Q4_K_XL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning available, not configurable",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 52 PASS, 4 FAIL, 3 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3 PASS / 0 FAIL across three frozen tasks (coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/flint-v1.1/events/flint-v11-r9700-vulkan-batch06-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "cedcb959316c9388f73cc7c1b3fe7f54696c842f7bd32174e3746d3b00d2b163",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 65ae627652dff98bf3413fe884641190d5bceac4d535df175e5b5de7e5682377. Website publication DEFERRED_BY_OWNER."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9",
+        "path": "models/flint-v1.1/events/flint-v11-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/ad87adbd181ef3566004ad8d095f73c325142aa9/models/flint-v1.1/events/flint-v11-r9700-vulkan-batch06-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/flint-v1.1/events/flint-v11-r9700-vulkan-batch06-2026-12-03/website-publication.json",
+        "sha256": "497317b6e5b11f480178c528461177d851527b3a5a410b95e272058ba04ee416",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+      },
+      "body_source": {
+        "path": "models/flint-v1.1/events/flint-v11-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+        "sha256": "cedcb959316c9388f73cc7c1b3fe7f54696c842f7bd32174e3746d3b00d2b163",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+      }
+    },
+    {
+      "slug": "eval-glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+      "event_id": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "GLM-4.7-Flash: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment; website DEFERRED_BY_OWNER",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "glm-4.7-flash",
+      "profile_id": "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 47 PASS, 10 FAIL, 2 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 2 PASS / 1 FAIL across three frozen tasks (coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "9555f7a338cfa724621dba6722df4a2a90ea8fd03c3b1ebc7b509b06142b804e",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 65ae627652dff98bf3413fe884641190d5bceac4d535df175e5b5de7e5682377. Website publication DEFERRED_BY_OWNER."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9",
+        "path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/ad87adbd181ef3566004ad8d095f73c325142aa9/models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/website-publication.json",
+        "sha256": "0bc1d72139b95b2d349c596a35b50634363b79d625ab709658d4a492166933dd",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+      },
+      "body_source": {
+        "path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+        "sha256": "9555f7a338cfa724621dba6722df4a2a90ea8fd03c3b1ebc7b509b06142b804e",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+      }
+    },
+    {
+      "slug": "eval-nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+      "event_id": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+      "event_type": "welp-recharacterization",
+      "event_title": "NVIDIA Nemotron 3.5 Lightning 30B-A3B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment; website DEFERRED_BY_OWNER",
+      "event_date": "2026-12-03",
+      "record_date": "2026-12-03",
+      "model_id": "nemotron-3.5-lightning-30b-a3b",
+      "profile_id": "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
+      "profile_name": "Q4_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 51 PASS, 5 FAIL, 3 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3 PASS / 0 FAIL across three frozen tasks (coding-advanced/2).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "350c0e3ba482e3857e3f4bf62c59904af6c0d91cb1240088f04b0a96f7ca1d6a",
+        "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 65ae627652dff98bf3413fe884641190d5bceac4d535df175e5b5de7e5682377. Website publication DEFERRED_BY_OWNER."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9",
+        "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/ad87adbd181ef3566004ad8d095f73c325142aa9/models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md"
+      },
+      "source": {
+        "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/website-publication.json",
+        "sha256": "ad158b9ca084833c9bb0cc5a6aeee73c80eb1da1e64a80dcb2c7e7806142bc66",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+      },
+      "body_source": {
+        "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+        "sha256": "350c0e3ba482e3857e3f4bf62c59904af6c0d91cb1240088f04b0a96f7ca1d6a",
+        "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+      }
     }
   ],
   "shared_events": [
@@ -8102,6 +8420,9 @@
     "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
     "gemma-4-31b-it-r9700-vulkan-off-2026-11-27",
     "mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05",
-    "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05"
+    "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
+    "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03"
   ]
 }

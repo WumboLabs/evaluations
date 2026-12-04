@@ -1,0 +1,30 @@
+{
+  "model_id": "glm-4.7-flash",
+  "display_name": "GLM-4.7-Flash",
+  "vendor": "Z.ai",
+  "weight": 40,
+  "website_slug": "glm-4-7-flash",
+  "website_url": "https://wumbolabs.dev/evaluations/glm-4-7-flash/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "capabilities": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "serving-profile": null,
+    "specialized": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "practical-use": null,
+    "context": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "reliability": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03"
+    ],
+    "event_ids": [
+      "glm-47-flash-r9700-vulkan-batch06-2026-12-03"
+    ]
+  },
+  "context_summary": "Eight bounded practical-context/3 probes; 99.105–99.548% of task-specific targets, largest rendered prompt 8,155 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

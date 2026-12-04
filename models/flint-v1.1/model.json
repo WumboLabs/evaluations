@@ -1,0 +1,30 @@
+{
+  "model_id": "flint-v1.1",
+  "display_name": "Recursive Flint v1.1",
+  "vendor": "RecursiveSI",
+  "weight": 39,
+  "website_slug": "flint-v1-1",
+  "website_url": "https://wumbolabs.dev/evaluations/flint-v1-1/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "capabilities": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "serving-profile": null,
+    "specialized": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "practical-use": null,
+    "context": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "reliability": "flint-v11-r9700-vulkan-batch06-2026-12-03",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "flint-v1.1-r9700-vulkan-batch06-not-configurable-2026-12-03"
+    ],
+    "event_ids": [
+      "flint-v11-r9700-vulkan-batch06-2026-12-03"
+    ]
+  },
+  "context_summary": "Eight bounded practical-context/3 probes; 99.084–99.674% of task-specific targets, largest rendered prompt 8,148 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

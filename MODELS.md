@@ -44,3 +44,6 @@
 | [Gemma 4 31B IT](models/gemma-4-31b-it/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gemma-4-31b-it/) |
 | [Mellum2.1-12B-A2.5B-Thinking](models/mellum2.1-12b-a2.5b-thinking/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/) |
 | [LFM3-1.7B](models/lfm3-1.7b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/lfm3-1.7b/) |
+| [Recursive Flint v1.1](models/flint-v1.1/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/flint-v1-1/) |
+| [GLM-4.7-Flash](models/glm-4.7-flash/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/glm-4-7-flash/) |
+| [NVIDIA Nemotron 3.5 Lightning 30B-A3B](models/nemotron-3.5-lightning-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-lightning-30b-a3b/) |

@@ -1,0 +1,52 @@
+{
+  "slug": "eval-glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+  "event_id": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+  "event_type": "welp-recharacterization",
+  "event_title": "GLM-4.7-Flash: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment; website DEFERRED_BY_OWNER",
+  "event_date": "2026-12-03",
+  "record_date": "2026-12-03",
+  "model_id": "glm-4.7-flash",
+  "profile_id": "glm-4.7-flash-r9700-vulkan-batch06-on-2026-12-03",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 47 PASS, 10 FAIL, 2 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 2 PASS / 1 FAIL across three frozen tasks (coding-advanced/2).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "9555f7a338cfa724621dba6722df4a2a90ea8fd03c3b1ebc7b509b06142b804e",
+    "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 65ae627652dff98bf3413fe884641190d5bceac4d535df175e5b5de7e5682377. Website publication DEFERRED_BY_OWNER."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9",
+    "path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/ad87adbd181ef3566004ad8d095f73c325142aa9/models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md"
+  },
+  "source": {
+    "path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/website-publication.json",
+    "sha256": "0bc1d72139b95b2d349c596a35b50634363b79d625ab709658d4a492166933dd",
+    "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+  },
+  "body_source": {
+    "path": "models/glm-4.7-flash/events/glm-47-flash-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+    "sha256": "9555f7a338cfa724621dba6722df4a2a90ea8fd03c3b1ebc7b509b06142b804e",
+    "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+  }
+}

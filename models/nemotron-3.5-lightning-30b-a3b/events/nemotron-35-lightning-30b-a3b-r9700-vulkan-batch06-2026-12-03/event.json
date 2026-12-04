@@ -1,0 +1,52 @@
+{
+  "slug": "eval-nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+  "event_id": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+  "event_type": "welp-recharacterization",
+  "event_title": "NVIDIA Nemotron 3.5 Lightning 30B-A3B: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact R9700 Vulkan deployment; website DEFERRED_BY_OWNER",
+  "event_date": "2026-12-03",
+  "record_date": "2026-12-03",
+  "model_id": "nemotron-3.5-lightning-30b-a3b",
+  "profile_id": "nemotron-3.5-lightning-30b-a3b-r9700-vulkan-batch06-on-2026-12-03",
+  "profile_name": "Q4_0: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan, native reasoning ON",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 51 PASS, 5 FAIL, 3 BUDGET_LIMITED across 59 capability identities; two separate performance workloads measured. Advanced Coding: 3 PASS / 0 FAIL across three frozen tasks (coding-advanced/2).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "350c0e3ba482e3857e3f4bf62c59904af6c0d91cb1240088f04b0a96f7ca1d6a",
+    "note": "Direct owner scientific acceptance (2026-12-04 UTC), decision-source SHA-256 65ae627652dff98bf3413fe884641190d5bceac4d535df175e5b5de7e5682377. Website publication DEFERRED_BY_OWNER."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9",
+    "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/ad87adbd181ef3566004ad8d095f73c325142aa9/models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md"
+  },
+  "source": {
+    "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/website-publication.json",
+    "sha256": "ad158b9ca084833c9bb0cc5a6aeee73c80eb1da1e64a80dcb2c7e7806142bc66",
+    "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+  },
+  "body_source": {
+    "path": "models/nemotron-3.5-lightning-30b-a3b/events/nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03/REPORT.md",
+    "sha256": "350c0e3ba482e3857e3f4bf62c59904af6c0d91cb1240088f04b0a96f7ca1d6a",
+    "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
+  }
+}
