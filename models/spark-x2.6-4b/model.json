@@ -1,0 +1,30 @@
+{
+  "model_id": "spark-x2.6-4b",
+  "display_name": "Spark-X2.6-4B",
+  "vendor": "XHToken (SparkLLM Team, iFlytek)",
+  "weight": 42,
+  "website_slug": "spark-x2-6-4b",
+  "website_url": "https://wumbolabs.dev/evaluations/spark-x2-6-4b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "capabilities": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "serving-profile": null,
+    "specialized": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "practical-use": null,
+    "context": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "reliability": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28"
+    ],
+    "event_ids": [
+      "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
+    ]
+  },
+  "context_summary": "Eight bounded practical-context/3 probes; 99.040–99.683% of task-specific targets, largest rendered prompt 8,166 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

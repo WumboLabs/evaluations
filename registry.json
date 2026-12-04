@@ -1422,6 +1422,36 @@
         ]
       },
       "context_summary": "Eight bounded practical-context/3 probes; 99.137–99.731% of task-specific targets, largest rendered prompt 8,170 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "spark-x2.6-4b",
+      "display_name": "Spark-X2.6-4B",
+      "vendor": "XHToken (SparkLLM Team, iFlytek)",
+      "weight": 42,
+      "website_slug": "spark-x2-6-4b",
+      "website_url": "https://wumbolabs.dev/evaluations/spark-x2-6-4b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+        "capabilities": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+        "serving-profile": null,
+        "specialized": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+        "practical-use": null,
+        "context": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+        "reliability": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28"
+        ],
+        "event_ids": [
+          "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
+        ]
+      },
+      "context_summary": "Eight bounded practical-context/3 probes; 99.040–99.683% of task-specific targets, largest rendered prompt 8,166 tokens. Configured 16,384 is not a useful-context default or maximum."
     }
   ],
   "profiles": [
@@ -3111,6 +3141,30 @@
         "kind": "native",
         "published_date": "2026-12-04",
         "note": "Original evaluated profile revision cad697db03a54ceda3a999eddb7de07de68be24f7e6866b197ab393de7742ea5; website publication DEFERRED_BY_OWNER."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "spark-x2.6-4b",
+      "model_display_name": "Spark-X2.6-4B",
+      "profile_id": "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28",
+      "profile_display_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA, native reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "XHToken/Spark-X2.6-4B-GGUF; revision 9d716770ac7477776de5f891f70cdf98b003a5cd; GGUF Q4_K_M; 3543441312 bytes; sha256 91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning ON (effort high); FlashAttention off; one slot; 16384 configured tokens; NVIDIA driver 595.91.07. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28",
+      "event_ids": [
+        "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-04",
+        "note": "Original evaluated profile revision a7a77469f1ee1d6e087b1eedd9f411c7040f26320c6151914d799703f7929e19; website publication DEFERRED_BY_OWNER."
       }
     }
   ],
@@ -7428,6 +7482,58 @@
         "sha256": "350c0e3ba482e3857e3f4bf62c59904af6c0d91cb1240088f04b0a96f7ca1d6a",
         "commit": "ad87adbd181ef3566004ad8d095f73c325142aa9"
       }
+    },
+    {
+      "slug": "eval-spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+      "event_id": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+      "event_type": "welp-recharacterization",
+      "event_title": "Spark-X2.6-4B: partial Model/Core and Advanced Reasoning",
+      "event_kicker": "HUMAN_ACCEPTED partial Core and separate Advanced Reasoning; website DEFERRED_BY_OWNER",
+      "event_date": "2026-11-28",
+      "record_date": "2026-11-28",
+      "model_id": "spark-x2.6-4b",
+      "profile_id": "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28",
+      "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA, native reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core PARTIALLY_COMPLETE: 46 PASS, 4 FAIL, 9 BUDGET_LIMITED across 59 capability identities; 1/2 performance workloads measured. Advanced Reasoning: 3/3 PASS (reasoning-advanced/1).",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+        "published_date": "2026-12-04",
+        "report_role": "Public-safe derivative; original local scientific evidence governs",
+        "published_report_sha256": "af4dc48311fe9cdab51baebd301fd42cb2afc94d6c18f077dbab6e18d9555189",
+        "note": "Direct owner structured scientific acceptance (2026-12-04 UTC), decision-source SHA-256 bc16b01e3d481f21dbd9e0e8b79daeeb99f80bb67b4f790c71849531830c17e6. Core PARTIALLY_COMPLETE; website publication DEFERRED_BY_OWNER."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568",
+        "path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/67e3384e27a3ae8de36222172c9e34ac697e0568/models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/REPORT.md"
+      },
+      "source": {
+        "path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/website-publication.json",
+        "sha256": "4078c5fb089eac3469b19d01a1fda1c7e6ec9537710cf176c9977db3ed6c3a6b",
+        "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568"
+      },
+      "body_source": {
+        "path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/REPORT.md",
+        "sha256": "af4dc48311fe9cdab51baebd301fd42cb2afc94d6c18f077dbab6e18d9555189",
+        "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568"
+      }
     }
   ],
   "shared_events": [
@@ -8423,6 +8529,7 @@
     "lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05",
     "flint-v11-r9700-vulkan-batch06-2026-12-03",
     "glm-47-flash-r9700-vulkan-batch06-2026-12-03",
-    "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03"
+    "nemotron-35-lightning-30b-a3b-r9700-vulkan-batch06-2026-12-03",
+    "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
   ]
 }

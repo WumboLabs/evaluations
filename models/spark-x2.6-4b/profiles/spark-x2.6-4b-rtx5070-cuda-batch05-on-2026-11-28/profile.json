@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "spark-x2.6-4b",
+  "model_display_name": "Spark-X2.6-4B",
+  "profile_id": "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28",
+  "profile_display_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA, native reasoning ON",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "XHToken/Spark-X2.6-4B-GGUF; revision 9d716770ac7477776de5f891f70cdf98b003a5cd; GGUF Q4_K_M; 3543441312 bytes; sha256 91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "Native reasoning ON (effort high); FlashAttention off; one slot; 16384 configured tokens; NVIDIA driver 595.91.07. Not a serving recommendation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/spark-x2.6-4b/profiles/spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28",
+  "event_ids": [
+    "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-04",
+    "note": "Original evaluated profile revision a7a77469f1ee1d6e087b1eedd9f411c7040f26320c6151914d799703f7929e19; website publication DEFERRED_BY_OWNER."
+  }
+}

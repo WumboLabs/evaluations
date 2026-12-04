@@ -47,3 +47,4 @@
 | [Recursive Flint v1.1](models/flint-v1.1/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/flint-v1-1/) |
 | [GLM-4.7-Flash](models/glm-4.7-flash/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/glm-4-7-flash/) |
 | [NVIDIA Nemotron 3.5 Lightning 30B-A3B](models/nemotron-3.5-lightning-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-lightning-30b-a3b/) |
+| [Spark-X2.6-4B](models/spark-x2.6-4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/spark-x2-6-4b/) |

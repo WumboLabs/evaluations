@@ -1,0 +1,52 @@
+{
+  "slug": "eval-spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+  "event_id": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+  "event_type": "welp-recharacterization",
+  "event_title": "Spark-X2.6-4B: partial Model/Core and Advanced Reasoning",
+  "event_kicker": "HUMAN_ACCEPTED partial Core and separate Advanced Reasoning; website DEFERRED_BY_OWNER",
+  "event_date": "2026-11-28",
+  "record_date": "2026-11-28",
+  "model_id": "spark-x2.6-4b",
+  "profile_id": "spark-x2.6-4b-rtx5070-cuda-batch05-on-2026-11-28",
+  "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA, native reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core PARTIALLY_COMPLETE: 46 PASS, 4 FAIL, 9 BUDGET_LIMITED across 59 capability identities; 1/2 performance workloads measured. Advanced Reasoning: 3/3 PASS (reasoning-advanced/1).",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28",
+    "published_date": "2026-12-04",
+    "report_role": "Public-safe derivative; original local scientific evidence governs",
+    "published_report_sha256": "af4dc48311fe9cdab51baebd301fd42cb2afc94d6c18f077dbab6e18d9555189",
+    "note": "Direct owner structured scientific acceptance (2026-12-04 UTC), decision-source SHA-256 bc16b01e3d481f21dbd9e0e8b79daeeb99f80bb67b4f790c71849531830c17e6. Core PARTIALLY_COMPLETE; website publication DEFERRED_BY_OWNER."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568",
+    "path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/67e3384e27a3ae8de36222172c9e34ac697e0568/models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/REPORT.md"
+  },
+  "source": {
+    "path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/website-publication.json",
+    "sha256": "4078c5fb089eac3469b19d01a1fda1c7e6ec9537710cf176c9977db3ed6c3a6b",
+    "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568"
+  },
+  "body_source": {
+    "path": "models/spark-x2.6-4b/events/spark-x26-4b-rtx5070-cuda-on-batch05-2026-11-28/REPORT.md",
+    "sha256": "af4dc48311fe9cdab51baebd301fd42cb2afc94d6c18f077dbab6e18d9555189",
+    "commit": "67e3384e27a3ae8de36222172c9e34ac697e0568"
+  }
+}
