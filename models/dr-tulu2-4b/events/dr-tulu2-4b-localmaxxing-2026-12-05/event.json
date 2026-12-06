@@ -1,0 +1,42 @@
+{
+  "slug": "dr-tulu2-4b-localmaxxing-2026-12-05",
+  "event_id": "dr-tulu2-4b-localmaxxing-2026-12-05",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "dr-tulu2-4b",
+  "profile_id": "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "headline": "112.56 tok/s native generation on RTX 5070 CUDA (Q8_0); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "a787024d30d63648e88d4a78a39798f6df69287ab8afcdf36baf5f914e8696e3",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+    "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05/REPORT.md",
+    "sha256": "a787024d30d63648e88d4a78a39798f6df69287ab8afcdf36baf5f914e8696e3",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  }
+}

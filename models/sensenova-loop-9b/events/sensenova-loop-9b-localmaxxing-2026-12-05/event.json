@@ -1,0 +1,42 @@
+{
+  "slug": "sensenova-loop-9b-localmaxxing-2026-12-05",
+  "event_id": "sensenova-loop-9b-localmaxxing-2026-12-05",
+  "event_type": "benchmark-only",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "sensenova-loop-9b",
+  "profile_id": "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+  "profile_name": "Q5_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "headline": "44.81 tok/s native generation on RTX 5070 CUDA (Q5_K_M); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_state": "published",
+  "event_path": "models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "ebeaa278f0981eaf0482e7486628845d2f04e4ac585576dc01757b2131b7f5e8",
+    "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+    "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05/REPORT.md",
+    "sha256": "ebeaa278f0981eaf0482e7486628845d2f04e4ac585576dc01757b2131b7f5e8",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  }
+}

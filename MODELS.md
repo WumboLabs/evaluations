@@ -52,3 +52,6 @@
 | [DaisyRose-27B](models/daisyrose-27b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/daisyrose-27b/) |
 | [Ternary Bonsai 2.5 27B](models/ternary-bonsai-2.5-27b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/ternary-bonsai-2-5-27b/) |
 | [Arete-27B](models/arete-27b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/arete-27b/) |
+| [DR-Tulu2-4B](models/dr-tulu2-4b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/dr-tulu2-4b/) |
+| [Microsoft Aion 1.0 Instruct 2.3B](models/aion-1.0-instruct-2.3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/aion-1-0-instruct-2-3b/) |
+| [SenseNova-Loop-9B](models/sensenova-loop-9b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/sensenova-loop-9b/) |

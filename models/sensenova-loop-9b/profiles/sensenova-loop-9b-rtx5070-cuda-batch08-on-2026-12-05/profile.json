@@ -1,0 +1,25 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "sensenova-loop-9b",
+  "model_display_name": "SenseNova-Loop-9B",
+  "profile_id": "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+  "profile_display_name": "Q5_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b0-7258196bf3df9cd7d78e8a00111f5412cf8c55da-sensenova-pr32588",
+  "artifact": "sensenova/SenseNova-Loop-9B-GGUF; revision 921744aac9f0f2d4b55908b2e06def8056236867; GGUF Q5_K_M; 6668502016 bytes; SHA-256 515b9b32e61dcb1d894a9baf4abd602ba54acb503ccd6b4c44ea7028f3ff81a6",
+  "artifact_precision": "Q5_K_M",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "Native reasoning ON; FlashAttention off; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 32 physical trunk layers; two visits to zero-based [4, 28), 56 logical layer executions with shared weights and separate per-visit state. llama.cpp reports 58/58 offload bookkeeping, not 58 distinct trunk weight sets.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+  "event_ids": [
+    "sensenova-loop-9b-localmaxxing-2026-12-05",
+    "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original evaluated profile revision 9127ba54e1d4d9982b2a6d5701062ef8247138a180828c3f871beb658e25d62e."
+  }
+}

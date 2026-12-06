@@ -1,0 +1,30 @@
+{
+  "model_id": "aion-1.0-instruct-2.3b",
+  "display_name": "Microsoft Aion 1.0 Instruct 2.3B",
+  "vendor": "Microsoft",
+  "weight": 48,
+  "website_slug": "aion-1-0-instruct-2-3b",
+  "website_url": "https://wumbolabs.dev/evaluations/aion-1-0-instruct-2-3b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+    "capabilities": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+    "serving-profile": null,
+    "specialized": null,
+    "practical-use": null,
+    "context": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+    "reliability": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05"
+    ],
+    "event_ids": [
+      "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05"
+    ]
+  },
+  "context_summary": "0/8 Practical Context cases passed. Measured 99.268–99.935% of task-specific targets; largest rendered prompt 8,153 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

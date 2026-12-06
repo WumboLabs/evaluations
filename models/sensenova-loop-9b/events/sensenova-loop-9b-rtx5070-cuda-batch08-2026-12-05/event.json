@@ -1,0 +1,52 @@
+{
+  "slug": "eval-sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+  "event_id": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "SenseNova-Loop-9B: Model/Core and Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "sensenova-loop-9b",
+  "profile_id": "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+  "profile_name": "Q5_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 49 PASS / 9 FAIL / 1 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "b0c1b01e7376aea00ea4597a6ae1c1e7e6578623346d6ebd19a698e61a0a8f82",
+    "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 b7100f2442d883f8a2fecff6b45fffc43a3a4bcf99e28d3ebc196eff056fb091."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+    "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/website-publication.json",
+    "sha256": "fef67d968e3a920c509db84c6460dd7fc3da8f4160aa7bc53de11ab72c6f4d40",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  },
+  "body_source": {
+    "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+    "sha256": "b0c1b01e7376aea00ea4597a6ae1c1e7e6578623346d6ebd19a698e61a0a8f82",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  }
+}

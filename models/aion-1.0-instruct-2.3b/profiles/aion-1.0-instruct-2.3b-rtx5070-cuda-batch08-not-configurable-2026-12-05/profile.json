@@ -1,0 +1,25 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "aion-1.0-instruct-2.3b",
+  "model_display_name": "Microsoft Aion 1.0 Instruct 2.3B",
+  "profile_id": "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+  "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning NOT_CONFIGURABLE",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b0-bafa0420c1e57edf04d71587d32fe57d45df7b95-aion-atomic-port",
+  "artifact": "AtomicChat/Aion-1.0-Instruct-2.3B-GGUF; revision e6e2c239ebfcf3b3d6dd084ee104a965d5000e7e; GGUF Q8_0; 2440508512 bytes; SHA-256 09459ed53de5324681930fc49e62236a88ec12b17a51346c057d17bcca0dfacc",
+  "artifact_precision": "Q8_0",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "Native reasoning NOT_CONFIGURABLE; FlashAttention off; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. Architecture-specific isolated port: upstream base `bafa0420c1e57edf04d71587d32fe57d45df7b95`, patch SHA-256 `6ef3d54edefbc28cceee5bc14f3b8048a8771577c0800c6427acdf706a889e8b`.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/aion-1.0-instruct-2.3b/profiles/aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+  "event_ids": [
+    "aion-1-0-instruct-2-3b-localmaxxing-2026-12-05",
+    "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original evaluated profile revision 4298407e44dfd78f09b04af8415400ada501bad3c25f1c290ca9238eaf200db1."
+  }
+}

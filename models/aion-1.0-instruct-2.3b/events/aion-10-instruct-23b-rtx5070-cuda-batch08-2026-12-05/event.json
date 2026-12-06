@@ -1,0 +1,51 @@
+{
+  "slug": "eval-aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+  "event_id": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "Microsoft Aion 1.0 Instruct 2.3B: Model/Core",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "aion-1.0-instruct-2.3b",
+  "profile_id": "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning NOT_CONFIGURABLE",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance"
+  ],
+  "headline": "Model/Core: 35 PASS / 24 FAIL / 0 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. No Advanced section was eligible or executed.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "fec5b9fef04bcd9dcc27f59a62e0dcfa42264a795b5f3aa7b904241d07f3e527",
+    "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 b7100f2442d883f8a2fecff6b45fffc43a3a4bcf99e28d3ebc196eff056fb091."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+    "path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/website-publication.json",
+    "sha256": "3905cec4398d2338d0f4a931667df66d2b91e3f93479c82ee3994e171e50766b",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  },
+  "body_source": {
+    "path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+    "sha256": "fec5b9fef04bcd9dcc27f59a62e0dcfa42264a795b5f3aa7b904241d07f3e527",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  }
+}

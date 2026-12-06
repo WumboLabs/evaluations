@@ -1572,6 +1572,96 @@
         ]
       },
       "context_summary": "8/8 Practical Context probes passed (practical-context/3). Measured 99.219–99.719% of task-specific prompt targets; largest rendered prompt 8,169 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "dr-tulu2-4b",
+      "display_name": "DR-Tulu2-4B",
+      "vendor": "Allen Institute for AI",
+      "weight": 47,
+      "website_slug": "dr-tulu2-4b",
+      "website_url": "https://wumbolabs.dev/evaluations/dr-tulu2-4b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+        "capabilities": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+        "serving-profile": null,
+        "specialized": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+        "practical-use": null,
+        "context": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+        "reliability": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05"
+        ],
+        "event_ids": [
+          "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05"
+        ]
+      },
+      "context_summary": "0/8 Practical Context cases passed. All eight were budget-limited; none is an ordinary scored failure. Measured 99.268–99.707% of task-specific targets; largest rendered prompt 8,168 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "aion-1.0-instruct-2.3b",
+      "display_name": "Microsoft Aion 1.0 Instruct 2.3B",
+      "vendor": "Microsoft",
+      "weight": 48,
+      "website_slug": "aion-1-0-instruct-2-3b",
+      "website_url": "https://wumbolabs.dev/evaluations/aion-1-0-instruct-2-3b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+        "capabilities": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+        "serving-profile": null,
+        "specialized": null,
+        "practical-use": null,
+        "context": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+        "reliability": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05"
+        ],
+        "event_ids": [
+          "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05"
+        ]
+      },
+      "context_summary": "0/8 Practical Context cases passed. Measured 99.268–99.935% of task-specific targets; largest rendered prompt 8,153 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "sensenova-loop-9b",
+      "display_name": "SenseNova-Loop-9B",
+      "vendor": "SenseNova",
+      "weight": 49,
+      "website_slug": "sensenova-loop-9b",
+      "website_url": "https://wumbolabs.dev/evaluations/sensenova-loop-9b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+        "capabilities": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+        "serving-profile": null,
+        "specialized": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+        "practical-use": null,
+        "context": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+        "reliability": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05"
+        ],
+        "event_ids": [
+          "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05"
+        ]
+      },
+      "context_summary": "8/8 Practical Context cases passed. Measured 99.268–99.707% of task-specific targets; largest rendered prompt 8,168 tokens. Configured 16,384 is not a useful-context default or maximum."
     }
   ],
   "profiles": [
@@ -3415,9 +3505,365 @@
         "published_date": "2026-12-04",
         "note": "Original evaluated profile revision 62dbf63886f0c4c48ce4d53ec811866699d19fd5ccb8a70a643ac5869edd5b79."
       }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "dr-tulu2-4b",
+      "model_display_name": "DR-Tulu2-4B",
+      "profile_id": "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05",
+      "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "bartowski/allenai_DR-Tulu2-4B-GGUF; revision 71847f39f71b2c9efa2eb76676c599f008e8fd22; GGUF Q8_0; 4482401472 bytes; SHA-256 13720f2010b4ff1f4f113a5a76d94caf8dc8e2416a816591c60f5fe71da8d97b",
+      "artifact_precision": "Q8_0",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning ON; FlashAttention off; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 33/33 runtime layers offloaded.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/dr-tulu2-4b/profiles/dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05",
+      "event_ids": [
+        "dr-tulu2-4b-localmaxxing-2026-12-05",
+        "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision 663e5af14d46bf9d61819ba0bb4416ad75c74fee2686725a8bc3ccc0dc542265."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "aion-1.0-instruct-2.3b",
+      "model_display_name": "Microsoft Aion 1.0 Instruct 2.3B",
+      "profile_id": "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+      "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning NOT_CONFIGURABLE",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b0-bafa0420c1e57edf04d71587d32fe57d45df7b95-aion-atomic-port",
+      "artifact": "AtomicChat/Aion-1.0-Instruct-2.3B-GGUF; revision e6e2c239ebfcf3b3d6dd084ee104a965d5000e7e; GGUF Q8_0; 2440508512 bytes; SHA-256 09459ed53de5324681930fc49e62236a88ec12b17a51346c057d17bcca0dfacc",
+      "artifact_precision": "Q8_0",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning NOT_CONFIGURABLE; FlashAttention off; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. Architecture-specific isolated port: upstream base `bafa0420c1e57edf04d71587d32fe57d45df7b95`, patch SHA-256 `6ef3d54edefbc28cceee5bc14f3b8048a8771577c0800c6427acdf706a889e8b`.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/aion-1.0-instruct-2.3b/profiles/aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+      "event_ids": [
+        "aion-1-0-instruct-2-3b-localmaxxing-2026-12-05",
+        "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision 4298407e44dfd78f09b04af8415400ada501bad3c25f1c290ca9238eaf200db1."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "sensenova-loop-9b",
+      "model_display_name": "SenseNova-Loop-9B",
+      "profile_id": "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+      "profile_display_name": "Q5_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b0-7258196bf3df9cd7d78e8a00111f5412cf8c55da-sensenova-pr32588",
+      "artifact": "sensenova/SenseNova-Loop-9B-GGUF; revision 921744aac9f0f2d4b55908b2e06def8056236867; GGUF Q5_K_M; 6668502016 bytes; SHA-256 515b9b32e61dcb1d894a9baf4abd602ba54acb503ccd6b4c44ea7028f3ff81a6",
+      "artifact_precision": "Q5_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning ON; FlashAttention off; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 32 physical trunk layers; two visits to zero-based [4, 28), 56 logical layer executions with shared weights and separate per-visit state. llama.cpp reports 58/58 offload bookkeeping, not 58 distinct trunk weight sets.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/sensenova-loop-9b/profiles/sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+      "event_ids": [
+        "sensenova-loop-9b-localmaxxing-2026-12-05",
+        "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision 9127ba54e1d4d9982b2a6d5701062ef8247138a180828c3f871beb658e25d62e."
+      }
     }
   ],
   "records": [
+    {
+      "slug": "eval-dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+      "event_id": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "DR-Tulu2-4B: Model/Core and Advanced Reasoning",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "dr-tulu2-4b",
+      "profile_id": "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05",
+      "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 34 PASS / 0 FAIL / 25 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Reasoning: 1 PASS / 0 FAIL / 2 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "a30cf3b7a8b25dd36f6c65ea99efbd3ae0a9a028af5ff6aab72559706e4d4160",
+        "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 b7100f2442d883f8a2fecff6b45fffc43a3a4bcf99e28d3ebc196eff056fb091."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+        "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/website-publication.json",
+        "sha256": "0d54d17ac6ccfc70831aa7a82c4c4928ac632ae93509438bebae11ef25e4b332",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      },
+      "body_source": {
+        "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+        "sha256": "a30cf3b7a8b25dd36f6c65ea99efbd3ae0a9a028af5ff6aab72559706e4d4160",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      }
+    },
+    {
+      "slug": "dr-tulu2-4b-localmaxxing-2026-12-05",
+      "event_id": "dr-tulu2-4b-localmaxxing-2026-12-05",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "dr-tulu2-4b",
+      "profile_id": "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05",
+      "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "112.56 tok/s native generation on RTX 5070 CUDA (Q8_0); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "a787024d30d63648e88d4a78a39798f6df69287ab8afcdf36baf5f914e8696e3",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+        "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-localmaxxing-2026-12-05/REPORT.md",
+        "sha256": "a787024d30d63648e88d4a78a39798f6df69287ab8afcdf36baf5f914e8696e3",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      }
+    },
+    {
+      "slug": "eval-aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+      "event_id": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "Microsoft Aion 1.0 Instruct 2.3B: Model/Core",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "aion-1.0-instruct-2.3b",
+      "profile_id": "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+      "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning NOT_CONFIGURABLE",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance"
+      ],
+      "headline": "Model/Core: 35 PASS / 24 FAIL / 0 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. No Advanced section was eligible or executed.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "fec5b9fef04bcd9dcc27f59a62e0dcfa42264a795b5f3aa7b904241d07f3e527",
+        "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 b7100f2442d883f8a2fecff6b45fffc43a3a4bcf99e28d3ebc196eff056fb091."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+        "path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/website-publication.json",
+        "sha256": "3905cec4398d2338d0f4a931667df66d2b91e3f93479c82ee3994e171e50766b",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      },
+      "body_source": {
+        "path": "models/aion-1.0-instruct-2.3b/events/aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+        "sha256": "fec5b9fef04bcd9dcc27f59a62e0dcfa42264a795b5f3aa7b904241d07f3e527",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      }
+    },
+    {
+      "slug": "aion-1-0-instruct-2-3b-localmaxxing-2026-12-05",
+      "event_id": "aion-1-0-instruct-2-3b-localmaxxing-2026-12-05",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "aion-1.0-instruct-2.3b",
+      "profile_id": "aion-1.0-instruct-2.3b-rtx5070-cuda-batch08-not-configurable-2026-12-05",
+      "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning NOT_CONFIGURABLE",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "183.22 tok/s native generation on RTX 5070 CUDA (Q8_0); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/aion-1.0-instruct-2.3b/events/aion-1-0-instruct-2-3b-localmaxxing-2026-12-05",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "0788ce9caec74dfa2e26004246d58ebe83d9f7f1642ae4c8f37b32daa660ccda",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+        "path": "models/aion-1.0-instruct-2.3b/events/aion-1-0-instruct-2-3b-localmaxxing-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/aion-1.0-instruct-2.3b/events/aion-1-0-instruct-2-3b-localmaxxing-2026-12-05/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/aion-1.0-instruct-2.3b/events/aion-1-0-instruct-2-3b-localmaxxing-2026-12-05/REPORT.md",
+        "sha256": "0788ce9caec74dfa2e26004246d58ebe83d9f7f1642ae4c8f37b32daa660ccda",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      }
+    },
+    {
+      "slug": "eval-sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+      "event_id": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "SenseNova-Loop-9B: Model/Core and Advanced Long Context",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "sensenova-loop-9b",
+      "profile_id": "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+      "profile_name": "Q5_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 49 PASS / 9 FAIL / 1 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "b0c1b01e7376aea00ea4597a6ae1c1e7e6578623346d6ebd19a698e61a0a8f82",
+        "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 b7100f2442d883f8a2fecff6b45fffc43a3a4bcf99e28d3ebc196eff056fb091."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+        "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/website-publication.json",
+        "sha256": "fef67d968e3a920c509db84c6460dd7fc3da8f4160aa7bc53de11ab72c6f4d40",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      },
+      "body_source": {
+        "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+        "sha256": "b0c1b01e7376aea00ea4597a6ae1c1e7e6578623346d6ebd19a698e61a0a8f82",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      }
+    },
+    {
+      "slug": "sensenova-loop-9b-localmaxxing-2026-12-05",
+      "event_id": "sensenova-loop-9b-localmaxxing-2026-12-05",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "sensenova-loop-9b",
+      "profile_id": "sensenova-loop-9b-rtx5070-cuda-batch08-on-2026-12-05",
+      "profile_name": "Q5_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "44.81 tok/s native generation on RTX 5070 CUDA (Q5_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "ebeaa278f0981eaf0482e7486628845d2f04e4ac585576dc01757b2131b7f5e8",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+        "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/sensenova-loop-9b/events/sensenova-loop-9b-localmaxxing-2026-12-05/REPORT.md",
+        "sha256": "ebeaa278f0981eaf0482e7486628845d2f04e4ac585576dc01757b2131b7f5e8",
+        "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+      }
+    },
     {
       "slug": "qwen4-35b-a3b-localmaxxing-2026-12-04",
       "event_id": "qwen4-35b-a3b-localmaxxing-2026-12-04",
@@ -9310,6 +9756,12 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "dr-tulu2-4b-localmaxxing-2026-12-05",
+    "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",
+    "aion-1-0-instruct-2-3b-localmaxxing-2026-12-05",
+    "sensenova-loop-9b-rtx5070-cuda-batch08-2026-12-05",
+    "sensenova-loop-9b-localmaxxing-2026-12-05",
     "qwen4-35b-a3b-localmaxxing-2026-12-04",
     "daisyrose-27b-localmaxxing-2026-12-04",
     "ternary-bonsai-2-5-27b-localmaxxing-2026-12-04",

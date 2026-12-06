@@ -1,0 +1,30 @@
+{
+  "model_id": "dr-tulu2-4b",
+  "display_name": "DR-Tulu2-4B",
+  "vendor": "Allen Institute for AI",
+  "weight": 47,
+  "website_slug": "dr-tulu2-4b",
+  "website_url": "https://wumbolabs.dev/evaluations/dr-tulu2-4b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "capabilities": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "serving-profile": null,
+    "specialized": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "practical-use": null,
+    "context": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "reliability": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05"
+    ],
+    "event_ids": [
+      "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05"
+    ]
+  },
+  "context_summary": "0/8 Practical Context cases passed. All eight were budget-limited; none is an ordinary scored failure. Measured 99.268–99.707% of task-specific targets; largest rendered prompt 8,168 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

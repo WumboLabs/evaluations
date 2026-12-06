@@ -1,0 +1,52 @@
+{
+  "slug": "eval-dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+  "event_id": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "DR-Tulu2-4B: Model/Core and Advanced Reasoning",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "dr-tulu2-4b",
+  "profile_id": "dr-tulu2-4b-rtx5070-cuda-batch08-on-2026-12-05",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 34 PASS / 0 FAIL / 25 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Reasoning: 1 PASS / 0 FAIL / 2 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "a30cf3b7a8b25dd36f6c65ea99efbd3ae0a9a028af5ff6aab72559706e4d4160",
+    "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 b7100f2442d883f8a2fecff6b45fffc43a3a4bcf99e28d3ebc196eff056fb091."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c",
+    "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/e42dc20822734031384b13dfc209ddfee691e97c/models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/website-publication.json",
+    "sha256": "0d54d17ac6ccfc70831aa7a82c4c4928ac632ae93509438bebae11ef25e4b332",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  },
+  "body_source": {
+    "path": "models/dr-tulu2-4b/events/dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05/REPORT.md",
+    "sha256": "a30cf3b7a8b25dd36f6c65ea99efbd3ae0a9a028af5ff6aab72559706e4d4160",
+    "commit": "e42dc20822734031384b13dfc209ddfee691e97c"
+  }
+}
