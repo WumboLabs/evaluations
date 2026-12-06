@@ -1,0 +1,52 @@
+{
+  "slug": "eval-raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+  "event_id": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "Raon-1 Nano: Model/Core and Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "raon-1-nano",
+  "profile_id": "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 50 PASS / 5 FAIL / 4 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 1 PASS / 1 FAIL / 1 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "5b0e03ae9c0d21941f95dd1647c7b40f1f7924e842f6727b015d4f1ad1ae00dd",
+    "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 891975db68ca4b72aa8a62154f5fc944d30ec946380a2593655be5df56c7a1cd."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+    "path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/website-publication.json",
+    "sha256": "69b0387dc8a7484b10dc4a50d5539e754f1aaad14597a3c880fa86e99cb7b203",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+  },
+  "body_source": {
+    "path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+    "sha256": "5b0e03ae9c0d21941f95dd1647c7b40f1f7924e842f6727b015d4f1ad1ae00dd",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+  }
+}

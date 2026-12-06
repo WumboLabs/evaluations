@@ -1,0 +1,30 @@
+{
+  "model_id": "nvidia-nemotron-3.5-bolt-e2b",
+  "display_name": "NVIDIA Nemotron 3.5 Bolt E2B",
+  "vendor": "NVIDIA",
+  "weight": 51,
+  "website_slug": "nemotron-3-5-bolt-e2b",
+  "website_url": "https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e2b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "capabilities": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "serving-profile": null,
+    "specialized": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "practical-use": null,
+    "context": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "reliability": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05"
+    ],
+    "event_ids": [
+      "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05"
+    ]
+  },
+  "context_summary": "8/8 Practical Context cases passed. Measured 98.975–99.646% of task-specific targets; largest rendered prompt 8,163 tokens. Configured 16,384 is not a useful-context default or maximum."
+}

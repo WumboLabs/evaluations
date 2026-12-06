@@ -1,0 +1,52 @@
+{
+  "slug": "eval-nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+  "event_id": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "NVIDIA Nemotron 3.5 Bolt E2B: Model/Core and Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "nvidia-nemotron-3.5-bolt-e2b",
+  "profile_id": "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05",
+  "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 49 PASS / 10 FAIL / 0 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 2 PASS / 1 FAIL / 0 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "a60a39d9fc8fc0f1e5ce6178ebcd3aaadf96d9706388c4229976f69b829ab099",
+    "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 891975db68ca4b72aa8a62154f5fc944d30ec946380a2593655be5df56c7a1cd."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+    "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/website-publication.json",
+    "sha256": "5c4a2b62d75f39f6f5a956e31e75172547dcd774a753761a95899870a32762dc",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+  },
+  "body_source": {
+    "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+    "sha256": "a60a39d9fc8fc0f1e5ce6178ebcd3aaadf96d9706388c4229976f69b829ab099",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+  }
+}

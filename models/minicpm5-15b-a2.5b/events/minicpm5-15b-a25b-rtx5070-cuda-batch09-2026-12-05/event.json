@@ -1,0 +1,52 @@
+{
+  "slug": "eval-minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+  "event_id": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "MiniCPM5-15B-A2.5B: Model/Core and Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "minicpm5-15b-a2.5b",
+  "profile_id": "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05",
+  "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 55 PASS / 4 FAIL / 0 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "2b71107fe5e3c215175a46ba17a559d9ff811868db976ab606c73e339566759d",
+    "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 891975db68ca4b72aa8a62154f5fc944d30ec946380a2593655be5df56c7a1cd."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+    "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/website-publication.json",
+    "sha256": "ca70b4ec7979718ac3b7ecf948383777245c65827625841fdf8eb4509979ab00",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+  },
+  "body_source": {
+    "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+    "sha256": "2b71107fe5e3c215175a46ba17a559d9ff811868db976ab606c73e339566759d",
+    "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+  }
+}

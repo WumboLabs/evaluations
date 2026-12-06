@@ -55,3 +55,6 @@
 | [DR-Tulu2-4B](models/dr-tulu2-4b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/dr-tulu2-4b/) |
 | [Microsoft Aion 1.0 Instruct 2.3B](models/aion-1.0-instruct-2.3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/aion-1-0-instruct-2-3b/) |
 | [SenseNova-Loop-9B](models/sensenova-loop-9b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/sensenova-loop-9b/) |
+| [MiniCPM5-15B-A2.5B](models/minicpm5-15b-a2.5b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/minicpm5-15b-a2-5b/) |
+| [NVIDIA Nemotron 3.5 Bolt E2B](models/nvidia-nemotron-3.5-bolt-e2b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e2b/) |
+| [Raon-1 Nano](models/raon-1-nano/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/raon-1-nano/) |

@@ -1,0 +1,25 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "raon-1-nano",
+  "model_display_name": "Raon-1 Nano",
+  "profile_id": "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+  "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b0-4d72ff0d45d5795aa4bd9655a77501269b52e1bc",
+  "artifact": "KRAFTON/Raon-1-nano-gguf; revision 680b8f82004a5de0a0726c8611739baeb20bea3a; GGUF Q8_0; 3391016320 bytes; SHA-256 5b4d73eaace1a96f872af4b7e7650bdc8a13389f7ac3da9eeebe06e146d22421",
+  "artifact_precision": "Q8_0",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "Native reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 25/25 reported layer offload; 1,604.81 MiB CUDA weight buffer, 2,022.07 MiB CPU-mapped weights, 108.00 MiB KV and 19.27 MiB recurrent state.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+  "event_ids": [
+    "raon-1-nano-localmaxxing-2026-12-05",
+    "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original evaluated profile revision 93e7081b1ab9d5ba0dca2d61a66aac1ec1586f0ddcffaf8fcd6d65a8583c3839."
+  }
+}

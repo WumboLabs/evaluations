@@ -1662,6 +1662,96 @@
         ]
       },
       "context_summary": "8/8 Practical Context cases passed. Measured 99.268–99.707% of task-specific targets; largest rendered prompt 8,168 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "minicpm5-15b-a2.5b",
+      "display_name": "MiniCPM5-15B-A2.5B",
+      "vendor": "OpenBMB",
+      "weight": 50,
+      "website_slug": "minicpm5-15b-a2-5b",
+      "website_url": "https://wumbolabs.dev/evaluations/minicpm5-15b-a2-5b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+        "capabilities": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+        "serving-profile": null,
+        "specialized": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+        "practical-use": null,
+        "context": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+        "reliability": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05"
+        ],
+        "event_ids": [
+          "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05"
+        ]
+      },
+      "context_summary": "8/8 Practical Context cases passed. Measured 99.023–99.577% of task-specific targets; largest rendered prompt 8,156 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "nvidia-nemotron-3.5-bolt-e2b",
+      "display_name": "NVIDIA Nemotron 3.5 Bolt E2B",
+      "vendor": "NVIDIA",
+      "weight": 51,
+      "website_slug": "nemotron-3-5-bolt-e2b",
+      "website_url": "https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e2b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+        "capabilities": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+        "serving-profile": null,
+        "specialized": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+        "practical-use": null,
+        "context": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+        "reliability": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05"
+        ],
+        "event_ids": [
+          "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05"
+        ]
+      },
+      "context_summary": "8/8 Practical Context cases passed. Measured 98.975–99.646% of task-specific targets; largest rendered prompt 8,163 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "raon-1-nano",
+      "display_name": "Raon-1 Nano",
+      "vendor": "KRAFTON",
+      "weight": 52,
+      "website_slug": "raon-1-nano",
+      "website_url": "https://wumbolabs.dev/evaluations/raon-1-nano/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+        "capabilities": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+        "serving-profile": null,
+        "specialized": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+        "practical-use": null,
+        "context": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+        "reliability": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05"
+        ],
+        "event_ids": [
+          "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
+        ]
+      },
+      "context_summary": "8/8 Practical Context cases passed. Measured 99.154–99.756% of task-specific targets; largest rendered prompt 8,144 tokens. Configured 16,384 is not a useful-context default or maximum."
     }
   ],
   "profiles": [
@@ -3579,6 +3669,81 @@
         "kind": "native",
         "published_date": "2026-12-06",
         "note": "Original evaluated profile revision 9127ba54e1d4d9982b2a6d5701062ef8247138a180828c3f871beb658e25d62e."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "minicpm5-15b-a2.5b",
+      "model_display_name": "MiniCPM5-15B-A2.5B",
+      "profile_id": "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_display_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b0-7258196bf3df9cd7d78e8a00111f5412cf8c55da-sensenova-pr32588",
+      "artifact": "openbmb/MiniCPM5-15B-A2.5B-GGUF; revision 9f0e57b2c67d789c4d746ea10090653fa37886c9; GGUF Q4_K_M; 9115883936 bytes; SHA-256 658e7b698a9ad0a7bd061b9a676a48c5c6acc0cf8bb98e327d6b3c8b306cf523",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 29/29 reported layer offload; 8,545.24 MiB CUDA weight buffer and 448.00 MiB FP16 KV.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/minicpm5-15b-a2.5b/profiles/minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05",
+      "event_ids": [
+        "minicpm5-15b-a2-5b-localmaxxing-2026-12-05",
+        "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision a33e6de4d9e941faaa96c17d16fde8bb00d7d19961b7bd1c355ad52a5faa0fb4."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nvidia-nemotron-3.5-bolt-e2b",
+      "model_display_name": "NVIDIA Nemotron 3.5 Bolt E2B",
+      "profile_id": "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_display_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB; revision 2d9e14bfc11f514814d65fd3c1f7126ded6cc524; GGUF Q4_K_M; 4094252352 bytes; SHA-256 ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 36/36 reported layer offload; 1,509.51 MiB CUDA weight buffer plus 2,788 MiB CPU-mapped model buffers.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nvidia-nemotron-3.5-bolt-e2b/profiles/nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05",
+      "event_ids": [
+        "nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05",
+        "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision be4a063450fc15b024744127f5377adb97fe40d6187cde452460613f42c555cd."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "raon-1-nano",
+      "model_display_name": "Raon-1 Nano",
+      "profile_id": "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b0-4d72ff0d45d5795aa4bd9655a77501269b52e1bc",
+      "artifact": "KRAFTON/Raon-1-nano-gguf; revision 680b8f82004a5de0a0726c8611739baeb20bea3a; GGUF Q8_0; 3391016320 bytes; SHA-256 5b4d73eaace1a96f872af4b7e7650bdc8a13389f7ac3da9eeebe06e146d22421",
+      "artifact_precision": "Q8_0",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured tokens; NVIDIA 595.112.07; CUDA 12.8.1 native SM120a. Not a serving recommendation. 25/25 reported layer offload; 1,604.81 MiB CUDA weight buffer, 2,022.07 MiB CPU-mapped weights, 108.00 MiB KV and 19.27 MiB recurrent state.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/raon-1-nano/profiles/raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+      "event_ids": [
+        "raon-1-nano-localmaxxing-2026-12-05",
+        "raon-1-nano-rtx5070-cuda-batch09-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision 93e7081b1ab9d5ba0dca2d61a66aac1ec1586f0ddcffaf8fcd6d65a8583c3839."
       }
     }
   ],
@@ -8847,6 +9012,288 @@
         "sha256": "43ca9af5db6be4d5168b5f3d18122fcf5fc55edbd0cbed542508d4edc44c6f47",
         "commit": "934bbf07d56800d4793951a160a797f89df58376"
       }
+    },
+    {
+      "slug": "eval-minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+      "event_id": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "MiniCPM5-15B-A2.5B: Model/Core and Advanced Long Context",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "minicpm5-15b-a2.5b",
+      "profile_id": "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 55 PASS / 4 FAIL / 0 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "2b71107fe5e3c215175a46ba17a559d9ff811868db976ab606c73e339566759d",
+        "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 891975db68ca4b72aa8a62154f5fc944d30ec946380a2593655be5df56c7a1cd."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+        "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/website-publication.json",
+        "sha256": "ca70b4ec7979718ac3b7ecf948383777245c65827625841fdf8eb4509979ab00",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      },
+      "body_source": {
+        "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+        "sha256": "2b71107fe5e3c215175a46ba17a559d9ff811868db976ab606c73e339566759d",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      }
+    },
+    {
+      "slug": "minicpm5-15b-a2-5b-localmaxxing-2026-12-05",
+      "event_id": "minicpm5-15b-a2-5b-localmaxxing-2026-12-05",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "minicpm5-15b-a2.5b",
+      "profile_id": "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "182.95 tok/s native generation on RTX 5070 CUDA (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a2-5b-localmaxxing-2026-12-05",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "c523efbfeb8733b2f8fdbe44bd140440f8609432d2f3ce1d1dcaa5603f5045e1",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+        "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a2-5b-localmaxxing-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/minicpm5-15b-a2.5b/events/minicpm5-15b-a2-5b-localmaxxing-2026-12-05/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/minicpm5-15b-a2.5b/events/minicpm5-15b-a2-5b-localmaxxing-2026-12-05/REPORT.md",
+        "sha256": "c523efbfeb8733b2f8fdbe44bd140440f8609432d2f3ce1d1dcaa5603f5045e1",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      }
+    },
+    {
+      "slug": "eval-nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+      "event_id": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "NVIDIA Nemotron 3.5 Bolt E2B: Model/Core and Advanced Long Context",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "nvidia-nemotron-3.5-bolt-e2b",
+      "profile_id": "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 49 PASS / 10 FAIL / 0 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 2 PASS / 1 FAIL / 0 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "a60a39d9fc8fc0f1e5ce6178ebcd3aaadf96d9706388c4229976f69b829ab099",
+        "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 891975db68ca4b72aa8a62154f5fc944d30ec946380a2593655be5df56c7a1cd."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+        "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/website-publication.json",
+        "sha256": "5c4a2b62d75f39f6f5a956e31e75172547dcd774a753761a95899870a32762dc",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      },
+      "body_source": {
+        "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+        "sha256": "a60a39d9fc8fc0f1e5ce6178ebcd3aaadf96d9706388c4229976f69b829ab099",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      }
+    },
+    {
+      "slug": "nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05",
+      "event_id": "nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "nvidia-nemotron-3.5-bolt-e2b",
+      "profile_id": "nvidia-nemotron-3.5-bolt-e2b-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_name": "Q4_K_M: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "171.32 tok/s native generation on RTX 5070 CUDA (Q4_K_M); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "8cbb013f2e24de16922c39625afba854f2ee904fea64a295b9b112915dac6cf7",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+        "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/nvidia-nemotron-3.5-bolt-e2b/events/nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/nvidia-nemotron-3.5-bolt-e2b/events/nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05/REPORT.md",
+        "sha256": "8cbb013f2e24de16922c39625afba854f2ee904fea64a295b9b112915dac6cf7",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      }
+    },
+    {
+      "slug": "eval-raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+      "event_id": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "Raon-1 Nano: Model/Core and Advanced Long Context",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "raon-1-nano",
+      "profile_id": "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 50 PASS / 5 FAIL / 4 BUDGET_LIMITED across 59 capability identities; both performance workloads measured. Advanced Long Context: 1 PASS / 1 FAIL / 1 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "5b0e03ae9c0d21941f95dd1647c7b40f1f7924e842f6727b015d4f1ad1ae00dd",
+        "note": "Owner-dated acceptance 2026-12-05; decision-source SHA-256 891975db68ca4b72aa8a62154f5fc944d30ec946380a2593655be5df56c7a1cd."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+        "path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/website-publication.json",
+        "sha256": "69b0387dc8a7484b10dc4a50d5539e754f1aaad14597a3c880fa86e99cb7b203",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      },
+      "body_source": {
+        "path": "models/raon-1-nano/events/raon-1-nano-rtx5070-cuda-batch09-2026-12-05/REPORT.md",
+        "sha256": "5b0e03ae9c0d21941f95dd1647c7b40f1f7924e842f6727b015d4f1ad1ae00dd",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      }
+    },
+    {
+      "slug": "raon-1-nano-localmaxxing-2026-12-05",
+      "event_id": "raon-1-nano-localmaxxing-2026-12-05",
+      "event_type": "benchmark-only",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "raon-1-nano",
+      "profile_id": "raon-1-nano-rtx5070-cuda-batch09-on-2026-12-05",
+      "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "headline": "179.96 tok/s native generation on RTX 5070 CUDA (Q8_0); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_state": "published",
+      "event_path": "models/raon-1-nano/events/raon-1-nano-localmaxxing-2026-12-05",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "a15cf31be0a6ee7967a56d33fde0b94119ef922de11cd9979da0da9606c03136",
+        "note": "LocalMaxxing approved public run; dedicated benchmark, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129",
+        "path": "models/raon-1-nano/events/raon-1-nano-localmaxxing-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/c68c3dfb781ea9b84b1c553b60314283c6403129/models/raon-1-nano/events/raon-1-nano-localmaxxing-2026-12-05/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/raon-1-nano/events/raon-1-nano-localmaxxing-2026-12-05/REPORT.md",
+        "sha256": "a15cf31be0a6ee7967a56d33fde0b94119ef922de11cd9979da0da9606c03136",
+        "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
+      }
     }
   ],
   "shared_events": [
@@ -9756,6 +10203,12 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "minicpm5-15b-a2-5b-localmaxxing-2026-12-05",
+    "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",
+    "nemotron-3-5-bolt-e2b-localmaxxing-2026-12-05",
+    "raon-1-nano-rtx5070-cuda-batch09-2026-12-05",
+    "raon-1-nano-localmaxxing-2026-12-05",
     "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
     "dr-tulu2-4b-localmaxxing-2026-12-05",
     "aion-10-instruct-23b-rtx5070-cuda-batch08-2026-12-05",

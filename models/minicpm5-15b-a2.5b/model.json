@@ -1,0 +1,30 @@
+{
+  "model_id": "minicpm5-15b-a2.5b",
+  "display_name": "MiniCPM5-15B-A2.5B",
+  "vendor": "OpenBMB",
+  "weight": 50,
+  "website_slug": "minicpm5-15b-a2-5b",
+  "website_url": "https://wumbolabs.dev/evaluations/minicpm5-15b-a2-5b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "capabilities": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "serving-profile": null,
+    "specialized": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "practical-use": null,
+    "context": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "reliability": "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "minicpm5-15b-a2.5b-rtx5070-cuda-batch09-on-2026-12-05"
+    ],
+    "event_ids": [
+      "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05"
+    ]
+  },
+  "context_summary": "8/8 Practical Context cases passed. Measured 99.023–99.577% of task-specific targets; largest rendered prompt 8,156 tokens. Configured 16,384 is not a useful-context default or maximum."
+}
