@@ -8,7 +8,7 @@
 
 **Context:** 8/8 Practical Context cases passed. Measured 98.975–99.646% of task-specific targets; largest rendered prompt 8,163 tokens. Configured 16,384 is not a useful-context default or maximum.
 
-[Human-facing Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e2b/)
+[Human-facing Evaluation](https://wumbolabs.dev/evaluations/nvidia-nemotron-3-5-bolt-e2b/)
 
 ## Profiles
 
