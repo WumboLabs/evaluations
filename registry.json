@@ -4,6 +4,126 @@
   "description": "Canonical public WumboLabs model/profile/event evidence registry. Website datasets and Markdown indexes are deterministic derivatives. Repository topology is not scientific identity.",
   "models": [
     {
+      "model_id": "granite-4.2-3b",
+      "display_name": "IBM Granite 4.2 3B",
+      "vendor": "IBM",
+      "weight": 53,
+      "website_slug": "granite-4-2-3b",
+      "website_url": "https://wumbolabs.dev/evaluations/granite-4-2-3b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+        "capabilities": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+        "serving-profile": null,
+        "specialized": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+        "practical-use": null,
+        "context": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+        "reliability": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06"
+        ],
+        "event_ids": [
+          "granite-42-3b-rtx5070-cuda-batch10-2026-12-06"
+        ]
+      },
+      "context_summary": "8 PASS / 0 FAIL / 0 BUDGET_LIMITED across eight Practical Context tasks. 99.219–99.646% of task-specific targets; largest passing rendered prompt 8,163 tokens; largest attempted 8,163. Configured 16,384 is not a demonstrated maximum or useful-context frontier."
+    },
+    {
+      "model_id": "openfrognano-4b",
+      "display_name": "Tiiny OpenFrogNano-4B Round 2",
+      "vendor": "Tiiny",
+      "weight": 54,
+      "website_slug": "openfrognano-4b",
+      "website_url": "https://wumbolabs.dev/evaluations/openfrognano-4b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+        "capabilities": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+        "serving-profile": null,
+        "specialized": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+        "practical-use": null,
+        "context": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+        "reliability": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06"
+        ],
+        "event_ids": [
+          "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06"
+        ]
+      },
+      "context_summary": "5 PASS / 0 FAIL / 3 BUDGET_LIMITED across eight Practical Context tasks. 99.268–99.707% of task-specific targets; largest passing rendered prompt 8,135 tokens; largest attempted 8,168. Configured 16,384 is not a demonstrated maximum or useful-context frontier."
+    },
+    {
+      "model_id": "gemma-4-e2b-it",
+      "display_name": "Google Gemma 4 E2B IT",
+      "vendor": "Google",
+      "weight": 55,
+      "website_slug": "gemma-4-e2b-it",
+      "website_url": "https://wumbolabs.dev/evaluations/gemma-4-e2b-it/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+        "capabilities": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+        "serving-profile": null,
+        "specialized": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+        "practical-use": null,
+        "context": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+        "reliability": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06"
+        ],
+        "event_ids": [
+          "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06"
+        ]
+      },
+      "context_summary": "6 PASS / 2 FAIL / 0 BUDGET_LIMITED across eight Practical Context tasks. 98.975–99.646% of task-specific targets; largest passing rendered prompt 8,111 tokens; largest attempted 8,163. Configured 16,384 is not a demonstrated maximum or useful-context frontier."
+    },
+    {
+      "model_id": "lfm2.5-230m",
+      "display_name": "Liquid AI LFM2.5-230M",
+      "vendor": "Liquid AI",
+      "weight": 56,
+      "website_slug": "lfm2-5-230m",
+      "website_url": "https://wumbolabs.dev/evaluations/lfm2-5-230m/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": "lfm2-5-230m-localmaxxing-2026-12-06",
+        "performance": null,
+        "capabilities": null,
+        "serving-profile": null,
+        "specialized": null,
+        "practical-use": null,
+        "context": null,
+        "reliability": null,
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06"
+        ],
+        "event_ids": [
+          "lfm2-5-230m-localmaxxing-2026-12-06"
+        ]
+      },
+      "context_summary": "No completed scientific evaluation; only a cache-disabled LocalMaxxing benchmark is published."
+    },
+    {
       "model_id": "qwen38-27b",
       "display_name": "Qwen3.8-27B",
       "vendor": "Alibaba (Qwen team)",
@@ -1755,6 +1875,104 @@
     }
   ],
   "profiles": [
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "granite-4.2-3b",
+      "model_display_name": "IBM Granite 4.2 3B",
+      "profile_id": "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "ibm-granite/granite-4.2-3b-GGUF; revision c40945d71cd90f249a56985e8155551a9188dc30; GGUF BF16; 7323461152 bytes; SHA-256 8aad15f38ab5796190c9701b1913fd8f0bef01968a42cd16ffe469831564ef47",
+      "artifact_precision": "BF16",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native SM120a CUDA 12.8.1; NVIDIA driver 595.112.07; reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured context. Not a serving recommendation. 41/41 reported CUDA offload layers; CUDA weight buffer 6,490.79 MiB; CPU-mapped model buffer 490.00 MiB, reported separately. FP16 KV 1,280 MiB.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+      "event_ids": [
+        "granite-4-2-3b-localmaxxing-2026-12-06",
+        "granite-42-3b-rtx5070-cuda-batch10-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision a950ce6e7024a4d48462180edfcc7a4cb62698f253f4aced6ad0a24a170c53e2."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "openfrognano-4b",
+      "model_display_name": "Tiiny OpenFrogNano-4B Round 2",
+      "profile_id": "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "bartowski/Tiiny_OpenFrogNano-4B-GGUF; revision fda227e0ccd4001a834356b3fa1503e922532ed0; GGUF BF16; 8424391072 bytes; SHA-256 37463acb7703d5c13e4d9df9310b25b90aa69627f5cdf85e85735f2b05e24bd9",
+      "artifact_precision": "BF16",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native SM120a CUDA 12.8.1; NVIDIA driver 595.112.07; reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured context. Not a serving recommendation. 33/33 reported CUDA offload layers; CUDA model buffer 8,023.67 MiB; CPU-mapped model buffer 1,212.50 MiB, reported separately. FP16 KV 512 MiB and recurrent state 50.25 MiB.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/openfrognano-4b/profiles/openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06",
+      "event_ids": [
+        "openfrognano-4b-localmaxxing-2026-12-06",
+        "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision b1643e689ca73b16041a4237be17c70073de165acd53a1f477969b207d568e4c."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "gemma-4-e2b-it",
+      "model_display_name": "Google Gemma 4 E2B IT",
+      "profile_id": "gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "ggml-org/gemma-4-E2B-it-GGUF; revision 2a8538c2e2d4687953a86c422c7c623cfd022880; GGUF BF16; 9311299520 bytes; SHA-256 64fd524bfc9d53be67c27a63ddd98df0930883a4bcb855f8bc60470f6c4ef5ee",
+      "artifact_precision": "BF16",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native SM120a CUDA 12.8.1; NVIDIA driver 595.112.07; reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured context. Not a serving recommendation. 36/36 reported CUDA offload layers; CUDA model buffer 4,384.87 MiB; CPU-mapped model buffers 5,248 MiB including a 4,480 MiB lazy-mapped PLE tensor. Shared FP16 KV allocated 96 MiB global and 13.50 MiB SWA. Mapped bytes are not measured resident host RAM; sampled VRAM is not the whole memory footprint.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/gemma-4-e2b-it/profiles/gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06",
+      "event_ids": [
+        "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision 0e66089a2d1d88a765c496ad4eff656480650014d5742d4fd4b7d5f1c26b6636."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "lfm2.5-230m",
+      "model_display_name": "Liquid AI LFM2.5-230M",
+      "profile_id": "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06",
+      "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable (publisher template default)",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "LiquidAI/LFM2.5-230M-GGUF; revision 03502067c64ce32ac4fe87b0cec0310a1a13d3e9; GGUF BF16; 461884256 bytes; SHA-256 9a47cffa8c86d071e4cdb2adf6861251fecd6191c226c88607a193a0d9cc5a38",
+      "artifact_precision": "BF16",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native SM120a CUDA 12.8.1; NVIDIA driver 595.112.07; reasoning not configurable (publisher template default); FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured context. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/lfm2.5-230m/profiles/lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06",
+      "event_ids": [
+        "lfm2-5-230m-localmaxxing-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Benchmark-only profile; no WELP scientific acceptance."
+      }
+    },
     {
       "schema": "wumbolabs-eval-profile/2",
       "model_id": "spark-x2.6-4b",
@@ -3748,6 +3966,288 @@
     }
   ],
   "records": [
+    {
+      "event_id": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+      "model_id": "granite-4.2-3b",
+      "profile_id": "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+      "slug": "eval-granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+      "event_type": "welp-recharacterization",
+      "event_title": "IBM Granite 4.2 3B: Model/Core and Advanced Long Context",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "context",
+        "reliability",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 50 PASS / 7 FAIL / 2 BUDGET_LIMITED across 59 capability identities. Advanced Long Context: 1 PASS / 1 FAIL / 1 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "campaign": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "f9a0b4c46c21e33668047a70a599b6e38cd289b7f27523d49156eb5d3df9c3d2",
+        "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 b85cf904d888a9bb87441c297bfe1b41e58dd74ad0d795328a14f34a3e7dd226."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+        "path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/REPORT.md"
+      },
+      "source": {
+        "path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/website-publication.json",
+        "sha256": "64461fb88f428b4dc54b207e08079335416baf952b87eeb9c6dc51c6ebf29153",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      },
+      "body_source": {
+        "path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+        "sha256": "f9a0b4c46c21e33668047a70a599b6e38cd289b7f27523d49156eb5d3df9c3d2",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
+    {
+      "event_id": "granite-4-2-3b-localmaxxing-2026-12-06",
+      "model_id": "granite-4.2-3b",
+      "profile_id": "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06",
+      "slug": "granite-4-2-3b-localmaxxing-2026-12-06",
+      "event_type": "benchmark-only",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "headline": "79.40 tok/s native generation on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "e0a702607fe2f28777e95ea137adb489f9862bc8b695d4aa9e7607836241fb5e",
+        "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+        "path": "models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06/REPORT.md",
+        "sha256": "e0a702607fe2f28777e95ea137adb489f9862bc8b695d4aa9e7607836241fb5e",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
+    {
+      "event_id": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+      "model_id": "openfrognano-4b",
+      "profile_id": "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+      "slug": "eval-openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+      "event_type": "welp-recharacterization",
+      "event_title": "Tiiny OpenFrogNano-4B Round 2: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "context",
+        "reliability",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 36 PASS / 1 FAIL / 22 BUDGET_LIMITED across 59 capability identities. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "campaign": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "e9e0d3464efc5636e8cf9be6617aa477df06260d0436619159e53366312b692c",
+        "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 b85cf904d888a9bb87441c297bfe1b41e58dd74ad0d795328a14f34a3e7dd226."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+        "path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/REPORT.md"
+      },
+      "source": {
+        "path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/website-publication.json",
+        "sha256": "07df6b478f74934b013f8d4a2ec8585707adec2a5f4163945c3fad2cc57b1bfc",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      },
+      "body_source": {
+        "path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+        "sha256": "e9e0d3464efc5636e8cf9be6617aa477df06260d0436619159e53366312b692c",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
+    {
+      "event_id": "openfrognano-4b-localmaxxing-2026-12-06",
+      "model_id": "openfrognano-4b",
+      "profile_id": "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06",
+      "slug": "openfrognano-4b-localmaxxing-2026-12-06",
+      "event_type": "benchmark-only",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "headline": "66.97 tok/s native generation on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified.",
+      "authoring": "hand-authored",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "d0e58e5e316d18773d9a73d739e7683a68c7398dac6493a431bb061c9c0c5859",
+        "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+        "path": "models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06/REPORT.md",
+        "sha256": "d0e58e5e316d18773d9a73d739e7683a68c7398dac6493a431bb061c9c0c5859",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
+    {
+      "event_id": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+      "model_id": "gemma-4-e2b-it",
+      "profile_id": "gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+      "slug": "eval-gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+      "event_type": "welp-recharacterization",
+      "event_title": "Google Gemma 4 E2B IT: Model/Core and Advanced Reasoning",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "context",
+        "reliability",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 44 PASS / 15 FAIL / 0 BUDGET_LIMITED across 59 capability identities. Advanced Reasoning: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "campaign": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "ff54aa080562a455af7264ac42891b2b0693047bb0a4296aa3777355a803d118",
+        "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 b85cf904d888a9bb87441c297bfe1b41e58dd74ad0d795328a14f34a3e7dd226."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+        "path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/REPORT.md"
+      },
+      "source": {
+        "path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/website-publication.json",
+        "sha256": "bba74af8aa26a51047c285d318dafeb56c2abb57a391996e2149903966a968f7",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      },
+      "body_source": {
+        "path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+        "sha256": "ff54aa080562a455af7264ac42891b2b0693047bb0a4296aa3777355a803d118",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
+    {
+      "event_id": "lfm2-5-230m-localmaxxing-2026-12-06",
+      "model_id": "lfm2.5-230m",
+      "profile_id": "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable (publisher template default)",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06",
+      "slug": "lfm2-5-230m-localmaxxing-2026-12-06",
+      "event_type": "benchmark-only",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "headline": "789.19 tok/s native generation on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified. Scientific evaluation incomplete.",
+      "authoring": "hand-authored",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "76a35cf0721a147fc1134c5a9f55e96d6fb9b15c35cb2de32c106ff3d630818e",
+        "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+        "path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md",
+        "sha256": "76a35cf0721a147fc1134c5a9f55e96d6fb9b15c35cb2de32c106ff3d630818e",
+        "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
     {
       "slug": "eval-dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
       "event_id": "dr-tulu2-4b-rtx5070-cuda-batch08-2026-12-05",
@@ -10203,6 +10703,12 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "granite-4-2-3b-localmaxxing-2026-12-06",
+    "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+    "openfrognano-4b-localmaxxing-2026-12-06",
+    "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+    "lfm2-5-230m-localmaxxing-2026-12-06",
     "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
     "minicpm5-15b-a2-5b-localmaxxing-2026-12-05",
     "nvidia-nemotron-35-bolt-e2b-rtx5070-cuda-batch09-2026-12-05",

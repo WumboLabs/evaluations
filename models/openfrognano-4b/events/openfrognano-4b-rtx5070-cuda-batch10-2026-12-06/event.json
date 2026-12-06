@@ -1,0 +1,52 @@
+{
+  "event_id": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+  "model_id": "openfrognano-4b",
+  "profile_id": "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+  "slug": "eval-openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+  "event_type": "welp-recharacterization",
+  "event_title": "Tiiny OpenFrogNano-4B Round 2: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 36 PASS / 1 FAIL / 22 BUDGET_LIMITED across 59 capability identities. Advanced Coding: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "campaign": "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "e9e0d3464efc5636e8cf9be6617aa477df06260d0436619159e53366312b692c",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 b85cf904d888a9bb87441c297bfe1b41e58dd74ad0d795328a14f34a3e7dd226."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+    "path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/REPORT.md"
+  },
+  "source": {
+    "path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/website-publication.json",
+    "sha256": "07df6b478f74934b013f8d4a2ec8585707adec2a5f4163945c3fad2cc57b1bfc",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  },
+  "body_source": {
+    "path": "models/openfrognano-4b/events/openfrognano-4b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+    "sha256": "e9e0d3464efc5636e8cf9be6617aa477df06260d0436619159e53366312b692c",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  }
+}

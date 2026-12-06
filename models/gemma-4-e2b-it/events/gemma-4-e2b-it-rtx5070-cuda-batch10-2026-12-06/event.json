@@ -1,0 +1,52 @@
+{
+  "event_id": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+  "model_id": "gemma-4-e2b-it",
+  "profile_id": "gemma-4-e2b-it-rtx5070-cuda-batch10-on-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+  "slug": "eval-gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+  "event_type": "welp-recharacterization",
+  "event_title": "Google Gemma 4 E2B IT: Model/Core and Advanced Reasoning",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 44 PASS / 15 FAIL / 0 BUDGET_LIMITED across 59 capability identities. Advanced Reasoning: 3 PASS / 0 FAIL / 0 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "campaign": "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "ff54aa080562a455af7264ac42891b2b0693047bb0a4296aa3777355a803d118",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 b85cf904d888a9bb87441c297bfe1b41e58dd74ad0d795328a14f34a3e7dd226."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+    "path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/REPORT.md"
+  },
+  "source": {
+    "path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/website-publication.json",
+    "sha256": "bba74af8aa26a51047c285d318dafeb56c2abb57a391996e2149903966a968f7",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  },
+  "body_source": {
+    "path": "models/gemma-4-e2b-it/events/gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+    "sha256": "ff54aa080562a455af7264ac42891b2b0693047bb0a4296aa3777355a803d118",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  }
+}

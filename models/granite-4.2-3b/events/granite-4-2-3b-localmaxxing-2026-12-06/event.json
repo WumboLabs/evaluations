@@ -1,0 +1,42 @@
+{
+  "event_id": "granite-4-2-3b-localmaxxing-2026-12-06",
+  "model_id": "granite-4.2-3b",
+  "profile_id": "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06",
+  "slug": "granite-4-2-3b-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "79.40 tok/s native generation on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "e0a702607fe2f28777e95ea137adb489f9862bc8b695d4aa9e7607836241fb5e",
+    "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+    "path": "models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/granite-4.2-3b/events/granite-4-2-3b-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "e0a702607fe2f28777e95ea137adb489f9862bc8b695d4aa9e7607836241fb5e",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  }
+}

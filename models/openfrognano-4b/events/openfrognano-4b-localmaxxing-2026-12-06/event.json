@@ -1,0 +1,42 @@
+{
+  "event_id": "openfrognano-4b-localmaxxing-2026-12-06",
+  "model_id": "openfrognano-4b",
+  "profile_id": "openfrognano-4b-rtx5070-cuda-batch10-on-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06",
+  "slug": "openfrognano-4b-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "66.97 tok/s native generation on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified.",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "d0e58e5e316d18773d9a73d739e7683a68c7398dac6493a431bb061c9c0c5859",
+    "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+    "path": "models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/openfrognano-4b/events/openfrognano-4b-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "d0e58e5e316d18773d9a73d739e7683a68c7398dac6493a431bb061c9c0c5859",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  }
+}

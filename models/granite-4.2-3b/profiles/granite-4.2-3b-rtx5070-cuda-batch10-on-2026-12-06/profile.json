@@ -1,0 +1,25 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "granite-4.2-3b",
+  "model_display_name": "IBM Granite 4.2 3B",
+  "profile_id": "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+  "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "ibm-granite/granite-4.2-3b-GGUF; revision c40945d71cd90f249a56985e8155551a9188dc30; GGUF BF16; 7323461152 bytes; SHA-256 8aad15f38ab5796190c9701b1913fd8f0bef01968a42cd16ffe469831564ef47",
+  "artifact_precision": "BF16",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "Native SM120a CUDA 12.8.1; NVIDIA driver 595.112.07; reasoning ON; FlashAttention off; FP16 KV; no speculative decoding; one slot; 16,384 configured context. Not a serving recommendation. 41/41 reported CUDA offload layers; CUDA weight buffer 6,490.79 MiB; CPU-mapped model buffer 490.00 MiB, reported separately. FP16 KV 1,280 MiB.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/granite-4.2-3b/profiles/granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+  "event_ids": [
+    "granite-4-2-3b-localmaxxing-2026-12-06",
+    "granite-42-3b-rtx5070-cuda-batch10-2026-12-06"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original evaluated profile revision a950ce6e7024a4d48462180edfcc7a4cb62698f253f4aced6ad0a24a170c53e2."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model_id": "lfm2.5-230m",
+  "display_name": "Liquid AI LFM2.5-230M",
+  "vendor": "Liquid AI",
+  "weight": 56,
+  "website_slug": "lfm2-5-230m",
+  "website_url": "https://wumbolabs.dev/evaluations/lfm2-5-230m/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": "lfm2-5-230m-localmaxxing-2026-12-06",
+    "performance": null,
+    "capabilities": null,
+    "serving-profile": null,
+    "specialized": null,
+    "practical-use": null,
+    "context": null,
+    "reliability": null,
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06"
+    ],
+    "event_ids": [
+      "lfm2-5-230m-localmaxxing-2026-12-06"
+    ]
+  },
+  "context_summary": "No completed scientific evaluation; only a cache-disabled LocalMaxxing benchmark is published."
+}

@@ -1,0 +1,42 @@
+{
+  "event_id": "lfm2-5-230m-localmaxxing-2026-12-06",
+  "model_id": "lfm2.5-230m",
+  "profile_id": "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable (publisher template default)",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06",
+  "slug": "lfm2-5-230m-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "789.19 tok/s native generation on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified. Scientific evaluation incomplete.",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "76a35cf0721a147fc1134c5a9f55e96d6fb9b15c35cb2de32c106ff3d630818e",
+    "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+    "path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "76a35cf0721a147fc1134c5a9f55e96d6fb9b15c35cb2de32c106ff3d630818e",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  }
+}

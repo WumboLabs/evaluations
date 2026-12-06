@@ -4,6 +4,10 @@
 
 | Model | Classification | Profiles | Events | Website |
 |---|---|---:|---:|---|
+| [IBM Granite 4.2 3B](models/granite-4.2-3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-2-3b/) |
+| [Tiiny OpenFrogNano-4B Round 2](models/openfrognano-4b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/openfrognano-4b/) |
+| [Google Gemma 4 E2B IT](models/gemma-4-e2b-it/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gemma-4-e2b-it/) |
+| [Liquid AI LFM2.5-230M](models/lfm2.5-230m/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/lfm2-5-230m/) |
 | [Qwen3.8-27B](models/qwen38-27b/) | COMPLETED_DEEP_EVALUATION | 2 | 4 | [Evaluation](https://wumbolabs.dev/evaluations/qwen38-27b/) |
 | [Nemotron 3 Nano 4B](models/nemotron-3-nano-4b/) | READY_WITH_GUARDRAILS | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-nano-4b/) |
 | [Apodex 1.1 mini](models/apodex-1.1-mini/) | BOUNDED_EARLY_STOP / PHASE_3_DO_NOT_ADVANCE | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/apodex-1-1-mini/) |

@@ -1,0 +1,30 @@
+{
+  "model_id": "granite-4.2-3b",
+  "display_name": "IBM Granite 4.2 3B",
+  "vendor": "IBM",
+  "weight": 53,
+  "website_slug": "granite-4-2-3b",
+  "website_url": "https://wumbolabs.dev/evaluations/granite-4-2-3b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "capabilities": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "serving-profile": null,
+    "specialized": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "practical-use": null,
+    "context": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "reliability": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06"
+    ],
+    "event_ids": [
+      "granite-42-3b-rtx5070-cuda-batch10-2026-12-06"
+    ]
+  },
+  "context_summary": "8 PASS / 0 FAIL / 0 BUDGET_LIMITED across eight Practical Context tasks. 99.219–99.646% of task-specific targets; largest passing rendered prompt 8,163 tokens; largest attempted 8,163. Configured 16,384 is not a demonstrated maximum or useful-context frontier."
+}

@@ -1,0 +1,52 @@
+{
+  "event_id": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+  "model_id": "granite-4.2-3b",
+  "profile_id": "granite-4.2-3b-rtx5070-cuda-batch10-on-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning ON",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+  "slug": "eval-granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+  "event_type": "welp-recharacterization",
+  "event_title": "IBM Granite 4.2 3B: Model/Core and Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 50 PASS / 7 FAIL / 2 BUDGET_LIMITED across 59 capability identities. Advanced Long Context: 1 PASS / 1 FAIL / 1 BUDGET_LIMITED.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "campaign": "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "f9a0b4c46c21e33668047a70a599b6e38cd289b7f27523d49156eb5d3df9c3d2",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 b85cf904d888a9bb87441c297bfe1b41e58dd74ad0d795328a14f34a3e7dd226."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd",
+    "path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/32154f76d8fd2b52dad1007602b7fe849aa8a5cd/models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/REPORT.md"
+  },
+  "source": {
+    "path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/website-publication.json",
+    "sha256": "64461fb88f428b4dc54b207e08079335416baf952b87eeb9c6dc51c6ebf29153",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  },
+  "body_source": {
+    "path": "models/granite-4.2-3b/events/granite-42-3b-rtx5070-cuda-batch10-2026-12-06/REPORT.md",
+    "sha256": "f9a0b4c46c21e33668047a70a599b6e38cd289b7f27523d49156eb5d3df9c3d2",
+    "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+  }
+}
