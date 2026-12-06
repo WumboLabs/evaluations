@@ -1,0 +1,42 @@
+{
+  "event_id": "inkling-2-mini-localmaxxing-2026-12-06",
+  "model_id": "inkling-2-mini",
+  "profile_id": "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06",
+  "profile_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06",
+  "slug": "inkling-2-mini-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "107.78 tok/s native generation on RTX 5070 CUDA (GSQ-RCO Q2_K_XL); LocalMaxxing approved and verified.",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "1de4ce7e3852cb7f353699a02df2a639f77ecdc97821849eacb6715ced3a413d",
+    "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24",
+    "path": "models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "1de4ce7e3852cb7f353699a02df2a639f77ecdc97821849eacb6715ced3a413d",
+    "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
+  }
+}

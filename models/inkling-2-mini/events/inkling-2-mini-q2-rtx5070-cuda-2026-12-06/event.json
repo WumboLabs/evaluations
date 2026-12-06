@@ -1,0 +1,52 @@
+{
+  "event_id": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+  "model_id": "inkling-2-mini",
+  "profile_id": "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+  "profile_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+  "slug": "eval-inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+  "event_type": "welp-recharacterization",
+  "event_title": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 56 PASS / 2 FAIL / 1 BUDGET_LIMITED across 59 capability identities. Advanced Long Context: two PASS; one technical NOT_RUN.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "7d1de713ad1e57a38207db79c223d909ffeb31a28fe0b5233e049d85b6125d7b",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 53c20fcd747731ef2571be1037ca11e374da1fc6c85799226b864116e878fef0.",
+    "campaign": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24",
+    "path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
+    "sha256": "7d1de713ad1e57a38207db79c223d909ffeb31a28fe0b5233e049d85b6125d7b",
+    "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
+  },
+  "source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/website-publication.json",
+    "sha256": "5b020b710909cead1f810b6fc755ff8669ce0ac570e18d6ae03dd05c6f9c8cb9",
+    "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
+  }
+}

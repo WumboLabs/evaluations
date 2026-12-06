@@ -62,3 +62,4 @@
 | [MiniCPM5-15B-A2.5B](models/minicpm5-15b-a2.5b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/minicpm5-15b-a2-5b/) |
 | [NVIDIA Nemotron 3.5 Bolt E2B](models/nvidia-nemotron-3.5-bolt-e2b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nvidia-nemotron-3-5-bolt-e2b/) |
 | [Raon-1 Nano](models/raon-1-nano/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/raon-1-nano/) |
+| [Thinking Machines Lab Inkling 2 Mini](models/inkling-2-mini/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/inkling-2-mini/) |

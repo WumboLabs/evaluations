@@ -1874,6 +1874,38 @@
         ]
       },
       "context_summary": "8/8 Practical Context cases passed. Measured 99.154–99.756% of task-specific targets; largest rendered prompt 8,144 tokens. Configured 16,384 is not a useful-context default or maximum."
+    },
+    {
+      "model_id": "inkling-2-mini",
+      "display_name": "Thinking Machines Lab Inkling 2 Mini",
+      "vendor": "Thinking Machines Lab",
+      "weight": 57,
+      "website_slug": "inkling-2-mini",
+      "website_url": "https://wumbolabs.dev/evaluations/inkling-2-mini/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": "inkling-2-mini-localmaxxing-2026-12-06",
+        "performance": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+        "capabilities": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+        "serving-profile": null,
+        "specialized": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+        "practical-use": null,
+        "context": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+        "reliability": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+          "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06"
+        ],
+        "event_ids": [
+          "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+          "inkling-2-mini-localmaxxing-2026-12-06"
+        ]
+      },
+      "context_summary": "8/8 Practical Context tasks passed at 3,048–8,175 rendered input tokens. Advanced Long Context: two PASS and one technical NOT_RUN. Configured context is not a demonstrated useful-context maximum."
     }
   ],
   "profiles": [
@@ -3988,6 +4020,54 @@
         "kind": "native",
         "published_date": "2026-12-06",
         "note": "Original evaluated profile revision 93e7081b1ab9d5ba0dca2d61a66aac1ec1586f0ddcffaf8fcd6d65a8583c3839."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "inkling-2-mini",
+      "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+      "profile_id": "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+      "profile_display_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b13024-2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
+      "artifact": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF; revision f0da1097633dd7c2f5733e4077cff861be122245; GGUF GSQ-RCO Q2_K_XL; 9792516224 bytes; SHA-256 df264db473adf61660f1968726646a73599e295e882d6a120f675363bd8179e0",
+      "artifact_precision": "GSQ-RCO Q2_K_XL",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native SM120a CUDA; native high reasoning effort 0.9; Flash Attention on; compact f16 sliding-window KV; one slot; 16,384 configured context; no speculative decoding. Not a serving recommendation. Scientific workloads use their recorded cache settings; weight buffers: 8,444.07 MiB CUDA and 883.41 MiB CPU-mapped.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+      "event_ids": [
+        "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Original evaluated profile revision 5345653f1402cdb8bb85c4ff2939b6527aba0010d3e018907d33fa8d199920d1; WELP v1.3.0 execution and v1.3.1 offline validation."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "inkling-2-mini",
+      "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+      "profile_id": "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06",
+      "profile_display_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b13024-2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
+      "artifact": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF; revision f0da1097633dd7c2f5733e4077cff861be122245; GGUF GSQ-RCO Q2_K_XL; 9792516224 bytes; SHA-256 df264db473adf61660f1968726646a73599e295e882d6a120f675363bd8179e0",
+      "artifact_precision": "GSQ-RCO Q2_K_XL",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native SM120a CUDA; native high reasoning effort 0.9; Flash Attention on; compact f16 sliding-window KV; one slot; 16,384 configured context; no speculative decoding. Not a serving recommendation. Dedicated code-v1 performance only, greedy sampling and cache disabled.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06",
+      "event_ids": [
+        "inkling-2-mini-localmaxxing-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Distinct benchmark-only request conditions, same exact artifact and native engine."
       }
     }
   ],
@@ -9871,6 +9951,100 @@
         "sha256": "a15cf31be0a6ee7967a56d33fde0b94119ef922de11cd9979da0da9606c03136",
         "commit": "c68c3dfb781ea9b84b1c553b60314283c6403129"
       }
+    },
+    {
+      "event_id": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+      "model_id": "inkling-2-mini",
+      "profile_id": "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+      "profile_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+      "slug": "eval-inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+      "event_type": "welp-recharacterization",
+      "event_title": "Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "context",
+        "reliability",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 56 PASS / 2 FAIL / 1 BUDGET_LIMITED across 59 capability identities. Advanced Long Context: two PASS; one technical NOT_RUN.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "7d1de713ad1e57a38207db79c223d909ffeb31a28fe0b5233e049d85b6125d7b",
+        "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 53c20fcd747731ef2571be1037ca11e374da1fc6c85799226b864116e878fef0.",
+        "campaign": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24",
+        "path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md",
+        "sha256": "7d1de713ad1e57a38207db79c223d909ffeb31a28fe0b5233e049d85b6125d7b",
+        "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
+      },
+      "source": {
+        "path": "models/inkling-2-mini/events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/website-publication.json",
+        "sha256": "5b020b710909cead1f810b6fc755ff8669ce0ac570e18d6ae03dd05c6f9c8cb9",
+        "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
+      }
+    },
+    {
+      "event_id": "inkling-2-mini-localmaxxing-2026-12-06",
+      "model_id": "inkling-2-mini",
+      "profile_id": "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06",
+      "profile_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9 (cache-disabled benchmark)",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06",
+      "slug": "inkling-2-mini-localmaxxing-2026-12-06",
+      "event_type": "benchmark-only",
+      "event_title": "Dedicated LocalMaxxing speed benchmark",
+      "event_kicker": "Benchmark Only: LocalMaxxing",
+      "evidence_maturity": "BENCHMARK_ONLY",
+      "evidence_scope": [
+        "localmaxxing"
+      ],
+      "headline": "107.78 tok/s native generation on RTX 5070 CUDA (GSQ-RCO Q2_K_XL); LocalMaxxing approved and verified.",
+      "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+      "authoring": "hand-authored",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "report_role": "Public-safe supplemental benchmark reference",
+        "published_report_sha256": "1de4ce7e3852cb7f353699a02df2a639f77ecdc97821849eacb6715ced3a413d",
+        "note": "Dedicated approved and verified LocalMaxxing speed test, not WELP science."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24",
+        "path": "models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/0249fb3afa122619a0ec6f4096335fe17c4f8c24/models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/inkling-2-mini/events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md",
+        "sha256": "1de4ce7e3852cb7f353699a02df2a639f77ecdc97821849eacb6715ced3a413d",
+        "commit": "0249fb3afa122619a0ec6f4096335fe17c4f8c24"
+      }
     }
   ],
   "shared_events": [
@@ -10900,6 +11074,8 @@
     "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
     "daisyrose-27b-r9700-vulkan-batch07-2026-12-03",
     "ternary-bonsai-25-27b-r9700-vulkan-batch07-2026-12-03",
-    "arete-27b-r9700-vulkan-batch07-2026-12-03"
+    "arete-27b-r9700-vulkan-batch07-2026-12-03",
+    "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+    "inkling-2-mini-localmaxxing-2026-12-06"
   ]
 }

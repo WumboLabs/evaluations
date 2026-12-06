@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "inkling-2-mini",
+  "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+  "profile_id": "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+  "profile_display_name": "GSQ-RCO Q2_K_XL: llama.cpp / RTX 5070 CUDA, high effort 0.9",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b13024-2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
+  "artifact": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF; revision f0da1097633dd7c2f5733e4077cff861be122245; GGUF GSQ-RCO Q2_K_XL; 9792516224 bytes; SHA-256 df264db473adf61660f1968726646a73599e295e882d6a120f675363bd8179e0",
+  "artifact_precision": "GSQ-RCO Q2_K_XL",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "Native SM120a CUDA; native high reasoning effort 0.9; Flash Attention on; compact f16 sliding-window KV; one slot; 16,384 configured context; no speculative decoding. Not a serving recommendation. Scientific workloads use their recorded cache settings; weight buffers: 8,444.07 MiB CUDA and 883.41 MiB CPU-mapped.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+  "event_ids": [
+    "inkling-2-mini-q2-rtx5070-cuda-2026-12-06"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original evaluated profile revision 5345653f1402cdb8bb85c4ff2939b6527aba0010d3e018907d33fa8d199920d1; WELP v1.3.0 execution and v1.3.1 offline validation."
+  }
+}

@@ -1,0 +1,23 @@
+<!-- Generated from registry metadata — do not hand-edit. -->
+
+# Thinking Machines Lab Inkling 2 Mini
+
+**Classification:** No model-level classification published
+
+**Recommended profile:** Not assigned; a tested profile is not automatically a recommendation
+
+**Context:** 8/8 Practical Context tasks passed at 3,048–8,175 rendered input tokens. Advanced Long Context: two PASS and one technical NOT_RUN. Configured context is not a demonstrated useful-context maximum.
+
+[Human-facing Evaluation](https://wumbolabs.dev/evaluations/inkling-2-mini/)
+
+## Profiles
+
+- [inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06](profiles/inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06/) — current; llama.cpp (CUDA); ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF; revision f0da1097633dd7c2f5733e4077cff861be122245; GGUF GSQ-RCO Q2_K_XL; 9792516224 bytes; SHA-256 df264db473adf61660f1968726646a73599e295e882d6a120f675363bd8179e0
+- [inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06](profiles/inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06/) — current; llama.cpp (CUDA); ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF; revision f0da1097633dd7c2f5733e4077cff861be122245; GGUF GSQ-RCO Q2_K_XL; 9792516224 bytes; SHA-256 df264db473adf61660f1968726646a73599e295e882d6a120f675363bd8179e0
+
+## Testing history
+
+- 2026-12-06 — [Thinking Machines Lab Inkling 2 Mini: Model/Core and partial Advanced Long Context](events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/) — NOT_ASSIGNED; [inkling-2-mini-q2-rtx5070-cuda-2026-12-06](events/inkling-2-mini-q2-rtx5070-cuda-2026-12-06/REPORT.md)
+- 2026-12-06 — [Dedicated LocalMaxxing speed benchmark](events/inkling-2-mini-localmaxxing-2026-12-06/) — BENCHMARK_ONLY (LocalMaxxing; not WELP); [inkling-2-mini-localmaxxing-2026-12-06](events/inkling-2-mini-localmaxxing-2026-12-06/REPORT.md)
+
+Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

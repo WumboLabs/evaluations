@@ -1,0 +1,32 @@
+{
+  "model_id": "inkling-2-mini",
+  "display_name": "Thinking Machines Lab Inkling 2 Mini",
+  "vendor": "Thinking Machines Lab",
+  "weight": 57,
+  "website_slug": "inkling-2-mini",
+  "website_url": "https://wumbolabs.dev/evaluations/inkling-2-mini/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": "inkling-2-mini-localmaxxing-2026-12-06",
+    "performance": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+    "capabilities": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+    "serving-profile": null,
+    "specialized": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+    "practical-use": null,
+    "context": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+    "reliability": "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
+      "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06"
+    ],
+    "event_ids": [
+      "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
+      "inkling-2-mini-localmaxxing-2026-12-06"
+    ]
+  },
+  "context_summary": "8/8 Practical Context tasks passed at 3,048–8,175 rendered input tokens. Advanced Long Context: two PASS and one technical NOT_RUN. Configured context is not a demonstrated useful-context maximum."
+}
