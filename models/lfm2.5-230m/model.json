@@ -10,21 +10,23 @@
     "protocol-development": null,
     "model-classification": null,
     "localmaxxing": "lfm2-5-230m-localmaxxing-2026-12-06",
-    "performance": null,
-    "capabilities": null,
+    "performance": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+    "capabilities": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
     "serving-profile": null,
     "specialized": null,
     "practical-use": null,
-    "context": null,
-    "reliability": null,
+    "context": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+    "reliability": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
     "recommended_profile_id": null,
     "classification": null,
     "profile_ids": [
+      "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06",
       "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06"
     ],
     "event_ids": [
+      "lfm25-230m-rtx5070-cuda-logdrain-replacement",
       "lfm2-5-230m-localmaxxing-2026-12-06"
     ]
   },
-  "context_summary": "No completed scientific evaluation; only a cache-disabled LocalMaxxing benchmark is published."
+  "context_summary": "0 PASS / 8 FAIL / 0 BUDGET_LIMITED across eight Practical Context tasks. Rendered prompts: 3,046–8,159 tokens with 4,096 reserved output tokens. No passing frontier; 16,384 configured capacity is not a demonstrated useful-context limit."
 }

@@ -105,23 +105,25 @@
         "protocol-development": null,
         "model-classification": null,
         "localmaxxing": "lfm2-5-230m-localmaxxing-2026-12-06",
-        "performance": null,
-        "capabilities": null,
+        "performance": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+        "capabilities": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
         "serving-profile": null,
         "specialized": null,
         "practical-use": null,
-        "context": null,
-        "reliability": null,
+        "context": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+        "reliability": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
+          "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06",
           "lfm2.5-230m-rtx5070-cuda-batch10-localmaxxing-2026-12-06"
         ],
         "event_ids": [
+          "lfm25-230m-rtx5070-cuda-logdrain-replacement",
           "lfm2-5-230m-localmaxxing-2026-12-06"
         ]
       },
-      "context_summary": "No completed scientific evaluation; only a cache-disabled LocalMaxxing benchmark is published."
+      "context_summary": "0 PASS / 8 FAIL / 0 BUDGET_LIMITED across eight Practical Context tasks. Rendered prompts: 3,046–8,159 tokens with 4,096 reserved output tokens. No passing frontier; 16,384 configured capacity is not a demonstrated useful-context limit."
     },
     {
       "model_id": "qwen38-27b",
@@ -1971,6 +1973,30 @@
         "kind": "native",
         "published_date": "2026-12-06",
         "note": "Benchmark-only profile; no WELP scientific acceptance."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "lfm2.5-230m",
+      "model_display_name": "Liquid AI LFM2.5-230M",
+      "profile_id": "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06",
+      "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "LiquidAI/LFM2.5-230M-GGUF; revision 03502067c64ce32ac4fe87b0cec0310a1a13d3e9; GGUF BF16; 461884256 bytes; SHA-256 9a47cffa8c86d071e4cdb2adf6861251fecd6191c226c88607a193a0d9cc5a38",
+      "artifact_precision": "BF16",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "Native CUDA, one slot, 16,384 configured context; historical publisher template, reasoning not configurable; no speculative decoding. Default request cache behavior for ordinary science; the timed scientific workloads are separately cache-disabled. Not a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/lfm2.5-230m/profiles/lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06",
+      "event_ids": [
+        "lfm25-230m-rtx5070-cuda-logdrain-replacement"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "note": "Evaluated replacement profile revision c3e8c5d8ffb9f800870a76e3fedd2a991319526f5c7d4907223e540c28a8a718. The separately measured benchmark profile is unchanged."
       }
     },
     {
@@ -4246,6 +4272,57 @@
         "path": "models/lfm2.5-230m/events/lfm2-5-230m-localmaxxing-2026-12-06/REPORT.md",
         "sha256": "76a35cf0721a147fc1134c5a9f55e96d6fb9b15c35cb2de32c106ff3d630818e",
         "commit": "32154f76d8fd2b52dad1007602b7fe849aa8a5cd"
+      }
+    },
+    {
+      "event_id": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+      "model_id": "lfm2.5-230m",
+      "profile_id": "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement",
+      "slug": "eval-lfm25-230m-rtx5070-cuda-logdrain-replacement",
+      "event_type": "welp-recharacterization",
+      "event_title": "Liquid AI LFM2.5-230M: Model/Core replacement evaluation",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "context",
+        "reliability",
+        "performance"
+      ],
+      "headline": "Model/Core: 16 PASS / 43 FAIL / 0 BUDGET_LIMITED across 59 capability identities. Practical Context: 0/8 passed. No eligible Advanced section.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-06",
+        "campaign": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "43c5546093cbf8cbd3e93dcf1130f1ce70d4ba780f3eecb7ab52758e7e8a7d1a",
+        "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 28d13414b0347172ee76660864f0364145b1321beab8f7686a421273f8319cdc."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64",
+        "path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/514b4665dc8ae57b9b7d95c1fd8f08072bd34a64/models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/REPORT.md"
+      },
+      "source": {
+        "path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/website-publication.json",
+        "sha256": "97dfb71d5667656fbff7ddb32a4ab3076d137fd8d3b71a483d0e01ba204a3bbc",
+        "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64"
+      },
+      "body_source": {
+        "path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/REPORT.md",
+        "sha256": "43c5546093cbf8cbd3e93dcf1130f1ce70d4ba780f3eecb7ab52758e7e8a7d1a",
+        "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64"
       }
     },
     {
@@ -10708,6 +10785,7 @@
     "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",
     "openfrognano-4b-localmaxxing-2026-12-06",
     "gemma-4-e2b-it-rtx5070-cuda-batch10-2026-12-06",
+    "lfm25-230m-rtx5070-cuda-logdrain-replacement",
     "lfm2-5-230m-localmaxxing-2026-12-06",
     "minicpm5-15b-a25b-rtx5070-cuda-batch09-2026-12-05",
     "minicpm5-15b-a2-5b-localmaxxing-2026-12-05",

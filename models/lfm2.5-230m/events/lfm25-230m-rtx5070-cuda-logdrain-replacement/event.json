@@ -1,0 +1,51 @@
+{
+  "event_id": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+  "model_id": "lfm2.5-230m",
+  "profile_id": "lfm2.5-230m-rtx5070-cuda-logdrain-replacement-not-configurable-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA, reasoning not configurable",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement",
+  "slug": "eval-lfm25-230m-rtx5070-cuda-logdrain-replacement",
+  "event_type": "welp-recharacterization",
+  "event_title": "Liquid AI LFM2.5-230M: Model/Core replacement evaluation",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance"
+  ],
+  "headline": "Model/Core: 16 PASS / 43 FAIL / 0 BUDGET_LIMITED across 59 capability identities. Practical Context: 0/8 passed. No eligible Advanced section.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "campaign": "lfm25-230m-rtx5070-cuda-logdrain-replacement",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "43c5546093cbf8cbd3e93dcf1130f1ce70d4ba780f3eecb7ab52758e7e8a7d1a",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 28d13414b0347172ee76660864f0364145b1321beab8f7686a421273f8319cdc."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64",
+    "path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/514b4665dc8ae57b9b7d95c1fd8f08072bd34a64/models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/REPORT.md"
+  },
+  "source": {
+    "path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/website-publication.json",
+    "sha256": "97dfb71d5667656fbff7ddb32a4ab3076d137fd8d3b71a483d0e01ba204a3bbc",
+    "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64"
+  },
+  "body_source": {
+    "path": "models/lfm2.5-230m/events/lfm25-230m-rtx5070-cuda-logdrain-replacement/REPORT.md",
+    "sha256": "43c5546093cbf8cbd3e93dcf1130f1ce70d4ba780f3eecb7ab52758e7e8a7d1a",
+    "commit": "514b4665dc8ae57b9b7d95c1fd8f08072bd34a64"
+  }
+}
