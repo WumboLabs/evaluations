@@ -1,0 +1,32 @@
+{
+  "model_id": "qwen3-4b-instruct-2507",
+  "display_name": "Qwen3-4B-Instruct-2507",
+  "vendor": "Qwen",
+  "weight": 60,
+  "website_slug": "qwen3-4b-instruct-2507",
+  "website_url": "https://wumbolabs.dev/evaluations/qwen3-4b-instruct-2507/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": "qwen3-4b-instruct-2507-localmaxxing-2026-12-06",
+    "performance": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+    "capabilities": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+    "serving-profile": null,
+    "specialized": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+    "practical-use": null,
+    "context": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+    "reliability": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+      "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-localmaxxing-2026-12-06"
+    ],
+    "event_ids": [
+      "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+      "qwen3-4b-instruct-2507-localmaxxing-2026-12-06"
+    ]
+  },
+  "context_summary": "6/8 Practical Context tasks passed; largest passing rendered prompt 8,136 tokens. Configured context is not demonstrated useful context."
+}

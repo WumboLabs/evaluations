@@ -1,0 +1,42 @@
+{
+  "event_id": "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
+  "model_id": "ministral-3-3b-reasoning-2512",
+  "profile_id": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06",
+  "profile_name": "BF16: llama.cpp / RTX 5070 CUDA (cache-disabled benchmark)",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
+  "slug": "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "78.901 tok/s native decode on RTX 5070 CUDA (BF16); LocalMaxxing approved and verified.",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "f28111684b326e0ee1e50428b45d06d1d2fe8707ebd2b641d5256f4bae28c8df",
+    "note": "Dedicated approved and verified speed test, not scientific evidence."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e",
+    "path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/cd1e41a92b75aef4a664f98cb5397bf90f63826e/models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "f28111684b326e0ee1e50428b45d06d1d2fe8707ebd2b641d5256f4bae28c8df",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  }
+}

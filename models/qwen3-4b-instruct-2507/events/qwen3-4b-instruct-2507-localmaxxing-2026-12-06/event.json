@@ -1,0 +1,42 @@
+{
+  "event_id": "qwen3-4b-instruct-2507-localmaxxing-2026-12-06",
+  "model_id": "qwen3-4b-instruct-2507",
+  "profile_id": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-localmaxxing-2026-12-06",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA (cache-disabled benchmark)",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-localmaxxing-2026-12-06",
+  "slug": "qwen3-4b-instruct-2507-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "112.378 tok/s native decode on RTX 5070 CUDA (Q8_0); LocalMaxxing approved and verified.",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "b384e53c7625cb82883cadafb3e37e5ddbb5f19f66ff1ce650449ebe02fafada",
+    "note": "Dedicated approved and verified speed test, not scientific evidence."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e",
+    "path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/cd1e41a92b75aef4a664f98cb5397bf90f63826e/models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "b384e53c7625cb82883cadafb3e37e5ddbb5f19f66ff1ce650449ebe02fafada",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  }
+}

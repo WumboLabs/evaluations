@@ -1,0 +1,30 @@
+{
+  "model_id": "ministral-3-3b-reasoning-2512",
+  "display_name": "Mistral Ministral 3 3B Reasoning 2512",
+  "vendor": "Mistral AI",
+  "weight": 59,
+  "website_slug": "ministral-3-3b-reasoning-2512",
+  "website_url": "https://wumbolabs.dev/evaluations/ministral-3-3b-reasoning-2512/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
+    "performance": null,
+    "capabilities": null,
+    "serving-profile": null,
+    "specialized": null,
+    "practical-use": null,
+    "context": null,
+    "reliability": null,
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06"
+    ],
+    "event_ids": [
+      "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06"
+    ]
+  },
+  "context_summary": "Benchmark-only public record; no published WELP science or demonstrated useful context."
+}

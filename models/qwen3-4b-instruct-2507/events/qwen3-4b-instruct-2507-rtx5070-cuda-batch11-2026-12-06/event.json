@@ -1,0 +1,52 @@
+{
+  "event_id": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+  "model_id": "qwen3-4b-instruct-2507",
+  "profile_id": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+  "slug": "eval-qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen3-4B-Instruct-2507: Model/Core and Advanced Tool Use",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Model/Core: 46 PASS / 13 FAIL / 0 BUDGET_LIMITED across 59 capability identities. Core tools 3/3; Advanced Tool Use 0/3.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "43d9c033bca86fe71818679e82028d177686c85f890e56a29f146a4000c9bfb1",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 66235def8d107a020a87ba1289d06f59fb910ca4184c53a76db357eb4a5c6149.",
+    "campaign": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06"
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e",
+    "path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/cd1e41a92b75aef4a664f98cb5397bf90f63826e/models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06/REPORT.md",
+    "sha256": "43d9c033bca86fe71818679e82028d177686c85f890e56a29f146a4000c9bfb1",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  },
+  "source": {
+    "path": "models/qwen3-4b-instruct-2507/events/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06/website-publication.json",
+    "sha256": "6bc4cf48fdab3b663459ac6f5699fccec0ee60ab895a7a99c986415ec62e3b6e",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  }
+}

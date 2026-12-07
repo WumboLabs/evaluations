@@ -1,0 +1,51 @@
+{
+  "event_id": "granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06",
+  "model_id": "granite-4.0-h-tiny",
+  "profile_id": "granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/granite-4.0-h-tiny/events/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06",
+  "slug": "eval-granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06",
+  "event_type": "welp-recharacterization",
+  "event_title": "IBM Granite 4.0-H-Tiny: Model/Core",
+  "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "context",
+    "reliability",
+    "performance"
+  ],
+  "headline": "Model/Core: 40 PASS / 19 FAIL / 0 BUDGET_LIMITED across 59 capability identities. No eligible Advanced section.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "4a75ef9f9f4e767efa151a14ddf4d51fbb3c406cc42084760394a25d09c83ff5",
+    "note": "Owner-dated acceptance 2026-12-06; decision-source SHA-256 66235def8d107a020a87ba1289d06f59fb910ca4184c53a76db357eb4a5c6149.",
+    "campaign": "granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06"
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e",
+    "path": "models/granite-4.0-h-tiny/events/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/cd1e41a92b75aef4a664f98cb5397bf90f63826e/models/granite-4.0-h-tiny/events/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/granite-4.0-h-tiny/events/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06/REPORT.md",
+    "sha256": "4a75ef9f9f4e767efa151a14ddf4d51fbb3c406cc42084760394a25d09c83ff5",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  },
+  "source": {
+    "path": "models/granite-4.0-h-tiny/events/granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06/website-publication.json",
+    "sha256": "856863a6dfac4fd336f9513d97d7330e36b18f980f6e6570289a063162fa8499",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  }
+}

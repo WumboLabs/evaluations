@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "qwen3-4b-instruct-2507",
+  "model_display_name": "Qwen3-4B-Instruct-2507",
+  "profile_id": "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF; revision ae44f08e1392f39c0e474af10c3ff8355c8b6688; Qwen_Qwen3-4B-Instruct-2507-Q8_0.gguf; 4280405216 bytes; SHA-256 260b5b5b6ad73e44df81a43ea1f5c11c37007b6bac18eb3cd2016e8667c19662",
+  "artifact_precision": "Q8_0",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "16,384 configured context, single slot, f16 KV, Flash Attention off, no speculation. Standalone non-thinking post-trained checkpoint, NOT_CONFIGURABLE. Native template-file binding served the unmodified pinned publisher byte sequence (2,630 bytes, SHA-256 64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326). It does not use the converter’s generic embedded template. Scientific requests use their recorded conditions.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/qwen3-4b-instruct-2507/profiles/qwen3-4b-instruct-2507-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "event_ids": [
+    "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original scientific profile 7e4d88c00cb06a1731259d841aace71ae9217cd997e0a69e0c4a0843fc7889dd; released WELP v1.3.1 execution and validation."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "granite-4.0-h-tiny",
+  "model_display_name": "IBM Granite 4.0-H-Tiny",
+  "profile_id": "granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "profile_display_name": "Q8_0: llama.cpp / RTX 5070 CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "ibm-granite/granite-4.0-h-tiny-GGUF; revision 240a43d5efe7bdcfa4205b0019bb95e4cc6e5315; granite-4.0-h-tiny-Q8_0.gguf; 7390331744 bytes; SHA-256 6d89e0698c7e88ebe26efcf59aa22786bf36b729705edbd76c6b118c8df9b297",
+  "artifact_precision": "Q8_0",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "16,384 configured context, single slot, f16 KV, Flash Attention off, no speculation. Ordinary native instruction checkpoint, no supported reasoning selector (NOT_CONFIGURABLE). Scientific requests use their recorded conditions.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/granite-4.0-h-tiny/profiles/granite-4.0-h-tiny-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "event_ids": [
+    "granite-40-h-tiny-rtx5070-cuda-batch11-2026-12-06"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "note": "Original scientific profile c40d2b157c429e6d33ed44598325e746c049f278fe8f42513b94ea56bbbec5e3; released WELP v1.3.1 execution and validation."
+  }
+}

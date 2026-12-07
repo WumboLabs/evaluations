@@ -63,3 +63,6 @@
 | [NVIDIA Nemotron 3.5 Bolt E2B](models/nvidia-nemotron-3.5-bolt-e2b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nvidia-nemotron-3-5-bolt-e2b/) |
 | [Raon-1 Nano](models/raon-1-nano/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/raon-1-nano/) |
 | [Thinking Machines Lab Inkling 2 Mini](models/inkling-2-mini/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/inkling-2-mini/) |
+| [IBM Granite 4.0-H-Tiny](models/granite-4.0-h-tiny/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-0-h-tiny/) |
+| [Mistral Ministral 3 3B Reasoning 2512](models/ministral-3-3b-reasoning-2512/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/ministral-3-3b-reasoning-2512/) |
+| [Qwen3-4B-Instruct-2507](models/qwen3-4b-instruct-2507/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-4b-instruct-2507/) |

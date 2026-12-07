@@ -1,0 +1,42 @@
+{
+  "event_id": "granite-4-0-h-tiny-localmaxxing-2026-12-06",
+  "model_id": "granite-4.0-h-tiny",
+  "profile_id": "granite-4.0-h-tiny-rtx5070-cuda-batch11-localmaxxing-2026-12-06",
+  "profile_name": "Q8_0: llama.cpp / RTX 5070 CUDA (cache-disabled benchmark)",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "event_date": "2026-12-06",
+  "record_date": "2026-12-06",
+  "publication_state": "published",
+  "event_path": "models/granite-4.0-h-tiny/events/granite-4-0-h-tiny-localmaxxing-2026-12-06",
+  "slug": "granite-4-0-h-tiny-localmaxxing-2026-12-06",
+  "event_type": "benchmark-only",
+  "event_title": "Dedicated LocalMaxxing speed benchmark",
+  "event_kicker": "Benchmark Only: LocalMaxxing",
+  "evidence_maturity": "BENCHMARK_ONLY",
+  "evidence_scope": [
+    "localmaxxing"
+  ],
+  "headline": "224.884 tok/s native decode on RTX 5070 CUDA (Q8_0); LocalMaxxing approved and verified.",
+  "welp_status": "BENCHMARK_ONLY (LocalMaxxing; not WELP)",
+  "authoring": "hand-authored",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-06",
+    "report_role": "Public-safe supplemental benchmark reference",
+    "published_report_sha256": "0ef0bb9a79c13c15b1c5400af2568be09b35839b6f7a90f3fb6656ab6bb8939e",
+    "note": "Dedicated approved and verified speed test, not scientific evidence."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e",
+    "path": "models/granite-4.0-h-tiny/events/granite-4-0-h-tiny-localmaxxing-2026-12-06/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/cd1e41a92b75aef4a664f98cb5397bf90f63826e/models/granite-4.0-h-tiny/events/granite-4-0-h-tiny-localmaxxing-2026-12-06/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/granite-4.0-h-tiny/events/granite-4-0-h-tiny-localmaxxing-2026-12-06/REPORT.md",
+    "sha256": "0ef0bb9a79c13c15b1c5400af2568be09b35839b6f7a90f3fb6656ab6bb8939e",
+    "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
+  }
+}
