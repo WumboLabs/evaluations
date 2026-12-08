@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "ministral-3-3b-reasoning-2512",
+  "model_display_name": "Mistral Ministral 3 3B Reasoning 2512",
+  "profile_id": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+  "artifact": "mistralai/Ministral-3-3B-Reasoning-2512-GGUF; revision b432f0a2c144af8a1937b06e2ea7f75ebb4d0b31; Ministral-3-3B-Reasoning-2512-BF16.gguf; 6866743968 bytes; SHA-256 3fc883e16590a144c344ede199579f2d61877c36e44fdbe3bdc0069d6c61021a",
+  "artifact_precision": "BF16",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "16,384 configured context, one slot, f16 KV, Flash Attention off, no speculation. Native default reasoning is NOT_CONFIGURABLE. Official embedded 6,206-byte template served as 6,205 bytes after terminal-newline normalization; no substitution with the newer publisher template. Scientific conditions are separate from the cache-disabled benchmark.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/ministral-3-3b-reasoning-2512/profiles/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+  "event_ids": [
+    "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-08",
+    "note": "Original evaluated profile revision 848554a6f678e9accb76d47e0dca8a566ad5c21c3e66e9c10d98a7fa5b06f61f; scientific execution WELP v1.3.1, publication WELP v1.4.0."
+  }
+}

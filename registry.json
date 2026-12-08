@@ -1951,23 +1951,25 @@
         "protocol-development": null,
         "model-classification": null,
         "localmaxxing": "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
-        "performance": null,
-        "capabilities": null,
+        "performance": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+        "capabilities": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
         "serving-profile": null,
-        "specialized": null,
+        "specialized": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
         "practical-use": null,
-        "context": null,
-        "reliability": null,
+        "context": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+        "reliability": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
+          "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
           "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06"
         ],
         "event_ids": [
+          "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
           "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06"
         ]
       },
-      "context_summary": "Benchmark-only public record; no published WELP science or demonstrated useful context."
+      "context_summary": "6/8 Practical Context tasks passed; largest passing rendered prompt 8,136 tokens. Configured context is not a demonstrated useful-context maximum."
     },
     {
       "model_id": "qwen3-4b-instruct-2507",
@@ -4234,6 +4236,30 @@
         "kind": "native",
         "published_date": "2026-12-06",
         "note": "Dedicated benchmark-only: exact tested artifact and engine, distinct request conditions."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "ministral-3-3b-reasoning-2512",
+      "model_display_name": "Mistral Ministral 3 3B Reasoning 2512",
+      "profile_id": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+      "profile_display_name": "BF16: llama.cpp / RTX 5070 CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "mistralai/Ministral-3-3B-Reasoning-2512-GGUF; revision b432f0a2c144af8a1937b06e2ea7f75ebb4d0b31; Ministral-3-3B-Reasoning-2512-BF16.gguf; 6866743968 bytes; SHA-256 3fc883e16590a144c344ede199579f2d61877c36e44fdbe3bdc0069d6c61021a",
+      "artifact_precision": "BF16",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "16,384 configured context, one slot, f16 KV, Flash Attention off, no speculation. Native default reasoning is NOT_CONFIGURABLE. Official embedded 6,206-byte template served as 6,205 bytes after terminal-newline normalization; no substitution with the newer publisher template. Scientific conditions are separate from the cache-disabled benchmark.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/ministral-3-3b-reasoning-2512/profiles/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+      "event_ids": [
+        "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-08",
+        "note": "Original evaluated profile revision 848554a6f678e9accb76d47e0dca8a566ad5c21c3e66e9c10d98a7fa5b06f61f; scientific execution WELP v1.3.1, publication WELP v1.4.0."
       }
     },
     {
@@ -10488,6 +10514,58 @@
         "sha256": "b384e53c7625cb82883cadafb3e37e5ddbb5f19f66ff1ce650449ebe02fafada",
         "commit": "cd1e41a92b75aef4a664f98cb5397bf90f63826e"
       }
+    },
+    {
+      "event_id": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+      "model_id": "ministral-3-3b-reasoning-2512",
+      "profile_id": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
+      "profile_name": "BF16: llama.cpp / RTX 5070 CUDA",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "event_date": "2026-12-06",
+      "record_date": "2026-12-06",
+      "publication_state": "published",
+      "event_path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+      "slug": "eval-ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+      "event_type": "welp-recharacterization",
+      "event_title": "Mistral Ministral 3 3B Reasoning 2512: Model/Core and Advanced Reasoning",
+      "event_kicker": "HUMAN_ACCEPTED: exact RTX 5070 CUDA deployment",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "context",
+        "reliability",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Model/Core: 59 applicable, 52 definitively scored; 40 PASS, 12 FAIL, six BUDGET_LIMITED and one indeterminate (UNSCORABLE_ANSWER). Advanced Reasoning: one PASS and two distinct NOT_EVALUABLE outcomes.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-08",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "a32852f40ab7b1271284f692a19171220bccedd836a77940ec97d99fdf032e1d",
+        "note": "Owner acceptance source SHA-256 66235def8d107a020a87ba1289d06f59fb910ca4184c53a76db357eb4a5c6149; original WELP v1.3.1 execution, verified v1.4.0 release exporter at e302dcd230ea680ef4078df5f3bd43788dde8377.",
+        "campaign": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06"
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "6b0705c087632de9c343f1afbe486de94c95cc3b",
+        "path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/6b0705c087632de9c343f1afbe486de94c95cc3b/models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06/REPORT.md",
+        "sha256": "a32852f40ab7b1271284f692a19171220bccedd836a77940ec97d99fdf032e1d",
+        "commit": "6b0705c087632de9c343f1afbe486de94c95cc3b"
+      },
+      "source": {
+        "path": "models/ministral-3-3b-reasoning-2512/events/ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06/website-publication.json",
+        "sha256": "52ec9ce92e47c9275dda43163bd35b62cdccf0983893feca46fc990b343b3672",
+        "commit": "6b0705c087632de9c343f1afbe486de94c95cc3b"
+      }
     }
   ],
   "shared_events": [
@@ -11524,6 +11602,7 @@
     "granite-4-0-h-tiny-localmaxxing-2026-12-06",
     "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
     "qwen3-4b-instruct-2507-rtx5070-cuda-batch11-2026-12-06",
-    "qwen3-4b-instruct-2507-localmaxxing-2026-12-06"
+    "qwen3-4b-instruct-2507-localmaxxing-2026-12-06",
+    "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06"
   ]
 }

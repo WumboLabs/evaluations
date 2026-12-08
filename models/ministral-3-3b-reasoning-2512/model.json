@@ -10,21 +10,23 @@
     "protocol-development": null,
     "model-classification": null,
     "localmaxxing": "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06",
-    "performance": null,
-    "capabilities": null,
+    "performance": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+    "capabilities": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
     "serving-profile": null,
-    "specialized": null,
+    "specialized": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
     "practical-use": null,
-    "context": null,
-    "reliability": null,
+    "context": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
+    "reliability": "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
     "recommended_profile_id": null,
     "classification": null,
     "profile_ids": [
+      "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-not-configurable-2026-12-06",
       "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-localmaxxing-2026-12-06"
     ],
     "event_ids": [
+      "ministral-3-3b-reasoning-2512-rtx5070-cuda-batch11-2026-12-06",
       "ministral-3-3b-reasoning-2512-localmaxxing-2026-12-06"
     ]
   },
-  "context_summary": "Benchmark-only public record; no published WELP science or demonstrated useful context."
+  "context_summary": "6/8 Practical Context tasks passed; largest passing rendered prompt 8,136 tokens. Configured context is not a demonstrated useful-context maximum."
 }
