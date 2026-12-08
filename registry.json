@@ -10540,7 +10540,7 @@
       ],
       "headline": "Model/Core: 59 applicable, 52 definitively scored; 40 PASS, 12 FAIL, six BUDGET_LIMITED and one indeterminate (UNSCORABLE_ANSWER). Advanced Reasoning: one PASS and two distinct NOT_EVALUABLE outcomes.",
       "welp_status": "NOT_ASSIGNED",
-      "authoring": "generated",
+      "authoring": "hand-authored",
       "publication_provenance": {
         "kind": "native",
         "published_date": "2026-12-08",
