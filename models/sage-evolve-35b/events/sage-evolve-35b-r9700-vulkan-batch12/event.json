@@ -1,0 +1,52 @@
+{
+  "slug": "eval-sage-evolve-35b-r9700-vulkan-batch12",
+  "event_id": "sage-evolve-35b-r9700-vulkan-batch12",
+  "event_type": "welp-recharacterization",
+  "event_title": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+  "event_date": "2026-12-13",
+  "record_date": "2026-12-13",
+  "model_id": "sage-evolve-35b",
+  "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 54 PASS / 5 FAIL across 59 capabilities; both performance workloads completed. Advanced Coding: 3/3 PASS.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "sage-evolve-35b-r9700-vulkan-batch12",
+    "published_date": "2026-12-15",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "ea169ed9f0cb927fee808a8b4cb000de946436ccc5594bf82c020b00402bf7aa",
+    "note": "Manifest-bound owner acceptance; original implementation: v1.7.0 Core and v1.7.1 Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+    "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md"
+  },
+  "source": {
+    "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+    "sha256": "2bb20374413177d301d077b9e443776f56fffb303f8154ef18e20b41e9cf4561",
+    "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+  },
+  "body_source": {
+    "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md",
+    "sha256": "ea169ed9f0cb927fee808a8b4cb000de946436ccc5594bf82c020b00402bf7aa",
+    "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+  }
+}

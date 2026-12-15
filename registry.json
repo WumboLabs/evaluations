@@ -2002,6 +2002,96 @@
         ]
       },
       "context_summary": "6/8 Practical Context tasks passed; largest passing rendered prompt 8,136 tokens. Configured context is not demonstrated useful context."
+    },
+    {
+      "model_id": "flint",
+      "display_name": "Recursive Flint",
+      "vendor": "RecursiveSI",
+      "weight": 61,
+      "website_slug": "flint",
+      "website_url": "https://wumbolabs.dev/evaluations/flint/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "flint-r9700-vulkan-batch12-retry",
+        "capabilities": "flint-r9700-vulkan-batch12-retry",
+        "serving-profile": null,
+        "specialized": "flint-r9700-vulkan-batch12-retry",
+        "practical-use": null,
+        "context": "flint-r9700-vulkan-batch12-retry",
+        "reliability": "flint-r9700-vulkan-batch12-retry",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13"
+        ],
+        "event_ids": [
+          "flint-r9700-vulkan-batch12-retry"
+        ]
+      },
+      "context_summary": "8/8 bounded Practical Context probes passed; largest measured prompt 8,148 tokens. Configured capacity is 16,384 and is not a validated useful maximum."
+    },
+    {
+      "model_id": "sage-evolve-35b",
+      "display_name": "Sage-Evolve-35B",
+      "vendor": "Shanghai AI Lab / InternLM",
+      "weight": 62,
+      "website_slug": "sage-evolve-35b",
+      "website_url": "https://wumbolabs.dev/evaluations/sage-evolve-35b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "sage-evolve-35b-r9700-vulkan-batch12",
+        "capabilities": "sage-evolve-35b-r9700-vulkan-batch12",
+        "serving-profile": null,
+        "specialized": "sage-evolve-35b-r9700-vulkan-batch12",
+        "practical-use": null,
+        "context": "sage-evolve-35b-r9700-vulkan-batch12",
+        "reliability": "sage-evolve-35b-r9700-vulkan-batch12",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13"
+        ],
+        "event_ids": [
+          "sage-evolve-35b-r9700-vulkan-batch12"
+        ]
+      },
+      "context_summary": "8/8 bounded Practical Context probes passed. The configured 16,384 tokens are not a validated useful maximum."
+    },
+    {
+      "model_id": "qwen3-4b",
+      "display_name": "Qwen3-4B",
+      "vendor": "Qwen",
+      "weight": 63,
+      "website_slug": "qwen3-4b",
+      "website_url": "https://wumbolabs.dev/evaluations/qwen3-4b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "qwen3-4b-rtx5070-cuda-batch12-cont",
+        "capabilities": "qwen3-4b-rtx5070-cuda-batch12-cont",
+        "serving-profile": null,
+        "specialized": null,
+        "practical-use": null,
+        "context": "qwen3-4b-rtx5070-cuda-batch12-cont",
+        "reliability": "qwen3-4b-rtx5070-cuda-batch12-cont",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14"
+        ],
+        "event_ids": [
+          "qwen3-4b-rtx5070-cuda-batch12-cont"
+        ]
+      },
+      "context_summary": "6/8 bounded Practical Context probes passed. The configured 16,384 tokens are not a validated useful maximum."
     }
   ],
   "profiles": [
@@ -4308,6 +4398,78 @@
         "kind": "native",
         "published_date": "2026-12-06",
         "note": "Dedicated benchmark-only: exact tested artifact and engine, distinct request conditions."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "flint",
+      "model_display_name": "Recursive Flint",
+      "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+      "profile_display_name": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c",
+      "artifact": "RecursiveSI/flint-int4-gguf; revision 9c47151036bc2c34331142dda04488bceab2bc9f; flint-int4-q4_1.gguf; 25992966976 bytes; SHA-256 43c07baccdba42eb7528a9630ee15699b1942c297291dc1b39a061f508ee1a4b",
+      "artifact_precision": "Q4_1",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One slot, 16,384 configured tokens. Reasoning is not configurable; FlashAttention on, 50/50 layers resident, compact sliding-window attention.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/flint/profiles/flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+      "event_ids": [
+        "flint-r9700-vulkan-batch12-retry"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-15",
+        "note": "Profile revision bbe97af4e5b325f69657448fa73f3dd4634c3a501d4decad3e2779298acba109."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "sage-evolve-35b",
+      "model_display_name": "Sage-Evolve-35B",
+      "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12556-50518b64c",
+      "artifact": "bartowski/Sage-Evolve-35B-GGUF; revision 440032e9cbe4f65a32bf8d000e265329254ab32b; Sage-Evolve-35B-Q4_K_M.gguf; 21621065440 bytes; SHA-256 b416482542d4f8c6477869e5b9ed2c0647874826a33494481f81ff7cbaf0c974",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One slot, 16,384 configured tokens. Reasoning ON, embedded MTP disabled, FlashAttention on, 42/42 layers reported offloaded.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/sage-evolve-35b/profiles/sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+      "event_ids": [
+        "sage-evolve-35b-r9700-vulkan-batch12"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-15",
+        "note": "Profile revision 840ccbeb8342827d2124abfb82e0985ecb4f7516c3913106b446df073e9e5317."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen3-4b",
+      "model_display_name": "Qwen3-4B",
+      "profile_id": "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14",
+      "profile_display_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c6f2191a116d2760042f106c4b3387d7",
+      "artifact": "Qwen/Qwen3-4B-GGUF; revision bc640142c66e1fdd12af0bd68f40445458f3869b; Qwen3-4B-Q5_K_M.gguf; 2889513184 bytes; SHA-256 aca596860e8cb40af6539e3f2ea40df305f42515deac56d49c08d39a02e6533f",
+      "artifact_precision": "Q5_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "One slot, 16,384 configured tokens. Non-thinking arm of the original dual-mode model, FlashAttention off, 37/37 layers reported offloaded.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/qwen3-4b/profiles/qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14",
+      "event_ids": [
+        "qwen3-4b-rtx5070-cuda-batch12-cont"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-15",
+        "note": "Profile revision 41951859bd32915638b46af21666540e4568d0392a836e33aeb2b49f8afa8673."
       }
     }
   ],
@@ -10566,6 +10728,161 @@
         "sha256": "52ec9ce92e47c9275dda43163bd35b62cdccf0983893feca46fc990b343b3672",
         "commit": "6b0705c087632de9c343f1afbe486de94c95cc3b"
       }
+    },
+    {
+      "slug": "eval-flint-r9700-vulkan-batch12-retry",
+      "event_id": "flint-r9700-vulkan-batch12-retry",
+      "event_type": "welp-recharacterization",
+      "event_title": "Recursive Flint: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_date": "2026-12-13",
+      "record_date": "2026-12-13",
+      "model_id": "flint",
+      "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+      "profile_name": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 56 PASS / 2 FAIL / 1 budget-limited across 59 capabilities; both performance workloads completed. Advanced Coding: 3/3 PASS.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/flint/events/flint-r9700-vulkan-batch12-retry",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "flint-r9700-vulkan-batch12-retry",
+        "published_date": "2026-12-15",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "a34c1649bce5c817753f3b7fa8b9cf29c6785101d5e5f53e66892c178dc3de93",
+        "note": "Manifest-bound owner acceptance; original implementation: v1.7.0 Core and Coding."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+        "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md"
+      },
+      "source": {
+        "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+        "sha256": "15bfb4f7a521af45a7e4a2fd4102fa6ac2ae816c130086cea382534d6ccd05e5",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+      },
+      "body_source": {
+        "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md",
+        "sha256": "a34c1649bce5c817753f3b7fa8b9cf29c6785101d5e5f53e66892c178dc3de93",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+      }
+    },
+    {
+      "slug": "eval-sage-evolve-35b-r9700-vulkan-batch12",
+      "event_id": "sage-evolve-35b-r9700-vulkan-batch12",
+      "event_type": "welp-recharacterization",
+      "event_title": "Sage-Evolve-35B: Model/Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_date": "2026-12-13",
+      "record_date": "2026-12-13",
+      "model_id": "sage-evolve-35b",
+      "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 54 PASS / 5 FAIL across 59 capabilities; both performance workloads completed. Advanced Coding: 3/3 PASS.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "sage-evolve-35b-r9700-vulkan-batch12",
+        "published_date": "2026-12-15",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "ea169ed9f0cb927fee808a8b4cb000de946436ccc5594bf82c020b00402bf7aa",
+        "note": "Manifest-bound owner acceptance; original implementation: v1.7.0 Core and v1.7.1 Coding."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+        "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md"
+      },
+      "source": {
+        "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/website-publication.json",
+        "sha256": "2bb20374413177d301d077b9e443776f56fffb303f8154ef18e20b41e9cf4561",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+      },
+      "body_source": {
+        "path": "models/sage-evolve-35b/events/sage-evolve-35b-r9700-vulkan-batch12/REPORT.md",
+        "sha256": "ea169ed9f0cb927fee808a8b4cb000de946436ccc5594bf82c020b00402bf7aa",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+      }
+    },
+    {
+      "slug": "eval-qwen3-4b-rtx5070-cuda-batch12-cont",
+      "event_id": "qwen3-4b-rtx5070-cuda-batch12-cont",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen3-4B: Model/Core",
+      "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+      "event_date": "2026-12-14",
+      "record_date": "2026-12-14",
+      "model_id": "qwen3-4b",
+      "profile_id": "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14",
+      "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance"
+      ],
+      "headline": "Core: 45 PASS / 13 FAIL / 1 budget-limited across 59 capabilities; both performance workloads completed. Advanced Tool Use: deferred, not run.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "qwen3-4b-rtx5070-cuda-batch12-cont",
+        "published_date": "2026-12-15",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "ef6a6024586f369790a995de12538eee3dc57e69ac336f35aa7a7afc3c286812",
+        "note": "Manifest-bound owner acceptance; original implementation: v1.7.1 Core."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+        "path": "models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/website-publication.json",
+        "sha256": "567c93a7c631d139e73baebeefc6b383a71eec894de439ba2f3e0468fe59cec4",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+      },
+      "body_source": {
+        "path": "models/qwen3-4b/events/qwen3-4b-rtx5070-cuda-batch12-cont/REPORT.md",
+        "sha256": "ef6a6024586f369790a995de12538eee3dc57e69ac336f35aa7a7afc3c286812",
+        "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+      }
     }
   ],
   "shared_events": [
@@ -11475,6 +11792,9 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "qwen3-4b-rtx5070-cuda-batch12-cont",
+    "sage-evolve-35b-r9700-vulkan-batch12",
+    "flint-r9700-vulkan-batch12-retry",
     "granite-42-3b-rtx5070-cuda-batch10-2026-12-06",
     "granite-4-2-3b-localmaxxing-2026-12-06",
     "openfrognano-4b-rtx5070-cuda-batch10-2026-12-06",

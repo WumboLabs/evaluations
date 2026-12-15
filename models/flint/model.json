@@ -1,0 +1,30 @@
+{
+  "model_id": "flint",
+  "display_name": "Recursive Flint",
+  "vendor": "RecursiveSI",
+  "weight": 61,
+  "website_slug": "flint",
+  "website_url": "https://wumbolabs.dev/evaluations/flint/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "flint-r9700-vulkan-batch12-retry",
+    "capabilities": "flint-r9700-vulkan-batch12-retry",
+    "serving-profile": null,
+    "specialized": "flint-r9700-vulkan-batch12-retry",
+    "practical-use": null,
+    "context": "flint-r9700-vulkan-batch12-retry",
+    "reliability": "flint-r9700-vulkan-batch12-retry",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13"
+    ],
+    "event_ids": [
+      "flint-r9700-vulkan-batch12-retry"
+    ]
+  },
+  "context_summary": "8/8 bounded Practical Context probes passed; largest measured prompt 8,148 tokens. Configured capacity is 16,384 and is not a validated useful maximum."
+}

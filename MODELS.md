@@ -66,3 +66,6 @@
 | [IBM Granite 4.0-H-Tiny](models/granite-4.0-h-tiny/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-0-h-tiny/) |
 | [Mistral Ministral 3 3B Reasoning 2512](models/ministral-3-3b-reasoning-2512/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/ministral-3-3b-reasoning-2512/) |
 | [Qwen3-4B-Instruct-2507](models/qwen3-4b-instruct-2507/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-4b-instruct-2507/) |
+| [Recursive Flint](models/flint/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/flint/) |
+| [Sage-Evolve-35B](models/sage-evolve-35b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/sage-evolve-35b/) |
+| [Qwen3-4B](models/qwen3-4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-4b/) |

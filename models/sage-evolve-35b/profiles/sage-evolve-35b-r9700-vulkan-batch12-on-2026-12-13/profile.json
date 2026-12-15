@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "sage-evolve-35b",
+  "model_display_name": "Sage-Evolve-35B",
+  "profile_id": "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+  "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b12556-50518b64c",
+  "artifact": "bartowski/Sage-Evolve-35B-GGUF; revision 440032e9cbe4f65a32bf8d000e265329254ab32b; Sage-Evolve-35B-Q4_K_M.gguf; 21621065440 bytes; SHA-256 b416482542d4f8c6477869e5b9ed2c0647874826a33494481f81ff7cbaf0c974",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "One slot, 16,384 configured tokens. Reasoning ON, embedded MTP disabled, FlashAttention on, 42/42 layers reported offloaded.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/sage-evolve-35b/profiles/sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13",
+  "event_ids": [
+    "sage-evolve-35b-r9700-vulkan-batch12"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-15",
+    "note": "Profile revision 840ccbeb8342827d2124abfb82e0985ecb4f7516c3913106b446df073e9e5317."
+  }
+}

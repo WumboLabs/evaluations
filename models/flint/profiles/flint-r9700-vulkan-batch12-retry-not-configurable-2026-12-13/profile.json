@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "flint",
+  "model_display_name": "Recursive Flint",
+  "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+  "profile_display_name": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b12556-50518b64c",
+  "artifact": "RecursiveSI/flint-int4-gguf; revision 9c47151036bc2c34331142dda04488bceab2bc9f; flint-int4-q4_1.gguf; 25992966976 bytes; SHA-256 43c07baccdba42eb7528a9630ee15699b1942c297291dc1b39a061f508ee1a4b",
+  "artifact_precision": "Q4_1",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "One slot, 16,384 configured tokens. Reasoning is not configurable; FlashAttention on, 50/50 layers resident, compact sliding-window attention.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/flint/profiles/flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+  "event_ids": [
+    "flint-r9700-vulkan-batch12-retry"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-15",
+    "note": "Profile revision bbe97af4e5b325f69657448fa73f3dd4634c3a501d4decad3e2779298acba109."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model_id": "qwen3-4b",
+  "display_name": "Qwen3-4B",
+  "vendor": "Qwen",
+  "weight": 63,
+  "website_slug": "qwen3-4b",
+  "website_url": "https://wumbolabs.dev/evaluations/qwen3-4b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "qwen3-4b-rtx5070-cuda-batch12-cont",
+    "capabilities": "qwen3-4b-rtx5070-cuda-batch12-cont",
+    "serving-profile": null,
+    "specialized": null,
+    "practical-use": null,
+    "context": "qwen3-4b-rtx5070-cuda-batch12-cont",
+    "reliability": "qwen3-4b-rtx5070-cuda-batch12-cont",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "qwen3-4b-rtx5070-cuda-batch12-cont-off-2026-12-14"
+    ],
+    "event_ids": [
+      "qwen3-4b-rtx5070-cuda-batch12-cont"
+    ]
+  },
+  "context_summary": "6/8 bounded Practical Context probes passed. The configured 16,384 tokens are not a validated useful maximum."
+}

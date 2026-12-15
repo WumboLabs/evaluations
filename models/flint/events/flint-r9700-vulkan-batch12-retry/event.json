@@ -1,0 +1,52 @@
+{
+  "slug": "eval-flint-r9700-vulkan-batch12-retry",
+  "event_id": "flint-r9700-vulkan-batch12-retry",
+  "event_type": "welp-recharacterization",
+  "event_title": "Recursive Flint: Model/Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+  "event_date": "2026-12-13",
+  "record_date": "2026-12-13",
+  "model_id": "flint",
+  "profile_id": "flint-r9700-vulkan-batch12-retry-not-configurable-2026-12-13",
+  "profile_name": "Q4_1: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 56 PASS / 2 FAIL / 1 budget-limited across 59 capabilities; both performance workloads completed. Advanced Coding: 3/3 PASS.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/flint/events/flint-r9700-vulkan-batch12-retry",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "flint-r9700-vulkan-batch12-retry",
+    "published_date": "2026-12-15",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "a34c1649bce5c817753f3b7fa8b9cf29c6785101d5e5f53e66892c178dc3de93",
+    "note": "Manifest-bound owner acceptance; original implementation: v1.7.0 Core and Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45",
+    "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/644a214e9fdbded1efdc7e59a0c539e77ab6fc45/models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md"
+  },
+  "source": {
+    "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/website-publication.json",
+    "sha256": "15bfb4f7a521af45a7e4a2fd4102fa6ac2ae816c130086cea382534d6ccd05e5",
+    "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+  },
+  "body_source": {
+    "path": "models/flint/events/flint-r9700-vulkan-batch12-retry/REPORT.md",
+    "sha256": "a34c1649bce5c817753f3b7fa8b9cf29c6785101d5e5f53e66892c178dc3de93",
+    "commit": "644a214e9fdbded1efdc7e59a0c539e77ab6fc45"
+  }
+}

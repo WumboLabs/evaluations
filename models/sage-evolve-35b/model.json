@@ -1,0 +1,30 @@
+{
+  "model_id": "sage-evolve-35b",
+  "display_name": "Sage-Evolve-35B",
+  "vendor": "Shanghai AI Lab / InternLM",
+  "weight": 62,
+  "website_slug": "sage-evolve-35b",
+  "website_url": "https://wumbolabs.dev/evaluations/sage-evolve-35b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "sage-evolve-35b-r9700-vulkan-batch12",
+    "capabilities": "sage-evolve-35b-r9700-vulkan-batch12",
+    "serving-profile": null,
+    "specialized": "sage-evolve-35b-r9700-vulkan-batch12",
+    "practical-use": null,
+    "context": "sage-evolve-35b-r9700-vulkan-batch12",
+    "reliability": "sage-evolve-35b-r9700-vulkan-batch12",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "sage-evolve-35b-r9700-vulkan-batch12-on-2026-12-13"
+    ],
+    "event_ids": [
+      "sage-evolve-35b-r9700-vulkan-batch12"
+    ]
+  },
+  "context_summary": "8/8 bounded Practical Context probes passed. The configured 16,384 tokens are not a validated useful maximum."
+}
