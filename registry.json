@@ -2152,6 +2152,36 @@
         ]
       },
       "context_summary": "Retention passed at 10,375 native prompt tokens; the configured 16,384 is not a demonstrated useful-context limit."
+    },
+    {
+      "model_id": "ministral-3-8b-instruct-2512",
+      "display_name": "Ministral 3 8B Instruct 2512",
+      "vendor": "Mistral AI",
+      "weight": 66,
+      "website_slug": "ministral-3-8b-instruct-2512",
+      "website_url": "https://wumbolabs.dev/evaluations/ministral-3-8b-instruct-2512/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+        "capabilities": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+        "serving-profile": null,
+        "specialized": null,
+        "practical-use": null,
+        "context": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+        "reliability": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14"
+        ],
+        "event_ids": [
+          "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+        ]
+      },
+      "context_summary": "One slot configured for 16,384 tokens; no claim of a measured maximum."
     }
   ],
   "profiles": [
@@ -4578,6 +4608,30 @@
         "kind": "native",
         "published_date": "2026-12-15",
         "note": "Profile revision 1e2da14e8a00b46ac5cb3e07ef63b0572e202e2c9b547c3b3fd1af73a19b1fee."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "ministral-3-8b-instruct-2512",
+      "model_display_name": "Ministral 3 8B Instruct 2512",
+      "profile_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+      "profile_display_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c",
+      "artifact": "mistralai/Ministral-3-8B-Instruct-2512-GGUF; revision 0102285ad796bd99af90f58de616092e5630e970; Ministral-3-8B-Instruct-2512-Q5_K_M.gguf; 6059268512 bytes; SHA-256 7a5454127ec772e2389f0e71a77fedb88b83d4366d8a69facd0cfd0898f04d35",
+      "artifact_precision": "Q5_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "One slot, 16,384 configured tokens; Standard, reasoning control not configurable; full 35/35 GPU layer residency.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/ministral-3-8b-instruct-2512/profiles/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+      "event_ids": [
+        "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-15",
+        "note": "Profile revision 57528b71887c8adb5166a83a46cd0320ad37b1aabf6009094e699298d8c27ac3."
       }
     }
   ],
@@ -11095,6 +11149,57 @@
         "sha256": "2e677e4a1a355aa0acd781eb490feff5e256bd811e03506f776c6d0bc78015e8",
         "commit": "375a72fabe2997254d27fa2538aabb5be475e2f6"
       }
+    },
+    {
+      "slug": "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "event_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "event_type": "welp-recharacterization",
+      "event_title": "Ministral 3 8B Instruct 2512: Model/Core",
+      "event_kicker": "HUMAN_ACCEPTED: partial performance coverage",
+      "event_date": "2026-12-14",
+      "record_date": "2026-12-14",
+      "model_id": "ministral-3-8b-instruct-2512",
+      "profile_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+      "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance"
+      ],
+      "headline": "Core: 37 PASS / 22 FAIL. Performance coverage PARTIALLY_COMPLETE: six native timing observations; per-attempt memory not recorded. Advanced Tool Use did not advance.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "campaign": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+        "published_date": "2026-12-15",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "dd395e72c3f262228c8c5f405cfd09d5fb584fce19809a3e21b165a94e57de9d",
+        "note": "Manifest-bound partial-coverage owner acceptance; WELP Stable v1.7.2."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "ac532f8df894649766645f98877f90a0bad23ede",
+        "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md"
+      },
+      "source": {
+        "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+        "sha256": "8704020c80a544100be3a4aaa64072922f2347ccf110828ba99c5a7178ada53f",
+        "commit": "ac532f8df894649766645f98877f90a0bad23ede"
+      },
+      "body_source": {
+        "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md",
+        "sha256": "dd395e72c3f262228c8c5f405cfd09d5fb584fce19809a3e21b165a94e57de9d",
+        "commit": "ac532f8df894649766645f98877f90a0bad23ede"
+      }
     }
   ],
   "shared_events": [
@@ -12004,6 +12109,7 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
     "granite-4-0-h-small-r9700-vulkan-batch13",
     "gpt-oss-20b-r9700-vulkan-batch13",
     "qwen3-4b-rtx5070-cuda-batch12-cont",

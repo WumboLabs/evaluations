@@ -1,0 +1,51 @@
+{
+  "slug": "eval-ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+  "event_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+  "event_type": "welp-recharacterization",
+  "event_title": "Ministral 3 8B Instruct 2512: Model/Core",
+  "event_kicker": "HUMAN_ACCEPTED: partial performance coverage",
+  "event_date": "2026-12-14",
+  "record_date": "2026-12-14",
+  "model_id": "ministral-3-8b-instruct-2512",
+  "profile_id": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14",
+  "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance"
+  ],
+  "headline": "Core: 37 PASS / 22 FAIL. Performance coverage PARTIALLY_COMPLETE: six native timing observations; per-attempt memory not recorded. Advanced Tool Use did not advance.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+    "published_date": "2026-12-15",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "dd395e72c3f262228c8c5f405cfd09d5fb584fce19809a3e21b165a94e57de9d",
+    "note": "Manifest-bound partial-coverage owner acceptance; WELP Stable v1.7.2."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "ac532f8df894649766645f98877f90a0bad23ede",
+    "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/ac532f8df894649766645f98877f90a0bad23ede/models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md"
+  },
+  "source": {
+    "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/website-publication.json",
+    "sha256": "8704020c80a544100be3a4aaa64072922f2347ccf110828ba99c5a7178ada53f",
+    "commit": "ac532f8df894649766645f98877f90a0bad23ede"
+  },
+  "body_source": {
+    "path": "models/ministral-3-8b-instruct-2512/events/ministral-3-8b-instruct-2512-rtx5070-cuda-batch13/REPORT.md",
+    "sha256": "dd395e72c3f262228c8c5f405cfd09d5fb584fce19809a3e21b165a94e57de9d",
+    "commit": "ac532f8df894649766645f98877f90a0bad23ede"
+  }
+}

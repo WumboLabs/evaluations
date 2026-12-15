@@ -71,3 +71,4 @@
 | [Qwen3-4B](models/qwen3-4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-4b/) |
 | [GPT-OSS-20B](models/gpt-oss-20b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gpt-oss-20b/) |
 | [IBM Granite 4.0 H Small](models/granite-4.0-h-small/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-0-h-small/) |
+| [Ministral 3 8B Instruct 2512](models/ministral-3-8b-instruct-2512/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/ministral-3-8b-instruct-2512/) |

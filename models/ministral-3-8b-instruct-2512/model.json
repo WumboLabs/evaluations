@@ -1,0 +1,30 @@
+{
+  "model_id": "ministral-3-8b-instruct-2512",
+  "display_name": "Ministral 3 8B Instruct 2512",
+  "vendor": "Mistral AI",
+  "weight": 66,
+  "website_slug": "ministral-3-8b-instruct-2512",
+  "website_url": "https://wumbolabs.dev/evaluations/ministral-3-8b-instruct-2512/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+    "capabilities": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+    "serving-profile": null,
+    "specialized": null,
+    "practical-use": null,
+    "context": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+    "reliability": "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13-not-configurable-2026-12-14"
+    ],
+    "event_ids": [
+      "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13"
+    ]
+  },
+  "context_summary": "One slot configured for 16,384 tokens; no claim of a measured maximum."
+}
