@@ -1,0 +1,30 @@
+{
+  "model_id": "gpt-oss-20b",
+  "display_name": "GPT-OSS-20B",
+  "vendor": "OpenAI",
+  "weight": 64,
+  "website_slug": "gpt-oss-20b",
+  "website_url": "https://wumbolabs.dev/evaluations/gpt-oss-20b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "gpt-oss-20b-r9700-vulkan-batch13",
+    "capabilities": "gpt-oss-20b-r9700-vulkan-batch13",
+    "serving-profile": null,
+    "specialized": "gpt-oss-20b-r9700-vulkan-batch13",
+    "practical-use": null,
+    "context": "gpt-oss-20b-r9700-vulkan-batch13",
+    "reliability": "gpt-oss-20b-r9700-vulkan-batch13",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "gpt-oss-20b-r9700-vulkan-batch13-on-2026-12-14"
+    ],
+    "event_ids": [
+      "gpt-oss-20b-r9700-vulkan-batch13"
+    ]
+  },
+  "context_summary": "One slot configured for 16,384 tokens; no claim of a measured maximum."
+}

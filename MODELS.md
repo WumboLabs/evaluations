@@ -69,3 +69,5 @@
 | [Recursive Flint](models/flint/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/flint/) |
 | [Sage-Evolve-35B](models/sage-evolve-35b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/sage-evolve-35b/) |
 | [Qwen3-4B](models/qwen3-4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-4b/) |
+| [GPT-OSS-20B](models/gpt-oss-20b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gpt-oss-20b/) |
+| [IBM Granite 4.0 H Small](models/granite-4.0-h-small/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-0-h-small/) |

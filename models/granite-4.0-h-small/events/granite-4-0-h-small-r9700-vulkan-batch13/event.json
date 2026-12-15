@@ -1,0 +1,52 @@
+{
+  "slug": "eval-granite-4-0-h-small-r9700-vulkan-batch13",
+  "event_id": "granite-4-0-h-small-r9700-vulkan-batch13",
+  "event_type": "welp-recharacterization",
+  "event_title": "IBM Granite 4.0 H Small: Model/Core and Advanced Long Context",
+  "event_kicker": "HUMAN_ACCEPTED: exact tested deployment",
+  "event_date": "2026-12-15",
+  "record_date": "2026-12-15",
+  "model_id": "granite-4.0-h-small",
+  "profile_id": "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 45 PASS / 14 FAIL across 59 capabilities; both performance workloads completed. Advanced Long Context: 3/3 PASS.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "campaign": "granite-4-0-h-small-r9700-vulkan-batch13",
+    "published_date": "2026-12-15",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "2e677e4a1a355aa0acd781eb490feff5e256bd811e03506f776c6d0bc78015e8",
+    "note": "Manifest-bound owner acceptance; original implementation WELP Stable v1.7.2."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "375a72fabe2997254d27fa2538aabb5be475e2f6",
+    "path": "models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/375a72fabe2997254d27fa2538aabb5be475e2f6/models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/REPORT.md"
+  },
+  "source": {
+    "path": "models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/website-publication.json",
+    "sha256": "5898c51ddf9a45b3096079207e0f2d1b4490c4b3e08b9449768a42d83b39bd8d",
+    "commit": "375a72fabe2997254d27fa2538aabb5be475e2f6"
+  },
+  "body_source": {
+    "path": "models/granite-4.0-h-small/events/granite-4-0-h-small-r9700-vulkan-batch13/REPORT.md",
+    "sha256": "2e677e4a1a355aa0acd781eb490feff5e256bd811e03506f776c6d0bc78015e8",
+    "commit": "375a72fabe2997254d27fa2538aabb5be475e2f6"
+  }
+}

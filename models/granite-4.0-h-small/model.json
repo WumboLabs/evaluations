@@ -1,0 +1,30 @@
+{
+  "model_id": "granite-4.0-h-small",
+  "display_name": "IBM Granite 4.0 H Small",
+  "vendor": "IBM",
+  "weight": 65,
+  "website_slug": "granite-4-0-h-small",
+  "website_url": "https://wumbolabs.dev/evaluations/granite-4-0-h-small/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "granite-4-0-h-small-r9700-vulkan-batch13",
+    "capabilities": "granite-4-0-h-small-r9700-vulkan-batch13",
+    "serving-profile": null,
+    "specialized": "granite-4-0-h-small-r9700-vulkan-batch13",
+    "practical-use": null,
+    "context": "granite-4-0-h-small-r9700-vulkan-batch13",
+    "reliability": "granite-4-0-h-small-r9700-vulkan-batch13",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "granite-4.0-h-small-r9700-vulkan-batch13-not-configurable-2026-12-15"
+    ],
+    "event_ids": [
+      "granite-4-0-h-small-r9700-vulkan-batch13"
+    ]
+  },
+  "context_summary": "Retention passed at 10,375 native prompt tokens; the configured 16,384 is not a demonstrated useful-context limit."
+}
