@@ -21,11 +21,13 @@
     "classification": null,
     "profile_ids": [
       "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
-      "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06"
+      "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06",
+      "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15"
     ],
     "event_ids": [
       "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
-      "inkling-2-mini-localmaxxing-2026-12-06"
+      "inkling-2-mini-localmaxxing-2026-12-06",
+      "inkling-2-mini-r9700-vulkan-batch14"
     ]
   },
   "context_summary": "8/8 Practical Context tasks passed at 3,048–8,175 rendered input tokens. Advanced Long Context: two PASS and one technical NOT_RUN. Configured context is not a demonstrated useful-context maximum."

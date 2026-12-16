@@ -1,0 +1,52 @@
+{
+  "slug": "eval-qwen3-8b-rtx5070-cuda-batch14",
+  "event_id": "qwen3-8b-rtx5070-cuda-batch14",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen3-8B: Core and Advanced Tool Use",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-15",
+  "record_date": "2026-12-15",
+  "model_id": "qwen3-8b",
+  "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+  "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 41 PASS / 18 FAIL. Advanced Tool Use: 2 PASS / 1 FAIL. Both performance workloads complete.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-16",
+    "campaign": "qwen3-8b-rtx5070-cuda-batch14",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "4b232f686e5fb9d28173c3f924efd074c74710b410e1076447cf5ffea719b7fc",
+    "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+    "path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/website-publication.json",
+    "sha256": "0fe25054b735c399dcde3c02a50209cc6f21f4be6495fa6c79eebbe07f37b39c",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+  },
+  "body_source": {
+    "path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md",
+    "sha256": "4b232f686e5fb9d28173c3f924efd074c74710b410e1076447cf5ffea719b7fc",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+  }
+}

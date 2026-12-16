@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "qwen3-8b",
+  "model_display_name": "Qwen3-8B",
+  "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+  "profile_display_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b12556-50518b64c",
+  "artifact": "Qwen/Qwen3-8B-GGUF; Qwen3-8B-Q5_K_M.gguf; GGUF revision 7c41481f57cb95916b40956ab2f0b139b296d974; 5851112224 bytes; SHA-256 068bae163faa96ad48032daf4e071a6a28fe67d8dcc95367609c2ff165e52738",
+  "artifact_precision": "Q5_K_M",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "One 16,384-token slot; thinking OFF; FA OFF; full GPU residency (37/37 layers).",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/qwen3-8b/profiles/qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+  "event_ids": [
+    "qwen3-8b-rtx5070-cuda-batch14"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-16",
+    "note": "Profile revision 463ccde59bc371215f9f66304da8763c21db40f07c670ea55fb8c1067ff9372f."
+  }
+}

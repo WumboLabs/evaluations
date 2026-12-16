@@ -1,0 +1,30 @@
+{
+  "model_id": "qwen3-8b",
+  "display_name": "Qwen3-8B",
+  "vendor": "Qwen",
+  "weight": 67,
+  "website_slug": "qwen3-8b",
+  "website_url": "https://wumbolabs.dev/evaluations/qwen3-8b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "qwen3-8b-rtx5070-cuda-batch14",
+    "capabilities": "qwen3-8b-rtx5070-cuda-batch14",
+    "serving-profile": null,
+    "specialized": "qwen3-8b-rtx5070-cuda-batch14",
+    "practical-use": null,
+    "context": "qwen3-8b-rtx5070-cuda-batch14",
+    "reliability": "qwen3-8b-rtx5070-cuda-batch14",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15"
+    ],
+    "event_ids": [
+      "qwen3-8b-rtx5070-cuda-batch14"
+    ]
+  },
+  "context_summary": "Practical Context 0/8 on the tested suite. The configured 16,384-token capacity is not a demonstrated useful-context maximum."
+}

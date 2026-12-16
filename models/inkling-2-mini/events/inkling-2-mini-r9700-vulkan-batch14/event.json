@@ -1,0 +1,51 @@
+{
+  "slug": "eval-inkling-2-mini-r9700-vulkan-batch14",
+  "event_id": "inkling-2-mini-r9700-vulkan-batch14",
+  "event_type": "welp-recharacterization",
+  "event_title": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-15",
+  "record_date": "2026-12-15",
+  "model_id": "inkling-2-mini",
+  "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+  "profile_name": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance"
+  ],
+  "headline": "Core: 57 PASS / 1 FAIL / 1 BUDGET_LIMITED. Both performance workloads complete. Advanced Long Context: ADVANCE / NOT_RUN.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-16",
+    "campaign": "inkling-2-mini-r9700-vulkan-batch14",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "15698011ee3372ea57c45f1c77c0b60f6f0f7e161e55b5b1be66ee0f50c5a2c4",
+    "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+    "path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md"
+  },
+  "source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
+    "sha256": "5decc8b3e005f53ef2b5c4358379dd77910ddcd84e2f0673e6d1159fdf60d2f5",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+  },
+  "body_source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+    "sha256": "15698011ee3372ea57c45f1c77c0b60f6f0f7e161e55b5b1be66ee0f50c5a2c4",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+  }
+}

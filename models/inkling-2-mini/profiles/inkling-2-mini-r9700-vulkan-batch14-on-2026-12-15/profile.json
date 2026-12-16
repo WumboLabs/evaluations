@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "inkling-2-mini",
+  "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+  "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+  "profile_display_name": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b13006-0379ee26",
+  "artifact": "ggml-org/Inkling-2-Mini-GGUF; Inkling-2-Mini-IQ4_NL.gguf; GGUF revision 0bdc580634ceac4c4d921f452777bf44228de9af; 17627940768 bytes; SHA-256 cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4",
+  "artifact_precision": "IQ4_NL",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "One 16,384-token slot; native ON/high; FA ON; fully resident looped deployment, 24 physical layers and 48 logical cache slots.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+  "event_ids": [
+    "inkling-2-mini-r9700-vulkan-batch14"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-16",
+    "note": "Profile revision 95bddc33901f7bb8153b63f864b9e8e561a6d23cf8369f9173ac66d119605502."
+  }
+}

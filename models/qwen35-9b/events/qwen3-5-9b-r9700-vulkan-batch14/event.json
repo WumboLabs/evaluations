@@ -1,0 +1,52 @@
+{
+  "slug": "eval-qwen3-5-9b-r9700-vulkan-batch14",
+  "event_id": "qwen3-5-9b-r9700-vulkan-batch14",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-15",
+  "record_date": "2026-12-15",
+  "model_id": "qwen35-9b",
+  "profile_id": "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+  "profile_name": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 52 PASS / 7 FAIL. Advanced Coding: 3 PASS. Both performance workloads complete.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-16",
+    "campaign": "qwen3-5-9b-r9700-vulkan-batch14",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "dbf6ffc37cd958eb575ee163305e2d80d5ee1722899d41dd309b7ff8b0afd99a",
+    "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+    "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication.json",
+    "sha256": "fbeb7d69291e50d22da074071c6373c250bd59469914f91e5430d817f896e5b6",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+  },
+  "body_source": {
+    "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
+    "sha256": "dbf6ffc37cd958eb575ee163305e2d80d5ee1722899d41dd309b7ff8b0afd99a",
+    "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+  }
+}

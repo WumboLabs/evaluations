@@ -371,7 +371,8 @@
           "qwen35-9b-rtx5070-cuda-on-2026-11-06",
           "qwen35-9b-rtx5070-cuda-lc-on-2026-11-06",
           "qwen35-9b-rtx5070-cuda-atu-on-2026-11-06",
-          "qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08"
+          "qwen35-9b-rtx5070-cuda-rtperf-on-2026-11-08",
+          "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15"
         ],
         "event_ids": [
           "context-envelope-completion-2026-09-11-qwen35-9b",
@@ -382,7 +383,8 @@
           "qwen35-9b-rtx5070-cuda-advanced-tool-use-2026-11-06",
           "qwen35-9b-rtx5070-cuda-m3-scored-2026-11-06",
           "qwen35-9b-rtx5070-cuda-m3-scored-remaining-2026-11-06",
-          "qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08"
+          "qwen35-9b-rtx5070-cuda-runtime-performance-2026-11-08",
+          "qwen3-5-9b-r9700-vulkan-batch14"
         ]
       },
       "context_summary": "practical_default_tokens: 32768; guarded_tokens: 65536; native_maximum_tokens: 262144; extension_mechanism: \"YaRN factor 4.0 (officially advertised to 1,010,000 tokens)\"; envelope_complete: true; native_maximum_disposition: \"FIT_LIMIT - native maximum 262,144 on the Q8_0/f16 primary surface (arithmetic lower bound) and on the authorized q4_0-KV alternate surface (measured admission failure); official YaRN 1,010,000 maximum FIT_LIMIT at every representable KV precision\"; exact_max_dispositions: {\"native_262144_f16_primary\": \"FIT_LIMIT — arithmetic lower bound: weights + f16 KV = 16,237.0 MiB > 12,227 MiB total VRAM\", \"native_262144_q4_0_alternate\": \"FIT_LIMIT — measured admission failure (compute buffer 1,336.28 MiB cudaMalloc OOM with weights + 2,304.00 MiB q4_0 KV resident)\", \"yarn_1010000\": \"FIT_LIMIT — exceeds total VRAM at every representable KV precision; mechanism representation separately confirmed (freq_scale 0.25)\"}; highest_measured_admitted: {\"primary_f16_tokens\": 65536, \"note\": \"highest measured/admitted near-full primary rung; 98,304 projected below the frozen 1,024 MiB operational floor and therefore not launched; exact physical ceiling between the two values not bracketed\"}; useful_context_finding: \"At 99.49-99.56% near-full occupancy both rechecked rungs retrieve all five planted values exactly at 2/25/50/75/95% depths (max placement error 0.104 pp), resist the decoy, retain synthesis and the checksum instruction, but emit the absent-information value under the wrong key name; strict useful-context gate FAILED at both rungs, both seeds. Compared with the same-family 4B control (which dropped synthesis/absent/checksum entirely), 9B retains more auxiliary instructions at the same occupancy; two model sizes do not establish causality\"; notes: \"32K default and 64K guarded profile both reevaluated at the current WELP near-full standard and confirmed; occupied 32K performance 7.8 s TTFT / 60.0 tok/s decode; 64K 17.5 s TTFT / 54.1 tok/s decode\""
@@ -1898,11 +1900,13 @@
         "classification": null,
         "profile_ids": [
           "inkling-2-mini-q2-rtx5070-cuda-on-2026-12-06",
-          "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06"
+          "inkling-2-mini-q2-rtx5070-cuda-localmaxxing-2026-12-06",
+          "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15"
         ],
         "event_ids": [
           "inkling-2-mini-q2-rtx5070-cuda-2026-12-06",
-          "inkling-2-mini-localmaxxing-2026-12-06"
+          "inkling-2-mini-localmaxxing-2026-12-06",
+          "inkling-2-mini-r9700-vulkan-batch14"
         ]
       },
       "context_summary": "8/8 Practical Context tasks passed at 3,048–8,175 rendered input tokens. Advanced Long Context: two PASS and one technical NOT_RUN. Configured context is not a demonstrated useful-context maximum."
@@ -2182,6 +2186,36 @@
         ]
       },
       "context_summary": "One slot configured for 16,384 tokens; no claim of a measured maximum."
+    },
+    {
+      "model_id": "qwen3-8b",
+      "display_name": "Qwen3-8B",
+      "vendor": "Qwen",
+      "weight": 67,
+      "website_slug": "qwen3-8b",
+      "website_url": "https://wumbolabs.dev/evaluations/qwen3-8b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "qwen3-8b-rtx5070-cuda-batch14",
+        "capabilities": "qwen3-8b-rtx5070-cuda-batch14",
+        "serving-profile": null,
+        "specialized": "qwen3-8b-rtx5070-cuda-batch14",
+        "practical-use": null,
+        "context": "qwen3-8b-rtx5070-cuda-batch14",
+        "reliability": "qwen3-8b-rtx5070-cuda-batch14",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15"
+        ],
+        "event_ids": [
+          "qwen3-8b-rtx5070-cuda-batch14"
+        ]
+      },
+      "context_summary": "Practical Context 0/8 on the tested suite. The configured 16,384-token capacity is not a demonstrated useful-context maximum."
     }
   ],
   "profiles": [
@@ -4632,6 +4666,78 @@
         "kind": "native",
         "published_date": "2026-12-15",
         "note": "Profile revision 57528b71887c8adb5166a83a46cd0320ad37b1aabf6009094e699298d8c27ac3."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen35-9b",
+      "model_display_name": "Qwen3.5-9B",
+      "profile_id": "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+      "profile_display_name": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b13006-0379ee26",
+      "artifact": "Internal WIRE M55 conversion, Qwen3.5-9B-BF16-llama-b13006.gguf; Qwen source revision c202236235762e1c871ad0ccb60c8ee5ba337b9a; 17920694144 bytes; SHA-256 742ca72226b7e9856ddcd3327990b270a61913d86aaddae9a4a0878ed36505fe",
+      "artifact_precision": "BF16",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 16,384-token slot; thinking OFF; FA ON; full GPU residency (33/33 layers).",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/qwen35-9b/profiles/qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+      "event_ids": [
+        "qwen3-5-9b-r9700-vulkan-batch14"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-16",
+        "note": "Profile revision ff79e0fa45a30bfe7d7399dff2e355d89c27c205a983771d908e2bda24ab2a5d."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen3-8b",
+      "model_display_name": "Qwen3-8B",
+      "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+      "profile_display_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64c",
+      "artifact": "Qwen/Qwen3-8B-GGUF; Qwen3-8B-Q5_K_M.gguf; GGUF revision 7c41481f57cb95916b40956ab2f0b139b296d974; 5851112224 bytes; SHA-256 068bae163faa96ad48032daf4e071a6a28fe67d8dcc95367609c2ff165e52738",
+      "artifact_precision": "Q5_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "One 16,384-token slot; thinking OFF; FA OFF; full GPU residency (37/37 layers).",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/qwen3-8b/profiles/qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+      "event_ids": [
+        "qwen3-8b-rtx5070-cuda-batch14"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-16",
+        "note": "Profile revision 463ccde59bc371215f9f66304da8763c21db40f07c670ea55fb8c1067ff9372f."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "inkling-2-mini",
+      "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+      "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+      "profile_display_name": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b13006-0379ee26",
+      "artifact": "ggml-org/Inkling-2-Mini-GGUF; Inkling-2-Mini-IQ4_NL.gguf; GGUF revision 0bdc580634ceac4c4d921f452777bf44228de9af; 17627940768 bytes; SHA-256 cbdf3fa9dc50a4124977980f37da4f1fa764b0cfe800d275cd43d26ce2a81af4",
+      "artifact_precision": "IQ4_NL",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 16,384-token slot; native ON/high; FA ON; fully resident looped deployment, 24 physical layers and 48 logical cache slots.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+      "event_ids": [
+        "inkling-2-mini-r9700-vulkan-batch14"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-16",
+        "note": "Profile revision 95bddc33901f7bb8153b63f864b9e8e561a6d23cf8369f9173ac66d119605502."
       }
     }
   ],
@@ -11200,6 +11306,161 @@
         "sha256": "dd395e72c3f262228c8c5f405cfd09d5fb584fce19809a3e21b165a94e57de9d",
         "commit": "ac532f8df894649766645f98877f90a0bad23ede"
       }
+    },
+    {
+      "slug": "eval-qwen3-5-9b-r9700-vulkan-batch14",
+      "event_id": "qwen3-5-9b-r9700-vulkan-batch14",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen3.5-9B: BF16 Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-15",
+      "record_date": "2026-12-15",
+      "model_id": "qwen35-9b",
+      "profile_id": "qwen3.5-9b-r9700-vulkan-batch14-off-2026-12-15",
+      "profile_name": "BF16: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 52 PASS / 7 FAIL. Advanced Coding: 3 PASS. Both performance workloads complete.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-16",
+        "campaign": "qwen3-5-9b-r9700-vulkan-batch14",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "dbf6ffc37cd958eb575ee163305e2d80d5ee1722899d41dd309b7ff8b0afd99a",
+        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+        "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication.json",
+        "sha256": "fbeb7d69291e50d22da074071c6373c250bd59469914f91e5430d817f896e5b6",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+      },
+      "body_source": {
+        "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
+        "sha256": "dbf6ffc37cd958eb575ee163305e2d80d5ee1722899d41dd309b7ff8b0afd99a",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+      }
+    },
+    {
+      "slug": "eval-qwen3-8b-rtx5070-cuda-batch14",
+      "event_id": "qwen3-8b-rtx5070-cuda-batch14",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen3-8B: Core and Advanced Tool Use",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-15",
+      "record_date": "2026-12-15",
+      "model_id": "qwen3-8b",
+      "profile_id": "qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15",
+      "profile_name": "Q5_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 41 PASS / 18 FAIL. Advanced Tool Use: 2 PASS / 1 FAIL. Both performance workloads complete.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-16",
+        "campaign": "qwen3-8b-rtx5070-cuda-batch14",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "4b232f686e5fb9d28173c3f924efd074c74710b410e1076447cf5ffea719b7fc",
+        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+        "path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/website-publication.json",
+        "sha256": "0fe25054b735c399dcde3c02a50209cc6f21f4be6495fa6c79eebbe07f37b39c",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+      },
+      "body_source": {
+        "path": "models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md",
+        "sha256": "4b232f686e5fb9d28173c3f924efd074c74710b410e1076447cf5ffea719b7fc",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+      }
+    },
+    {
+      "slug": "eval-inkling-2-mini-r9700-vulkan-batch14",
+      "event_id": "inkling-2-mini-r9700-vulkan-batch14",
+      "event_type": "welp-recharacterization",
+      "event_title": "Thinking Machines Lab Inkling 2 Mini: IQ4_NL Model/Core",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-15",
+      "record_date": "2026-12-15",
+      "model_id": "inkling-2-mini",
+      "profile_id": "inkling-2-mini-r9700-vulkan-batch14-on-2026-12-15",
+      "profile_name": "IQ4_NL: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance"
+      ],
+      "headline": "Core: 57 PASS / 1 FAIL / 1 BUDGET_LIMITED. Both performance workloads complete. Advanced Long Context: ADVANCE / NOT_RUN.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-16",
+        "campaign": "inkling-2-mini-r9700-vulkan-batch14",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "15698011ee3372ea57c45f1c77c0b60f6f0f7e161e55b5b1be66ee0f50c5a2c4",
+        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4",
+        "path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md"
+      },
+      "source": {
+        "path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/website-publication.json",
+        "sha256": "5decc8b3e005f53ef2b5c4358379dd77910ddcd84e2f0673e6d1159fdf60d2f5",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+      },
+      "body_source": {
+        "path": "models/inkling-2-mini/events/inkling-2-mini-r9700-vulkan-batch14/REPORT.md",
+        "sha256": "15698011ee3372ea57c45f1c77c0b60f6f0f7e161e55b5b1be66ee0f50c5a2c4",
+        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+      }
     }
   ],
   "shared_events": [
@@ -12109,6 +12370,9 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "qwen3-5-9b-r9700-vulkan-batch14",
+    "qwen3-8b-rtx5070-cuda-batch14",
+    "inkling-2-mini-r9700-vulkan-batch14",
     "ministral-3-8b-instruct-2512-rtx5070-cuda-batch13",
     "granite-4-0-h-small-r9700-vulkan-batch13",
     "gpt-oss-20b-r9700-vulkan-batch13",
