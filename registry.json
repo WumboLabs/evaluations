@@ -11339,7 +11339,15 @@
         "campaign": "qwen3-5-9b-r9700-vulkan-batch14",
         "report_role": "Public-safe derivative; original scientific evidence governs",
         "published_report_sha256": "dbf6ffc37cd958eb575ee163305e2d80d5ee1722899d41dd309b7ff8b0afd99a",
-        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout.",
+        "source_projection": {
+          "original": {
+            "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication.json",
+            "sha256": "fbeb7d69291e50d22da074071c6373c250bd59469914f91e5430d817f896e5b6",
+            "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+          },
+          "reason": "Route the public model alias to the established qwen35-9b page; only identity.model_id is normalized. Original accepted Stable overlay, scientific fields and report remain unchanged."
+        }
       },
       "canonical_evidence": {
         "state": "published",
@@ -11349,9 +11357,9 @@
         "url": "https://github.com/WumboLabs/evaluations/blob/3d54556a8c79836a86bc0587959c5e64873b22a4/models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md"
       },
       "source": {
-        "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication.json",
-        "sha256": "fbeb7d69291e50d22da074071c6373c250bd59469914f91e5430d817f896e5b6",
-        "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
+        "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/website-publication-registry.json",
+        "sha256": "a3a6befe8c572471eb7cda4c0657a4c1cf506ffe8ae68b050cacf8fbd07ba82c",
+        "commit": "3c444ba0679c6ccd82b9fedd24fe5f72b0b0dafd"
       },
       "body_source": {
         "path": "models/qwen35-9b/events/qwen3-5-9b-r9700-vulkan-batch14/REPORT.md",
