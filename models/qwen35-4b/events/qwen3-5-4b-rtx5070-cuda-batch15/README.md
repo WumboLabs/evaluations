@@ -12,7 +12,7 @@
 
 [Public scientific report](REPORT.md) · [Event metadata](event.json)
 
-**Exact citation:** https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md
+**Exact citation:** https://github.com/WumboLabs/evaluations/blob/ed31b676318b95e69e05a225f136a056fc4e0bbe/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md
 
 **Browse results:** [Qwen3.5-4B](https://wumbolabs.dev/evaluations/qwen35-4b/)
 
@@ -21,4 +21,4 @@ The report retains its originally published scope; a public summary is not repre
 ## Provenance
 
 - [Original public structured export](https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json)
-- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md)
+- [Original public narrative](https://github.com/WumboLabs/evaluations/blob/ed31b676318b95e69e05a225f136a056fc4e0bbe/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md)

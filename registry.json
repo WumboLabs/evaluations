@@ -11632,8 +11632,8 @@
         "published_date": "2026-12-17",
         "campaign": "qwen3-5-4b-rtx5070-cuda-batch15",
         "report_role": "Public-safe derivative; original scientific evidence governs",
-        "published_report_sha256": "d35f19b1b948ab83afacf5813e9e0ab27d093fc6c14dbaee88adffdf56daba90",
-        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout.",
+        "published_report_sha256": "23cf12fe37450527b798f1cadff68845932fa5b11a1f03071877c76482a882dc",
+        "note": "Manifest-bound owner acceptance; scope clarification preserves original report at 3c896886bb11b1ecb570ec0a74c7cb33e7822027.",
         "source_projection": {
           "original": {
             "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication.json",
@@ -11646,9 +11646,9 @@
       "canonical_evidence": {
         "state": "published",
         "repo": "WumboLabs/evaluations",
-        "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027",
+        "commit": "ed31b676318b95e69e05a225f136a056fc4e0bbe",
         "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
-        "url": "https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md"
+        "url": "https://github.com/WumboLabs/evaluations/blob/ed31b676318b95e69e05a225f136a056fc4e0bbe/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md"
       },
       "source": {
         "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
@@ -11657,8 +11657,8 @@
       },
       "body_source": {
         "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
-        "sha256": "d35f19b1b948ab83afacf5813e9e0ab27d093fc6c14dbaee88adffdf56daba90",
-        "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+        "sha256": "23cf12fe37450527b798f1cadff68845932fa5b11a1f03071877c76482a882dc",
+        "commit": "ed31b676318b95e69e05a225f136a056fc4e0bbe"
       }
     }
   ],
