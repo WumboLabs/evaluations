@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "nanbeige4.3-3b",
+  "model_display_name": "Nanbeige4.3-3B",
+  "profile_id": "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16",
+  "profile_display_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 2060 SUPER / CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b13006-0379ee26",
+  "artifact": "Nanbeige/Nanbeige4.3-3B-GGUF; Nanbeige4.3-3B-Q4_K_M.gguf; GGUF revision fe50591c889c2beeb957f0bc39a9bec23783846f; 2793675360 bytes; SHA-256 13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "NVIDIA GeForce RTX 2060 SUPER / CUDA",
+  "deployment_topology": "One 16,384-token slot; FP16 K/V; thinking OFF; FA OFF; full transformer residency.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16",
+  "event_ids": [
+    "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-17",
+    "note": "Profile revision 17ac24f986fb29a0501782ed9946e1d0373df750022c057ec494be667e3de1fc."
+  }
+}

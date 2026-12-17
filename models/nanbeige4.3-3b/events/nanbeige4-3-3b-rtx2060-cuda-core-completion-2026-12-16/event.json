@@ -1,0 +1,51 @@
+{
+  "slug": "eval-nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+  "event_id": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+  "event_type": "welp-recharacterization",
+  "event_title": "Nanbeige4.3-3B: RTX 2060 SUPER Core",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-16",
+  "record_date": "2026-12-16",
+  "model_id": "nanbeige4.3-3b",
+  "profile_id": "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16",
+  "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 2060 SUPER / CUDA",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 2060 SUPER / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance"
+  ],
+  "headline": "Core: 37 PASS / 22 FAIL. Both performance workloads complete. Native tools 1/3.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-17",
+    "campaign": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "985bc2698f0425107e3ca7e016b8e07c7fdd848d92bb6d579deec3f018be588c",
+    "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9",
+    "path": "models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/5841d22c0ba0fbed218afe67a4ae7fcfd839fca9/models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/REPORT.md"
+  },
+  "source": {
+    "path": "models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/website-publication.json",
+    "sha256": "b153aa398bd2fd06132d9673319cc8925d1f81b82cd87beee6892cf57bb69f54",
+    "commit": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9"
+  },
+  "body_source": {
+    "path": "models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/REPORT.md",
+    "sha256": "985bc2698f0425107e3ca7e016b8e07c7fdd848d92bb6d579deec3f018be588c",
+    "commit": "5841d22c0ba0fbed218afe67a4ae7fcfd839fca9"
+  }
+}

@@ -4,6 +4,7 @@
 
 | Model | Classification | Profiles | Events | Website |
 |---|---|---:|---:|---|
+| [Nanbeige4.3-3B](models/nanbeige4.3-3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nanbeige4-3-3b/) |
 | [IBM Granite 4.2 3B](models/granite-4.2-3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-2-3b/) |
 | [Tiiny OpenFrogNano-4B Round 2](models/openfrognano-4b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/openfrognano-4b/) |
 | [Google Gemma 4 E2B IT](models/gemma-4-e2b-it/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gemma-4-e2b-it/) |

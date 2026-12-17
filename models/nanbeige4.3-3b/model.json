@@ -1,0 +1,30 @@
+{
+  "model_id": "nanbeige4.3-3b",
+  "display_name": "Nanbeige4.3-3B",
+  "vendor": "Nanbeige",
+  "weight": 68,
+  "website_slug": "nanbeige4-3-3b",
+  "website_url": "https://wumbolabs.dev/evaluations/nanbeige4-3-3b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+    "capabilities": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+    "serving-profile": null,
+    "specialized": null,
+    "practical-use": null,
+    "context": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+    "reliability": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16"
+    ],
+    "event_ids": [
+      "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
+    ]
+  },
+  "context_summary": "Practical context 5/8. The configured 16,384-token slot is not a demonstrated useful-context maximum."
+}
