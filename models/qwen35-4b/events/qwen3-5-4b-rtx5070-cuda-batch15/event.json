@@ -1,0 +1,60 @@
+{
+  "slug": "eval-qwen3-5-4b-rtx5070-cuda-batch15",
+  "event_id": "qwen3-5-4b-rtx5070-cuda-batch15",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-16",
+  "record_date": "2026-12-16",
+  "model_id": "qwen35-4b",
+  "profile_id": "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+  "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+  "profile_status": "current",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 48 PASS / 11 FAIL. Advanced Coding: 3 PASS. Both performance workloads complete.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-17",
+    "campaign": "qwen3-5-4b-rtx5070-cuda-batch15",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "d35f19b1b948ab83afacf5813e9e0ab27d093fc6c14dbaee88adffdf56daba90",
+    "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout.",
+    "source_projection": {
+      "original": {
+        "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication.json",
+        "sha256": "e90ea0f139a6295bd53dd1a1c960ea7c4688548b655faa71515fdaade2572ce4",
+        "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+      },
+      "reason": "Route the public model alias to the established qwen35-4b page; only identity.model_id is normalized. Original accepted Stable overlay, scientific fields and report remain unchanged."
+    }
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027",
+    "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+    "sha256": "c55272daec19fb894731d20eea0d7a8fa2b1d5281b3c26cde588430c4a48bc7f",
+    "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+  },
+  "body_source": {
+    "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
+    "sha256": "d35f19b1b948ab83afacf5813e9e0ab27d093fc6c14dbaee88adffdf56daba90",
+    "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+  }
+}

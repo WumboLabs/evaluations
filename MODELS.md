@@ -15,7 +15,7 @@
 | [LFM2.5 2.6B](models/lfm2.5-2.6b/) | COMPLETE_SMALL_MODEL_EVALUATION | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/lfm2-5-2-6b/) |
 | [LFM2.5 1.2B](models/lfm2.5-1.2b/) | COMPLETE_SMALL_MODEL_EVALUATION | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/lfm2-5-1-2b/) |
 | [Ornith 1.5 9B](models/ornith-1.5-9b/) | COMPLETE / FINAL_WELP_READINESS_NOT_READY | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/ornith-1-5-9b/) |
-| [Qwen3.5-4B](models/qwen35-4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen35-4b/) |
+| [Qwen3.5-4B](models/qwen35-4b/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/qwen35-4b/) |
 | [Qwen3.5-9B](models/qwen35-9b/) | No model-level classification published | 7 | 10 | [Evaluation](https://wumbolabs.dev/evaluations/qwen35-9b/) |
 | [MiniCPM5-2B](models/minicpm5-2b/) | READY_WITH_GUARDRAILS | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/minicpm5-2b/) |
 | [Gemma 4 E4B](models/gemma4-e4b/) | READY_WITH_GUARDRAILS / CLOSED_WELP_CROSS_FAMILY_CONTROL | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gemma4-e4b/) |

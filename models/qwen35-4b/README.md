@@ -22,9 +22,11 @@ practical_default_tokens: 32768; guarded_tokens: 65536; native_maximum_tokens: 2
 ## Profiles
 
 - [qwen35-4b-llamacpp-bf16](profiles/qwen35-4b-llamacpp-bf16/) — current; llama.cpp; Qwen3.5-4B-BF16.gguf (text-only conversion; Unsloth rev e87f176479d0855a907a41277aca2f8ee7a09523)
+- [qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16](profiles/qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16/) — current; llama.cpp (CUDA); Unsloth/Qwen3.5-4B-GGUF; Qwen3.5-4B-Q4_K_M.gguf; revision e87f176479d0855a907a41277aca2f8ee7a09523; 2740937888 bytes; SHA-256 00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4
 
 ## Testing history
 
+- 2026-12-16 — [Qwen3.5-4B: Q4_K_M Core and Advanced Coding](events/qwen3-5-4b-rtx5070-cuda-batch15/) — NOT_ASSIGNED; [qwen3-5-4b-rtx5070-cuda-batch15](events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md)
 - 2026-09-11 — [Context envelope completion](events/context-envelope-completion-2026-09-11-qwen35-4b/) — READY_WITH_GUARDRAILS; [context-envelope-completion-2026-09-11-qwen35-4b](events/context-envelope-completion-2026-09-11-qwen35-4b/REPORT.md)
 
 Current-state attribution is recorded in [model.json](model.json). Related shared events do not silently replace this model's classifications or context findings.

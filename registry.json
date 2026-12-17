@@ -24,8 +24,12 @@
         "reliability": "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
         "recommended_profile_id": null,
         "classification": null,
-        "profile_ids": ["nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16"],
-        "event_ids": ["nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"]
+        "profile_ids": [
+          "nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16"
+        ],
+        "event_ids": [
+          "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
+        ]
       },
       "context_summary": "Practical context 5/8. The configured 16,384-token slot is not a demonstrated useful-context maximum."
     },
@@ -352,20 +356,22 @@
         "protocol-development": null,
         "model-classification": null,
         "localmaxxing": null,
-        "performance": null,
-        "capabilities": null,
+        "performance": "qwen3-5-4b-rtx5070-cuda-batch15",
+        "capabilities": "qwen3-5-4b-rtx5070-cuda-batch15",
         "serving-profile": null,
-        "specialized": null,
+        "specialized": "qwen3-5-4b-rtx5070-cuda-batch15",
         "practical-use": null,
         "context": "context-envelope-completion-2026-09-11-qwen35-4b",
-        "reliability": null,
+        "reliability": "qwen3-5-4b-rtx5070-cuda-batch15",
         "recommended_profile_id": "qwen35-4b-llamacpp-bf16",
         "classification": null,
         "profile_ids": [
-          "qwen35-4b-llamacpp-bf16"
+          "qwen35-4b-llamacpp-bf16",
+          "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16"
         ],
         "event_ids": [
-          "context-envelope-completion-2026-09-11-qwen35-4b"
+          "context-envelope-completion-2026-09-11-qwen35-4b",
+          "qwen3-5-4b-rtx5070-cuda-batch15"
         ]
       },
       "context_summary": "practical_default_tokens: 32768; guarded_tokens: 65536; native_maximum_tokens: 262144; extension_mechanism: \"YaRN factor 4.0 (officially advertised to 1,010,000 tokens)\"; envelope_complete: true; native_maximum_disposition: \"FIT_LIMIT - native maximum 262,144 on the BF16/f16 primary surface (arithmetic lower bound) and on the authorized q4_0-KV alternate surface (measured admission failure); official YaRN 1,010,000 maximum FIT_LIMIT at every representable KV precision\"; exact_max_dispositions: {\"native_262144_f16_primary\": \"FIT_LIMIT — arithmetic lower bound: weights + f16 KV = 16,215.7 MiB > 12,227 MiB total VRAM\", \"native_262144_q4_0_alternate\": \"FIT_LIMIT — measured admission failure (compute buffer 1,330.28 MiB cudaMalloc OOM with weights+KV resident)\", \"yarn_1010000\": \"FIT_LIMIT — exceeds total VRAM at every representable KV precision; mechanism representation separately confirmed (freq_scale 0.25)\"}; highest_measured_admitted: {\"primary_f16_tokens\": 65536, \"note\": \"highest measured/admitted near-full primary rung; 98,304 projected below the frozen 1,024 MiB operational floor and therefore not launched; exact physical ceiling between the two values not bracketed\"}; useful_context_finding: \"At 99.4-99.5% near-full occupancy both rechecked rungs retrieve all five planted values exactly at 2/25/50/75/95% depths (max placement error 0.092 pp) and resist the decoy, while deterministically dropping the auxiliary synthesis/absent/checksum output instructions; strict useful-context gate FAILED at both rungs, both seeds\"; notes: \"32K default and 64K guarded profile both reevaluated at the current WELP near-full standard and confirmed; occupied 32K performance 6.6-6.7 s TTFT / 60.3 tok/s decode; 64K 15.2 s TTFT / 54.1-54.4 tok/s decode\""
@@ -2260,7 +2266,9 @@
       "repository": "WumboLabs/evaluations",
       "current_status": "current",
       "profile_path": "models/nanbeige4.3-3b/profiles/nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16",
-      "event_ids": ["nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"],
+      "event_ids": [
+        "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16"
+      ],
       "publication_provenance": {
         "kind": "native",
         "published_date": "2026-12-17",
@@ -4787,6 +4795,30 @@
         "published_date": "2026-12-16",
         "note": "Profile revision 95bddc33901f7bb8153b63f864b9e8e561a6d23cf8369f9173ac66d119605502."
       }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen35-4b",
+      "model_display_name": "Qwen3.5-4B",
+      "profile_id": "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+      "profile_display_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b12556-50518b64",
+      "artifact": "Unsloth/Qwen3.5-4B-GGUF; Qwen3.5-4B-Q4_K_M.gguf; revision e87f176479d0855a907a41277aca2f8ee7a09523; 2740937888 bytes; SHA-256 00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "One 16,384-token slot; FP16 K/V; thinking OFF; FA OFF; full transformer residency.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/qwen35-4b/profiles/qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+      "event_ids": [
+        "qwen3-5-4b-rtx5070-cuda-batch15"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-17",
+        "note": "Profile revision 72f63e9015ae39efbffcdb417248a37c3c467b5e4fc4daaa98905f686266187d."
+      }
     }
   ],
   "records": [
@@ -4804,7 +4836,12 @@
       "profile_status": "current",
       "hardware": "NVIDIA GeForce RTX 2060 SUPER / CUDA",
       "evidence_maturity": "CURRENT_WELP",
-      "evidence_scope": ["capabilities", "reliability", "context", "performance"],
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance"
+      ],
       "headline": "Core: 37 PASS / 22 FAIL. Both performance workloads complete. Native tools 1/3.",
       "welp_status": "NOT_ASSIGNED",
       "authoring": "generated",
@@ -11563,6 +11600,66 @@
         "sha256": "15698011ee3372ea57c45f1c77c0b60f6f0f7e161e55b5b1be66ee0f50c5a2c4",
         "commit": "3d54556a8c79836a86bc0587959c5e64873b22a4"
       }
+    },
+    {
+      "slug": "eval-qwen3-5-4b-rtx5070-cuda-batch15",
+      "event_id": "qwen3-5-4b-rtx5070-cuda-batch15",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen3.5-4B: Q4_K_M Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-16",
+      "record_date": "2026-12-16",
+      "model_id": "qwen35-4b",
+      "profile_id": "qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16",
+      "profile_name": "Q4_K_M: llama.cpp / NVIDIA GeForce RTX 5070 / CUDA",
+      "profile_status": "current",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 48 PASS / 11 FAIL. Advanced Coding: 3 PASS. Both performance workloads complete.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-17",
+        "campaign": "qwen3-5-4b-rtx5070-cuda-batch15",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "d35f19b1b948ab83afacf5813e9e0ab27d093fc6c14dbaee88adffdf56daba90",
+        "note": "Manifest-bound owner acceptance; Stable v1.7.3 closeout.",
+        "source_projection": {
+          "original": {
+            "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication.json",
+            "sha256": "e90ea0f139a6295bd53dd1a1c960ea7c4688548b655faa71515fdaade2572ce4",
+            "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+          },
+          "reason": "Route the public model alias to the established qwen35-4b page; only identity.model_id is normalized. Original accepted Stable overlay, scientific fields and report remain unchanged."
+        }
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027",
+        "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/3c896886bb11b1ecb570ec0a74c7cb33e7822027/models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/website-publication-registry.json",
+        "sha256": "c55272daec19fb894731d20eea0d7a8fa2b1d5281b3c26cde588430c4a48bc7f",
+        "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+      },
+      "body_source": {
+        "path": "models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md",
+        "sha256": "d35f19b1b948ab83afacf5813e9e0ab27d093fc6c14dbaee88adffdf56daba90",
+        "commit": "3c896886bb11b1ecb570ec0a74c7cb33e7822027"
+      }
     }
   ],
   "shared_events": [
@@ -12472,6 +12569,7 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "qwen3-5-4b-rtx5070-cuda-batch15",
     "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
     "qwen3-5-9b-r9700-vulkan-batch14",
     "qwen3-8b-rtx5070-cuda-batch14",
