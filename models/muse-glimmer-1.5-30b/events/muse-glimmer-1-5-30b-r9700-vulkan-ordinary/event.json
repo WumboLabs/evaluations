@@ -1,0 +1,52 @@
+{
+  "slug": "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+  "event_id": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+  "event_type": "welp-recharacterization",
+  "event_title": "Muse Glimmer 1.5-30B: R9700 Vulkan Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-19",
+  "record_date": "2026-12-19",
+  "model_id": "muse-glimmer-1.5-30b",
+  "profile_id": "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19",
+  "profile_name": "Q4_K: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 53 PASS / 3 FAIL / 3 BUDGET_LIMITED. Advanced Coding: 3 PASS. Both performance workloads complete.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-19",
+    "campaign": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "8570400c88b6115364561c4a4679e8f800653263bb1aab0a8c6182510074101d",
+    "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "bc110302c25369ba2882ffed40390ed921e6d535",
+    "path": "models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/bc110302c25369ba2882ffed40390ed921e6d535/models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/REPORT.md"
+  },
+  "source": {
+    "path": "models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/website-publication.json",
+    "sha256": "51354c217b6848832b8fda3169fa932dc50e444401c30087f200479171d247b8",
+    "commit": "bc110302c25369ba2882ffed40390ed921e6d535"
+  },
+  "body_source": {
+    "path": "models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/REPORT.md",
+    "sha256": "8570400c88b6115364561c4a4679e8f800653263bb1aab0a8c6182510074101d",
+    "commit": "bc110302c25369ba2882ffed40390ed921e6d535"
+  }
+}

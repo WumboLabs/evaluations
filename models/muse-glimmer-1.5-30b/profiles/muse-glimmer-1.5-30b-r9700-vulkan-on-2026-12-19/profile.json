@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "muse-glimmer-1.5-30b",
+  "model_display_name": "Muse Glimmer 1.5-30B",
+  "profile_id": "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19",
+  "profile_display_name": "Q4_K: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829",
+  "artifact": "meta-models/Muse-Glimmer-1.5-30B-GGUF; Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf; revision 916bf4e6737f6e99751310a7d4c569f21da516aa; 15686273440 bytes; SHA-256 ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+  "artifact_precision": "Q4_K",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "One 16,384-token slot; FP16 K/V; native HIGH reasoning; FA ON; full transformer-layer residency; no drafter or vision.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/muse-glimmer-1.5-30b/profiles/muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19",
+  "event_ids": [
+    "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-19",
+    "note": "Profile revision c6861fbed59bfa4d3b2405778941917759545699c6a1f8bc392310eddf3c9558."
+  }
+}

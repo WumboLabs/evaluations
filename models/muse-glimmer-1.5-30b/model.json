@@ -1,0 +1,30 @@
+{
+  "model_id": "muse-glimmer-1.5-30b",
+  "display_name": "Muse Glimmer 1.5-30B",
+  "vendor": "Meta Superintelligence Labs",
+  "weight": 69,
+  "website_slug": "muse-glimmer-1.5-30b",
+  "website_url": "https://wumbolabs.dev/evaluations/muse-glimmer-1.5-30b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+    "capabilities": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+    "serving-profile": null,
+    "specialized": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+    "practical-use": null,
+    "context": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+    "reliability": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19"
+    ],
+    "event_ids": [
+      "muse-glimmer-1-5-30b-r9700-vulkan-ordinary"
+    ]
+  },
+  "context_summary": "Practical context: 5 PASS and 3 BUDGET_LIMITED. The 16,384-token configured capacity is not a verified useful context default or maximum."
+}
