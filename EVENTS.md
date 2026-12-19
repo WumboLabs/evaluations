@@ -6,7 +6,7 @@ One row per immutable event; shared reports are stored once. Newest first.
 
 | Date | Model(s) | Event type | Profile(s) | Report | Website |
 |---|---|---|---|---|---|
-| 2026-12-19 | Muse Glimmer 1.5-30B | welp-recharacterization | `muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19` | [muse-glimmer-1-5-30b-r9700-vulkan-ordinary](models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/REPORT.md) | [Muse Glimmer 1.5-30B](https://wumbolabs.dev/evaluations/muse-glimmer-1.5-30b/) |
+| 2026-12-19 | Muse Glimmer 1.5-30B | welp-recharacterization | `muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19` | [muse-glimmer-1-5-30b-r9700-vulkan-ordinary](models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/REPORT.md) | [Muse Glimmer 1.5-30B](https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/) |
 | 2026-12-16 | Qwen3.5-4B | welp-recharacterization | `qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16` | [qwen3-5-4b-rtx5070-cuda-batch15](models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md) | [Qwen3.5-4B](https://wumbolabs.dev/evaluations/qwen35-4b/) |
 | 2026-12-16 | Nanbeige4.3-3B | welp-recharacterization | `nanbeige4.3-3b-rtx2060-cuda-idle-media-off-2026-12-16` | [nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16](models/nanbeige4.3-3b/events/nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16/REPORT.md) | [Nanbeige4.3-3B](https://wumbolabs.dev/evaluations/nanbeige4-3-3b/) |
 | 2026-12-15 | Qwen3-8B | welp-recharacterization | `qwen3-8b-rtx5070-cuda-batch14-off-2026-12-15` | [qwen3-8b-rtx5070-cuda-batch14](models/qwen3-8b/events/qwen3-8b-rtx5070-cuda-batch14/REPORT.md) | [Qwen3-8B](https://wumbolabs.dev/evaluations/qwen3-8b/) |

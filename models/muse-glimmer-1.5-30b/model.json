@@ -3,8 +3,8 @@
   "display_name": "Muse Glimmer 1.5-30B",
   "vendor": "Meta Superintelligence Labs",
   "weight": 69,
-  "website_slug": "muse-glimmer-1.5-30b",
-  "website_url": "https://wumbolabs.dev/evaluations/muse-glimmer-1.5-30b/",
+  "website_slug": "muse-glimmer-1-5-30b",
+  "website_url": "https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/",
   "current_state": {
     "agent-backend": null,
     "protocol-development": null,

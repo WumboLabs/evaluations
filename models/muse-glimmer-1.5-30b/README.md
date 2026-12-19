@@ -8,7 +8,7 @@
 
 **Context:** Practical context: 5 PASS and 3 BUDGET_LIMITED. The 16,384-token configured capacity is not a verified useful context default or maximum.
 
-[Human-facing Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-1.5-30b/)
+[Human-facing Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/)
 
 ## Profiles
 
