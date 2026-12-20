@@ -8,7 +8,7 @@
 
 **Context:** All eight native practical-context/3 checkpoints are bounded probes: 99.109–99.744% of task-specific targets; largest rendered prompt 8,171 tokens. Configured 16,384 tokens is neither a validated useful-context default nor a maximum-context result.
 
-[Human-facing Evaluation](https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/)
+[Human-facing Evaluation](https://wumbolabs.dev/evaluations/mellum2-1-12b-a2-5b-thinking/)
 
 ## Profiles
 

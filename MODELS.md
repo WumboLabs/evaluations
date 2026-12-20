@@ -45,10 +45,10 @@
 | [Nanbeige4.2-3B](models/nanbeige4.2-3b/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nanbeige4-2-3b/) |
 | [Muse Glimmer 30B](models/muse-glimmer-30b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-30b/) |
 | [Devstral Small 2 24B](models/devstral-small-2-24b-instruct-2512/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/devstral-small-2-24b-instruct-2512/) |
-| [Nemotron 3.5 Bolt E4B](models/nemotron-3.5-bolt-e4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-35-bolt-e4b/) |
+| [Nemotron 3.5 Bolt E4B](models/nemotron-3.5-bolt-e4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b/) |
 | [Gemma 4 31B IT](models/gemma-4-31b-it/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gemma-4-31b-it/) |
-| [Mellum2.1-12B-A2.5B-Thinking](models/mellum2.1-12b-a2.5b-thinking/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/) |
-| [LFM3-1.7B](models/lfm3-1.7b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/lfm3-1.7b/) |
+| [Mellum2.1-12B-A2.5B-Thinking](models/mellum2.1-12b-a2.5b-thinking/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/mellum2-1-12b-a2-5b-thinking/) |
+| [LFM3-1.7B](models/lfm3-1.7b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/lfm3-1-7b/) |
 | [Recursive Flint v1.1](models/flint-v1.1/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/flint-v1-1/) |
 | [GLM-4.7-Flash](models/glm-4.7-flash/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/glm-4-7-flash/) |
 | [NVIDIA Nemotron 3.5 Lightning 30B-A3B](models/nemotron-3.5-lightning-30b-a3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-lightning-30b-a3b/) |

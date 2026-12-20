@@ -3,8 +3,8 @@
   "display_name": "LFM3-1.7B",
   "vendor": "Liquid AI",
   "weight": 38,
-  "website_slug": "lfm3-1.7b",
-  "website_url": "https://wumbolabs.dev/evaluations/lfm3-1.7b/",
+  "website_slug": "lfm3-1-7b",
+  "website_url": "https://wumbolabs.dev/evaluations/lfm3-1-7b/",
   "current_state": {
     "agent-backend": null,
     "protocol-development": null,

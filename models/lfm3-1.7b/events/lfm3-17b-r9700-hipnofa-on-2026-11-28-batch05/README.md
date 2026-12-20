@@ -14,7 +14,7 @@
 
 **Exact citation:** https://github.com/WumboLabs/evaluations/blob/2798b731bdc686f0e47b7c36b477aa89aa7f90ae/models/lfm3-1.7b/events/lfm3-17b-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md
 
-**Browse results:** [LFM3-1.7B](https://wumbolabs.dev/evaluations/lfm3-1.7b/)
+**Browse results:** [LFM3-1.7B](https://wumbolabs.dev/evaluations/lfm3-1-7b/)
 
 The report retains its originally published scope; a public summary is not represented as a full internal campaign report. Imported scientific bytes are unchanged. No public Lab Record companion was present unless explicitly linked here.
 

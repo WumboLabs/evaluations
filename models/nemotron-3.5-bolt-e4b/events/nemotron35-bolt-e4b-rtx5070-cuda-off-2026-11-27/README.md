@@ -14,7 +14,7 @@
 
 **Exact citation:** https://github.com/WumboLabs/evaluations/blob/d6aa6cecea86ed619d04927bc8017ae0ebded296/models/nemotron-3.5-bolt-e4b/events/nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27/REPORT.md
 
-**Browse results:** [Nemotron 3.5 Bolt E4B](https://wumbolabs.dev/evaluations/nemotron-35-bolt-e4b/)
+**Browse results:** [Nemotron 3.5 Bolt E4B](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b/)
 
 The report retains its originally published scope; a public summary is not represented as a full internal campaign report. Imported scientific bytes are unchanged. No public Lab Record companion was present unless explicitly linked here.
 

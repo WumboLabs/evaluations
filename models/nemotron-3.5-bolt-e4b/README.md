@@ -8,7 +8,7 @@
 
 **Context:** All six controlled Family A context checks and both Multi-Document checks passed. The 16,384-token configured capacity is not a validated useful-context default.
 
-[Human-facing Evaluation](https://wumbolabs.dev/evaluations/nemotron-35-bolt-e4b/)
+[Human-facing Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b/)
 
 ## Profiles
 

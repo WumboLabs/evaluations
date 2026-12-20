@@ -14,7 +14,7 @@
 
 **Exact citation:** https://github.com/WumboLabs/evaluations/blob/2798b731bdc686f0e47b7c36b477aa89aa7f90ae/models/mellum2.1-12b-a2.5b-thinking/events/mellum21-12b-a25b-thinking-r9700-hipnofa-on-2026-11-28-batch05/REPORT.md
 
-**Browse results:** [Mellum2.1-12B-A2.5B-Thinking](https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/)
+**Browse results:** [Mellum2.1-12B-A2.5B-Thinking](https://wumbolabs.dev/evaluations/mellum2-1-12b-a2-5b-thinking/)
 
 The report retains its originally published scope; a public summary is not represented as a full internal campaign report. Imported scientific bytes are unchanged. No public Lab Record companion was present unless explicitly linked here.
 

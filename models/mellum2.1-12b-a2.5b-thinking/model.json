@@ -3,8 +3,8 @@
   "display_name": "Mellum2.1-12B-A2.5B-Thinking",
   "vendor": "JetBrains",
   "weight": 37,
-  "website_slug": "mellum2.1-12b-a2.5b-thinking",
-  "website_url": "https://wumbolabs.dev/evaluations/mellum2.1-12b-a2.5b-thinking/",
+  "website_slug": "mellum2-1-12b-a2-5b-thinking",
+  "website_url": "https://wumbolabs.dev/evaluations/mellum2-1-12b-a2-5b-thinking/",
   "current_state": {
     "agent-backend": null,
     "protocol-development": null,
