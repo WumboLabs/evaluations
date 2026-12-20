@@ -1,0 +1,52 @@
+{
+  "slug": "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary",
+  "event_id": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+  "event_type": "welp-recharacterization",
+  "event_title": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-20",
+  "record_date": "2026-12-20",
+  "model_id": "nemotron-labs-cascade-3-30b-a3b",
+  "profile_id": "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+  "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 48 PASS / 7 FAIL / 4 BUDGET_LIMITED. Both performance workloads complete. Advanced Coding: 3 PASS / 0 FAIL on three tasks, not general coding readiness.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-20",
+    "campaign": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "04aeaf4cc2a37860b961cf94c556895a0fa60909fa8ad6f71f863ba22efc29d0",
+    "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d",
+    "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md"
+  },
+  "source": {
+    "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+    "sha256": "715c035bfa3303df8e7a219851ecf6c3a524dc0603b0e35f43a5e6ea9aee0d7e",
+    "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d"
+  },
+  "body_source": {
+    "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md",
+    "sha256": "04aeaf4cc2a37860b961cf94c556895a0fa60909fa8ad6f71f863ba22efc29d0",
+    "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d"
+  }
+}

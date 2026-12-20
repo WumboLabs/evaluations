@@ -1,0 +1,30 @@
+{
+  "model_id": "nemotron-labs-cascade-3-30b-a3b",
+  "display_name": "NVIDIA Nemotron Cascade-3-30B-A3B",
+  "vendor": "NVIDIA",
+  "weight": 70,
+  "website_slug": "nemotron-labs-cascade-3-30b-a3b",
+  "website_url": "https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+    "capabilities": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+    "serving-profile": null,
+    "specialized": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+    "practical-use": null,
+    "context": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+    "reliability": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19"
+    ],
+    "event_ids": [
+      "cascade-3-30b-a3b-r9700-vulkan-ordinary"
+    ]
+  },
+  "context_summary": "Two multi-document checks failed at 6,144 and 8,192 tokens. The configured 16,384-token slot is not a verified useful context maximum."
+}

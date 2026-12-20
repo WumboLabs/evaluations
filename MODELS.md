@@ -75,3 +75,4 @@
 | [Ministral 3 8B Instruct 2512](models/ministral-3-8b-instruct-2512/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/ministral-3-8b-instruct-2512/) |
 | [Qwen3-8B](models/qwen3-8b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-8b/) |
 | [Muse Glimmer 1.5-30B](models/muse-glimmer-1.5-30b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/) |
+| [NVIDIA Nemotron Cascade-3-30B-A3B](models/nemotron-labs-cascade-3-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/) |

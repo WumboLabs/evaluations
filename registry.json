@@ -2278,6 +2278,36 @@
         ]
       },
       "context_summary": "Practical context: 5 PASS and 3 BUDGET_LIMITED. The 16,384-token configured capacity is not a verified useful context default or maximum."
+    },
+    {
+      "model_id": "nemotron-labs-cascade-3-30b-a3b",
+      "display_name": "NVIDIA Nemotron Cascade-3-30B-A3B",
+      "vendor": "NVIDIA",
+      "weight": 70,
+      "website_slug": "nemotron-labs-cascade-3-30b-a3b",
+      "website_url": "https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+        "capabilities": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+        "serving-profile": null,
+        "specialized": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+        "practical-use": null,
+        "context": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+        "reliability": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19"
+        ],
+        "event_ids": [
+          "cascade-3-30b-a3b-r9700-vulkan-ordinary"
+        ]
+      },
+      "context_summary": "Two multi-document checks failed at 6,144 and 8,192 tokens. The configured 16,384-token slot is not a verified useful context maximum."
     }
   ],
   "profiles": [
@@ -4872,6 +4902,30 @@
         "kind": "native",
         "published_date": "2026-12-19",
         "note": "Profile revision c6861fbed59bfa4d3b2405778941917759545699c6a1f8bc392310eddf3c9558."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemotron-labs-cascade-3-30b-a3b",
+      "model_display_name": "NVIDIA Nemotron Cascade-3-30B-A3B",
+      "profile_id": "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+      "profile_display_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829",
+      "artifact": "Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF; cascade-3-Q4_K_M.gguf; revision 9f05e941b64ea074ffef4bc4db71739ec5228a4d; 24515129760 bytes; SHA-256 bfd84c35ff27b8e539d92d7bc4af7541cf7aa506c1df13bf4ba03d75b930f7ec",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 16,384-token slot; FP16 K/V; native thinking enabled; full transformer-layer residency; no CPU expert offload.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemotron-labs-cascade-3-30b-a3b/profiles/nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+      "event_ids": [
+        "cascade-3-30b-a3b-r9700-vulkan-ordinary"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "note": "Profile revision 615d1ff4d02cbcc002bf6d20af947c2c3cc427abb1f5c8ec5ae0f00997582047."
       }
     }
   ],
@@ -11766,6 +11820,58 @@
         "sha256": "23cf12fe37450527b798f1cadff68845932fa5b11a1f03071877c76482a882dc",
         "commit": "ed31b676318b95e69e05a225f136a056fc4e0bbe"
       }
+    },
+    {
+      "slug": "eval-cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "event_id": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "event_type": "welp-recharacterization",
+      "event_title": "NVIDIA Nemotron Cascade-3-30B-A3B: R9700 Vulkan Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-20",
+      "record_date": "2026-12-20",
+      "model_id": "nemotron-labs-cascade-3-30b-a3b",
+      "profile_id": "nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19",
+      "profile_name": "Q4_K_M: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 48 PASS / 7 FAIL / 4 BUDGET_LIMITED. Both performance workloads complete. Advanced Coding: 3 PASS / 0 FAIL on three tasks, not general coding readiness.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "campaign": "cascade-3-30b-a3b-r9700-vulkan-ordinary",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "04aeaf4cc2a37860b961cf94c556895a0fa60909fa8ad6f71f863ba22efc29d0",
+        "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d",
+        "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/dc30d5c379bf606b7fd4cb479fee4a32f7951d4d/models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md"
+      },
+      "source": {
+        "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/website-publication.json",
+        "sha256": "715c035bfa3303df8e7a219851ecf6c3a524dc0603b0e35f43a5e6ea9aee0d7e",
+        "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d"
+      },
+      "body_source": {
+        "path": "models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md",
+        "sha256": "04aeaf4cc2a37860b961cf94c556895a0fa60909fa8ad6f71f863ba22efc29d0",
+        "commit": "dc30d5c379bf606b7fd4cb479fee4a32f7951d4d"
+      }
     }
   ],
   "shared_events": [
@@ -12675,6 +12781,7 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "cascade-3-30b-a3b-r9700-vulkan-ordinary",
     "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
     "qwen3-5-4b-rtx5070-cuda-batch15",
     "nanbeige4-3-3b-rtx2060-cuda-core-completion-2026-12-16",
