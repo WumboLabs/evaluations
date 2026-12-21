@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "nemochonk-nano-95b-a7b-preview",
+  "model_display_name": "Mistral 5 Nano Preview",
+  "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+  "profile_display_name": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829",
+  "artifact": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF; NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf; revision 230bd63684ec5070de38c6feecec8ce2767de429; 26760020512 bytes; SHA-256 72a642e0b534291b6af359d08813d31d674d33cd0c5312ee035c0dc081b55839",
+  "artifact_precision": "UD-IQ2_XXS",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "One 16,384-token slot; FP16 K/V; native LOW reasoning; text only; all transformer layers on GPU; no draft or speculation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+  "event_ids": [
+    "nemochonk-nano-r9700-vulkan-ordinary"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-20",
+    "note": "Profile revision e243e77a59bc73c98e7bc84524c6a7098b80644b8c82ebe5278936e64f9cda67."
+  }
+}

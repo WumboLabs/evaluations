@@ -6,6 +6,7 @@ One row per immutable event; shared reports are stored once. Newest first.
 
 | Date | Model(s) | Event type | Profile(s) | Report | Website |
 |---|---|---|---|---|---|
+| 2026-12-20 | Mistral 5 Nano Preview | welp-recharacterization | `nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20` | [nemochonk-nano-r9700-vulkan-ordinary](models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md) | [Mistral 5 Nano Preview](https://wumbolabs.dev/evaluations/nemochonk-nano-95b-a7b-preview/) |
 | 2026-12-20 | NVIDIA Nemotron Cascade-3-30B-A3B | welp-recharacterization | `nemotron-labs-cascade-3-30b-a3b-r9700-vulkan-on-2026-12-19` | [cascade-3-30b-a3b-r9700-vulkan-ordinary](models/nemotron-labs-cascade-3-30b-a3b/events/cascade-3-30b-a3b-r9700-vulkan-ordinary/REPORT.md) | [NVIDIA Nemotron Cascade-3-30B-A3B](https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/) |
 | 2026-12-19 | Muse Glimmer 1.5-30B | welp-recharacterization | `muse-glimmer-1.5-30b-r9700-vulkan-on-2026-12-19` | [muse-glimmer-1-5-30b-r9700-vulkan-ordinary](models/muse-glimmer-1.5-30b/events/muse-glimmer-1-5-30b-r9700-vulkan-ordinary/REPORT.md) | [Muse Glimmer 1.5-30B](https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/) |
 | 2026-12-16 | Qwen3.5-4B | welp-recharacterization | `qwen3.5-4b-rtx5070-cuda-batch15-off-2026-12-16` | [qwen3-5-4b-rtx5070-cuda-batch15](models/qwen35-4b/events/qwen3-5-4b-rtx5070-cuda-batch15/REPORT.md) | [Qwen3.5-4B](https://wumbolabs.dev/evaluations/qwen35-4b/) |

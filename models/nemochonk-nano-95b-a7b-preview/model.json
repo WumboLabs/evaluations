@@ -1,0 +1,30 @@
+{
+  "model_id": "nemochonk-nano-95b-a7b-preview",
+  "display_name": "Mistral 5 Nano Preview",
+  "vendor": "Mistral AI / NVIDIA",
+  "weight": 71,
+  "website_slug": "nemochonk-nano-95b-a7b-preview",
+  "website_url": "https://wumbolabs.dev/evaluations/nemochonk-nano-95b-a7b-preview/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "nemochonk-nano-r9700-vulkan-ordinary",
+    "capabilities": "nemochonk-nano-r9700-vulkan-ordinary",
+    "serving-profile": null,
+    "specialized": "nemochonk-nano-r9700-vulkan-ordinary",
+    "practical-use": null,
+    "context": "nemochonk-nano-r9700-vulkan-ordinary",
+    "reliability": "nemochonk-nano-r9700-vulkan-ordinary",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20"
+    ],
+    "event_ids": [
+      "nemochonk-nano-r9700-vulkan-ordinary"
+    ]
+  },
+  "context_summary": "Practical Context 8/8 on the tested geometries. The configured 16,384-token slot is not a verified useful context maximum."
+}

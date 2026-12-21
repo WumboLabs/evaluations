@@ -1,0 +1,52 @@
+{
+  "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",
+  "event_id": "nemochonk-nano-r9700-vulkan-ordinary",
+  "event_type": "welp-recharacterization",
+  "event_title": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-20",
+  "record_date": "2026-12-20",
+  "model_id": "nemochonk-nano-95b-a7b-preview",
+  "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+  "profile_name": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 58 PASS / 1 FAIL, both performance workloads complete. Advanced Coding: 3 PASS / 0 FAIL. Short decode windows do not establish sustained throughput.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-20",
+    "campaign": "nemochonk-nano-r9700-vulkan-ordinary",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "515406195ad4ad6c459d645501dc74b0b0f2d4e58294e0c0879bad6aba44a235",
+    "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b",
+    "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md"
+  },
+  "source": {
+    "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+    "sha256": "3587997447ed3350d4e9673abee65f907a308fb98235b44760cd5e720cd20b0b",
+    "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b"
+  },
+  "body_source": {
+    "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md",
+    "sha256": "515406195ad4ad6c459d645501dc74b0b0f2d4e58294e0c0879bad6aba44a235",
+    "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b"
+  }
+}

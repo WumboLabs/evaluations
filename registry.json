@@ -4,6 +4,32 @@
   "description": "Canonical public WumboLabs model/profile/event evidence registry. Website datasets and Markdown indexes are deterministic derivatives. Repository topology is not scientific identity.",
   "models": [
     {
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "display_name": "Mistral 5 Nano Preview",
+      "vendor": "Mistral AI / NVIDIA",
+      "weight": 71,
+      "website_slug": "nemochonk-nano-95b-a7b-preview",
+      "website_url": "https://wumbolabs.dev/evaluations/nemochonk-nano-95b-a7b-preview/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "nemochonk-nano-r9700-vulkan-ordinary",
+        "capabilities": "nemochonk-nano-r9700-vulkan-ordinary",
+        "serving-profile": null,
+        "specialized": "nemochonk-nano-r9700-vulkan-ordinary",
+        "practical-use": null,
+        "context": "nemochonk-nano-r9700-vulkan-ordinary",
+        "reliability": "nemochonk-nano-r9700-vulkan-ordinary",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": ["nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20"],
+        "event_ids": ["nemochonk-nano-r9700-vulkan-ordinary"]
+      },
+      "context_summary": "Practical Context 8/8 on the tested geometries. The configured 16,384-token slot is not a verified useful context maximum."
+    },
+    {
       "model_id": "nanbeige4.3-3b",
       "display_name": "Nanbeige4.3-3B",
       "vendor": "Nanbeige",
@@ -2311,6 +2337,28 @@
     }
   ],
   "profiles": [
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "model_display_name": "Mistral 5 Nano Preview",
+      "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+      "profile_display_name": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b0-b4db4ebf88c515e9d525c4065748741e0912e829",
+      "artifact": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF; NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf; revision 230bd63684ec5070de38c6feecec8ce2767de429; 26760020512 bytes; SHA-256 72a642e0b534291b6af359d08813d31d674d33cd0c5312ee035c0dc081b55839",
+      "artifact_precision": "UD-IQ2_XXS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 16,384-token slot; FP16 K/V; native LOW reasoning; text only; all transformer layers on GPU; no draft or speculation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+      "event_ids": ["nemochonk-nano-r9700-vulkan-ordinary"],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "note": "Profile revision e243e77a59bc73c98e7bc84524c6a7098b80644b8c82ebe5278936e64f9cda67."
+      }
+    },
     {
       "schema": "wumbolabs-eval-profile/2",
       "model_id": "nanbeige4.3-3b",
@@ -4930,6 +4978,52 @@
     }
   ],
   "records": [
+    {
+      "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",
+      "event_id": "nemochonk-nano-r9700-vulkan-ordinary",
+      "event_type": "welp-recharacterization",
+      "event_title": "Mistral 5 Nano Preview: R9700 Vulkan Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-20",
+      "record_date": "2026-12-20",
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-on-2026-12-20",
+      "profile_name": "UD-IQ2_XXS: llama.cpp / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": ["capabilities", "reliability", "context", "performance", "specialized"],
+      "headline": "Core: 58 PASS / 1 FAIL, both performance workloads complete. Advanced Coding: 3 PASS / 0 FAIL. Short decode windows do not establish sustained throughput.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "campaign": "nemochonk-nano-r9700-vulkan-ordinary",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "515406195ad4ad6c459d645501dc74b0b0f2d4e58294e0c0879bad6aba44a235",
+        "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b",
+        "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/e6bf68a4e863add99dcce782c21d0a95fa66101b/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md"
+      },
+      "source": {
+        "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/website-publication.json",
+        "sha256": "3587997447ed3350d4e9673abee65f907a308fb98235b44760cd5e720cd20b0b",
+        "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b"
+      },
+      "body_source": {
+        "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-r9700-vulkan-ordinary/REPORT.md",
+        "sha256": "515406195ad4ad6c459d645501dc74b0b0f2d4e58294e0c0879bad6aba44a235",
+        "commit": "e6bf68a4e863add99dcce782c21d0a95fa66101b"
+      }
+    },
     {
       "slug": "eval-muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
       "event_id": "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
@@ -12781,6 +12875,7 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "nemochonk-nano-r9700-vulkan-ordinary",
     "cascade-3-30b-a3b-r9700-vulkan-ordinary",
     "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",
     "qwen3-5-4b-rtx5070-cuda-batch15",
