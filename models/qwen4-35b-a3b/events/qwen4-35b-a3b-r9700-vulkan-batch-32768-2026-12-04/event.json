@@ -1,0 +1,51 @@
+{
+  "slug": "eval-qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+  "event_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen4-35B-A3B: stock Vulkan 32K Core",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-04",
+  "record_date": "2026-12-04",
+  "model_id": "qwen4-35b-a3b",
+  "profile_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04",
+  "profile_name": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K",
+  "profile_status": "current-alternate",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance"
+  ],
+  "headline": "Core: 52 PASS / 7 FAIL; both performance workloads complete; Practical Context 8/8 in the tested geometry. Advanced Coding NOT_RUN after startup interruption.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-20",
+    "campaign": "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "394b0b10df297c12166d044f1a1da6a642597ef9a0bf7f181090f61db73c906c",
+    "note": "Manifest-bound owner acceptance of Core only."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json",
+    "sha256": "b0eaa9137b8897be99eaa73d15e0eb47d709c6d3601de94e31283b1333b78246",
+    "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+  },
+  "body_source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md",
+    "sha256": "394b0b10df297c12166d044f1a1da6a642597ef9a0bf7f181090f61db73c906c",
+    "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+  }
+}

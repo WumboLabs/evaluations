@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "qwen4-35b-a3b",
+  "model_display_name": "Qwen4-35B-A3B",
+  "profile_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+  "profile_display_name": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K",
+  "runtime_family": "llama.cpp (Vulkan)",
+  "runtime_version": "b13006-0379ee269bce6accf30c7f09a2eb81d1ecf21ddf-dio-cpu-staging-experimental",
+  "artifact": "unsloth/Qwen4-35B-A3B-GGUF; revision 0813a7b787906bca5b033be7a99fc952497374c5; GGUF UD-IQ4_XS; 20,516,282,464 bytes, SHA-256 513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c; 11,520,258,240 bytes, SHA-256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+  "artifact_precision": "UD-IQ4_XS",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+  "deployment_topology": "One 32,768-token slot; batch/ubatch 2,048/512; F16 primary and indexer cache; FA on; HIGH reasoning; CPU PLE; no MTP. Experimental CPU-staged aligned DIO, not stock b13006. Not an occupied-32K result or a serving recommendation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current-alternate",
+  "profile_path": "models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+  "event_ids": [
+    "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-20",
+    "note": "Profile revision a02fd11a99e3c458084baf7bf1df9a4963646f935cc56f8c249e637a29a3d834."
+  }
+}

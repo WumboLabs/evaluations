@@ -1657,10 +1657,14 @@
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
-          "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03"
+          "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-on-2026-12-03",
+          "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04",
+          "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05"
         ],
         "event_ids": [
-          "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03"
+          "qwen4-35b-a3b-r9700-vulkan-b12969-batch07-2026-12-03",
+          "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+          "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05"
         ]
       },
       "context_summary": "7/8 Practical Context probes passed (practical-context/3). Measured 99.170–99.658% of task-specific prompt targets; largest rendered prompt 8,164 tokens. Configured 16,384 is not a useful-context default or maximum."
@@ -2337,6 +2341,54 @@
     }
   ],
   "profiles": [
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen4-35b-a3b",
+      "model_display_name": "Qwen4-35B-A3B",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04",
+      "profile_display_name": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b12969-74e7f44650e264c311e777cd894e24f9847dc050",
+      "artifact": "unsloth/Qwen4-35B-A3B-GGUF; revision 0813a7b787906bca5b033be7a99fc952497374c5; GGUF UD-IQ4_XS; 20,516,282,464 bytes, SHA-256 513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c; 11,520,258,240 bytes, SHA-256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+      "artifact_precision": "UD-IQ4_XS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 32,768-token slot; batch/ubatch 2,048/512; F16 primary and indexer cache; FA on; HIGH reasoning; CPU PLE; no MTP. Stock isolated Vulkan. Not an occupied-32K result or a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current-alternate",
+      "profile_path": "models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04",
+      "event_ids": [
+        "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "note": "Profile revision 854215c32b4f6df5335705cd48f64dd467c2cfdf3bd78f481cf1b4ddc1405b8a."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "qwen4-35b-a3b",
+      "model_display_name": "Qwen4-35B-A3B",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+      "profile_display_name": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b13006-0379ee269bce6accf30c7f09a2eb81d1ecf21ddf-dio-cpu-staging-experimental",
+      "artifact": "unsloth/Qwen4-35B-A3B-GGUF; revision 0813a7b787906bca5b033be7a99fc952497374c5; GGUF UD-IQ4_XS; 20,516,282,464 bytes, SHA-256 513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c; 11,520,258,240 bytes, SHA-256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+      "artifact_precision": "UD-IQ4_XS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 32,768-token slot; batch/ubatch 2,048/512; F16 primary and indexer cache; FA on; HIGH reasoning; CPU PLE; no MTP. Experimental CPU-staged aligned DIO, not stock b13006. Not an occupied-32K result or a serving recommendation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current-alternate",
+      "profile_path": "models/qwen4-35b-a3b/profiles/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+      "event_ids": [
+        "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "note": "Profile revision a02fd11a99e3c458084baf7bf1df9a4963646f935cc56f8c249e637a29a3d834."
+      }
+    },
     {
       "schema": "wumbolabs-eval-profile/2",
       "model_id": "nemochonk-nano-95b-a7b-preview",
@@ -4978,6 +5030,109 @@
     }
   ],
   "records": [
+    {
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+      "event_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen4-35B-A3B: stock Vulkan 32K Core",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-04",
+      "record_date": "2026-12-04",
+      "model_id": "qwen4-35b-a3b",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-batch-32768-on-2026-12-04",
+      "profile_name": "UD-IQ4_XS: R9700 stock Vulkan b12969 / configured 32K",
+      "profile_status": "current-alternate",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance"
+      ],
+      "headline": "Core: 52 PASS / 7 FAIL; both performance workloads complete; Practical Context 8/8 in the tested geometry. Advanced Coding NOT_RUN after startup interruption.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "campaign": "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "394b0b10df297c12166d044f1a1da6a642597ef9a0bf7f181090f61db73c906c",
+        "note": "Manifest-bound owner acceptance of Core only."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/website-publication.json",
+        "sha256": "b0eaa9137b8897be99eaa73d15e0eb47d709c6d3601de94e31283b1333b78246",
+        "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+      },
+      "body_source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04/REPORT.md",
+        "sha256": "394b0b10df297c12166d044f1a1da6a642597ef9a0bf7f181090f61db73c906c",
+        "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+      }
+    },
+    {
+      "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+      "event_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+      "event_type": "welp-recharacterization",
+      "event_title": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-05",
+      "record_date": "2026-12-05",
+      "model_id": "qwen4-35b-a3b",
+      "profile_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+      "profile_name": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K",
+      "profile_status": "current-alternate",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 52 PASS / 7 FAIL; both performance workloads complete; Practical Context 8/8 in the tested geometry. Advanced Coding: 3 PASS / 0 FAIL; experimental build, no isolated DIO advantage.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-20",
+        "campaign": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "286049f1c9a62d771ee5f31653d87eca30168c8267e46eab3a22f0a70085ed4a",
+        "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md"
+      },
+      "source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json",
+        "sha256": "9d710af0228ddc3ac211be17e7ab6185d0d26e63a8593acdfd2a19fcd7cca87d",
+        "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+      },
+      "body_source": {
+        "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md",
+        "sha256": "286049f1c9a62d771ee5f31653d87eca30168c8267e46eab3a22f0a70085ed4a",
+        "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+      }
+    },
     {
       "slug": "eval-nemochonk-nano-r9700-vulkan-ordinary",
       "event_id": "nemochonk-nano-r9700-vulkan-ordinary",
@@ -12875,6 +13030,8 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+    "qwen4-35b-a3b-r9700-vulkan-batch-32768-2026-12-04",
     "nemochonk-nano-r9700-vulkan-ordinary",
     "cascade-3-30b-a3b-r9700-vulkan-ordinary",
     "muse-glimmer-1-5-30b-r9700-vulkan-ordinary",

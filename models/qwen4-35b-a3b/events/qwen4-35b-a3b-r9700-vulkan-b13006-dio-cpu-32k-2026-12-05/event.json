@@ -1,0 +1,52 @@
+{
+  "slug": "eval-qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+  "event_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+  "event_type": "welp-recharacterization",
+  "event_title": "Qwen4-35B-A3B: experimental DIO Vulkan 32K Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-05",
+  "record_date": "2026-12-05",
+  "model_id": "qwen4-35b-a3b",
+  "profile_id": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-on-2026-12-05",
+  "profile_name": "UD-IQ4_XS: R9700 experimental CPU-staged aligned DIO Vulkan b13006 / configured 32K",
+  "profile_status": "current-alternate",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 52 PASS / 7 FAIL; both performance workloads complete; Practical Context 8/8 in the tested geometry. Advanced Coding: 3 PASS / 0 FAIL; experimental build, no isolated DIO advantage.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-20",
+    "campaign": "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "286049f1c9a62d771ee5f31653d87eca30168c8267e46eab3a22f0a70085ed4a",
+    "note": "Manifest-bound owner acceptance of Core and Advanced Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d",
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d/models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md"
+  },
+  "source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/website-publication.json",
+    "sha256": "9d710af0228ddc3ac211be17e7ab6185d0d26e63a8593acdfd2a19fcd7cca87d",
+    "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+  },
+  "body_source": {
+    "path": "models/qwen4-35b-a3b/events/qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05/REPORT.md",
+    "sha256": "286049f1c9a62d771ee5f31653d87eca30168c8267e46eab3a22f0a70085ed4a",
+    "commit": "6c4160a6cc8e8a55b7ee8b92d67ea23fab78282d"
+  }
+}
