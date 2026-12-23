@@ -1,0 +1,52 @@
+{
+  "slug": "eval-ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+  "event_id": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+  "event_type": "welp-recharacterization",
+  "event_title": "Ling-3.2-Air SQ-96: R9700 Strata Core and Advanced Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-22",
+  "record_date": "2026-12-22",
+  "model_id": "ling-3.2-air",
+  "profile_id": "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22",
+  "profile_name": "SQ-96: Strata 0.2.33 / AMD Radeon AI PRO R9700 / HIP (tier C 16K)",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / HIP",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 58 PASS / 1 FAIL; Practical Context 8/8; performance coverage PARTIALLY_COMPLETE (attempt-bound memory unavailable). Advanced Coding: 3 PASS / 0 FAIL on three tasks, not general coding readiness.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-22",
+    "campaign": "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "15eeecfa42d31efd0d6e034aee4332145795b5e7e1b0efd209466bea7713a23e",
+    "note": "Manifest-bound owner acceptance of Core and Advanced Coding; partial performance memory gaps retained."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "294c99229b02d120de368bc31780c815c6e12434",
+    "path": "models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/294c99229b02d120de368bc31780c815c6e12434/models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md"
+  },
+  "source": {
+    "path": "models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/website-publication.json",
+    "sha256": "db9846e8e7278b97c7d6f2ebd59fd67222d3f975c9dda824173f380c4e2d6109",
+    "commit": "294c99229b02d120de368bc31780c815c6e12434"
+  },
+  "body_source": {
+    "path": "models/ling-3.2-air/events/ling-3-2-air-strata-r9700-ordinary-core-2026-12-22/REPORT.md",
+    "sha256": "15eeecfa42d31efd0d6e034aee4332145795b5e7e1b0efd209466bea7713a23e",
+    "commit": "294c99229b02d120de368bc31780c815c6e12434"
+  }
+}

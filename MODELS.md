@@ -77,3 +77,4 @@
 | [Qwen3-8B](models/qwen3-8b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/qwen3-8b/) |
 | [Muse Glimmer 1.5-30B](models/muse-glimmer-1.5-30b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/) |
 | [NVIDIA Nemotron Cascade-3-30B-A3B](models/nemotron-labs-cascade-3-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/) |
+| [Ling-3.2-Air SQ-96](models/ling-3.2-air/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/ling-3.2-air/) |
