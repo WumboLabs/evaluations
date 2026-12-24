@@ -1,8 +1,14 @@
 # WumboLabs Evaluations
 
+AI assistance was used in preparing and reviewing evaluation reports; published measurements and model outputs are tied to retained evidence, with limitations and review recorded where applicable.
+
 Canonical public scientific evidence from WumboLabs model evaluations.
 
 **Start with the [website model catalog](https://wumbolabs.dev/evaluations/) to discover, understand, compare, and share results. Use this repository to verify, cite, audit, and reproduce public claims.** Results are hardware-, artifact-, runtime-, and event-scoped, not universal model rankings.
+
+## Data terms
+
+See [LICENSE.md](LICENSE.md) for the scoped license covering WumboLabs-owned original evaluation reports, metadata and data. Imported evidence, third-party material and software retain their applicable terms.
 
 ## Browse the evidence
 
