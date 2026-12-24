@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "inkling-2-mini",
+  "model_display_name": "Thinking Machines Lab Inkling 2 Mini",
+  "profile_id": "inkling-2-mini-maya-hip-on-2026-12-23",
+  "profile_display_name": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW",
+  "runtime_family": "Project Maya (HIP; local native frontend correction)",
+  "runtime_version": "v1.2.36 ef39d3636de6906bc87d37eaa21714412b3fb27d; qualified patch SHA-256 50d8bc25b9ea41ca9495dadbfe82792960d5d9a732498dfcd996fa2d6afff611",
+  "artifact": "peasantsmith/Inkling-2-Mini-Maya-GGUF; revision 0943d7b43631a60fe5a6e6024155dfc545fc3730; 17,629,759,680 bytes; SHA-256 1945d7b212601f429ef9dc4f6b8208062f3b9f22a1ebbdc1665373f412ebf54a",
+  "artifact_precision": "Maya-L NVFP4",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / HIP",
+  "deployment_topology": "gfx1201 HIP / ROCm 10.1.0, resident, one slot, F16 KV, explicit native LOW, greedy, seed 42. 16,384 physical / 16,376 usable positions; full occupancy not demonstrated. Local frontend fixes native same-function result association; original engine, tokenizer template and weights unchanged.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/inkling-2-mini/profiles/inkling-2-mini-maya-hip-on-2026-12-23",
+  "event_ids": [
+    "inkling-2-mini-maya-r9700-association-2026-12-23"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-23",
+    "note": "Frozen profile 786313d47c5d1c29041baeaf6e58aea7b886214dc7a838ec978f2a223090e391; WELP Stable v1.9.2 d2c4247053770faf2dd56bc25a3ebd55261f8645."
+  }
+}

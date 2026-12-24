@@ -1,0 +1,52 @@
+{
+  "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
+  "event_id": "inkling-2-mini-maya-r9700-association-2026-12-23",
+  "event_type": "welp-recharacterization",
+  "event_title": "Inkling-2-Mini Maya-L NVFP4: corrected Maya HIP Core, Advanced Tool Use and Coding",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-23",
+  "record_date": "2026-12-23",
+  "model_id": "inkling-2-mini",
+  "profile_id": "inkling-2-mini-maya-hip-on-2026-12-23",
+  "profile_name": "Maya-L NVFP4: locally corrected Project Maya v1.2.36 / R9700 HIP LOW",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / HIP",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 58 PASS / 1 FAIL, both performance workloads complete. Advanced Tool Use and Advanced Coding: 3 PASS / 0 FAIL each. Independent replay 67/67.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-23",
+    "campaign": "inkling-2-mini-maya-r9700-association-2026-12-23",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "b5b159151d64b26d4a91064ae9c1299228324569dfbcdf94a2eecd0b16696287",
+    "note": "Exact corrected deployment, manifest-bound owner acceptance of Core, Advanced Tool Use and Advanced Coding."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "f0243e5fded3bf139e2c147158db30ecade38306",
+    "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/f0243e5fded3bf139e2c147158db30ecade38306/models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md"
+  },
+  "source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/website-publication.json",
+    "sha256": "b10be4ae2d1e04f12fdf34f30d9ad60d29311a3560a797b2fccffa73972e2970",
+    "commit": "f0243e5fded3bf139e2c147158db30ecade38306"
+  },
+  "body_source": {
+    "path": "models/inkling-2-mini/events/inkling-2-mini-maya-r9700-association-2026-12-23/REPORT.md",
+    "sha256": "b5b159151d64b26d4a91064ae9c1299228324569dfbcdf94a2eecd0b16696287",
+    "commit": "f0243e5fded3bf139e2c147158db30ecade38306"
+  }
+}
