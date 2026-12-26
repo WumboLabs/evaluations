@@ -1,0 +1,24 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "ling-3.2-air",
+  "model_display_name": "Ling-3.2-Air",
+  "profile_id": "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+  "profile_display_name": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH",
+  "runtime_family": "Project Maya (HIP; experimental memory placement and corrected native frontend)",
+  "runtime_version": "v1.2.39 cc01646f2ce1cc27e4587415f3d645723b469714 with local changes; engine SHA-256 d5aca5f3f603db8a621bab19fcc7135c587512b28d5b49ada3264249a857dad9",
+  "artifact": "peasantsmith/Ling-3.2-air-Maya-GGUF; Ling-3.2-air-Maya-S-IQ2_XXS.gguf; revision 55c2cdbbe76c02aaf2cb88d7a8e247a9c94a6e3f; 36,912,008,640 bytes; SHA-256 9fed99fc3beff053b96f8ef1cc40bb1b1cf926e201a121803d38f7927f60dd74",
+  "artifact_precision": "Maya-S IQ2_XXS",
+  "hardware_scope": "AMD Radeon AI PRO R9700 / HIP",
+  "deployment_topology": "One 16,384-position slot (16,376 usable), FP16 KV, HIGH greedy, seed 42. Concentrated placement and direct staged loading: 17,840 GPU / 2,640 unique host / zero SSD expert slots; 6 GiB host expert cap. Local tool-result association correction. No speculation or vision.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/ling-3.2-air/profiles/ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+  "event_ids": [
+    "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-26",
+    "note": "Profile revision be0cf749d3f3f29b87fc287cc6dc31c88e36015cf7c35c65237416b6b37a30af. Tested local modifications, not stock Maya."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "model_id": "ling-3.2-air",
-  "display_name": "Ling-3.2-Air SQ-96",
-  "vendor": "inclusionAI (Ant Group) / Strata",
+  "display_name": "Ling-3.2-Air",
+  "vendor": "inclusionAI (Ant Group)",
   "weight": 71,
   "aliases": [
     "ling-3.2-air",
@@ -25,11 +25,13 @@
     "recommended_profile_id": null,
     "classification": null,
     "profile_ids": [
-      "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22"
+      "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22",
+      "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25"
     ],
     "event_ids": [
-      "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22"
+      "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+      "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25"
     ]
   },
-  "context_summary": "Configured 16,384-token tier-C NVMe-backed slot; eight Practical Context checkpoints passed up to 8,165 rendered tokens plus 4,096 reserve. Full-window usefulness and attempt-bound performance memory are not established."
+  "context_summary": "Strata SQ-96 and experimental Maya-S both use 16,384 configured positions with an eight-position margin. Both passed eight Practical Context checks. Full-window usefulness is not established; Advanced Long Context was deferred on Maya-S."
 }

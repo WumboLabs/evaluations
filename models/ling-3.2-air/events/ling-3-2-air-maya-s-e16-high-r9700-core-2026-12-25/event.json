@@ -1,0 +1,52 @@
+{
+  "slug": "eval-ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+  "event_date": "2026-12-25",
+  "event_id": "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+  "event_type": "welp-recharacterization",
+  "model_id": "ling-3.2-air",
+  "profile_id": "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+  "event_title": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "record_date": "2026-12-26",
+  "profile_name": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / HIP",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Experimental Maya HIP 16K HIGH: Core 55/59, both performance workloads complete. Advanced Reasoning 3/3, Coding 3/3, Tool Use 2/3 (recovery sequence failed). Advanced Long Context deferred.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-26",
+    "campaign": "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "50471d5a2c5ac0e88c6c175eda715a59019b0b7e2e8b02646c951eed0d247472",
+    "note": "Manifest-bound owner acceptance of Core and three Advanced sections, including the failed recovery sequence."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "58c7388df42f81d2ef98abf275d30d9a7c29f7c3",
+    "path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/58c7388df42f81d2ef98abf275d30d9a7c29f7c3/models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md"
+  },
+  "source": {
+    "path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/website-publication.json",
+    "sha256": "8508655db65be56d95105109a5d704c8bcbde215c13f853465337eeaea47f49a",
+    "commit": "58c7388df42f81d2ef98abf275d30d9a7c29f7c3"
+  },
+  "body_source": {
+    "path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md",
+    "sha256": "50471d5a2c5ac0e88c6c175eda715a59019b0b7e2e8b02646c951eed0d247472",
+    "commit": "58c7388df42f81d2ef98abf275d30d9a7c29f7c3"
+  }
+}

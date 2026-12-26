@@ -2345,8 +2345,8 @@
     },
     {
       "model_id": "ling-3.2-air",
-      "display_name": "Ling-3.2-Air SQ-96",
-      "vendor": "inclusionAI (Ant Group) / Strata",
+      "display_name": "Ling-3.2-Air",
+      "vendor": "inclusionAI (Ant Group)",
       "weight": 71,
       "aliases": [
         "ling-3.2-air",
@@ -2370,13 +2370,15 @@
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
-          "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22"
+          "ling-3.2-air-sq-96-r9700-hip-tier-c-16k-off-2026-12-22",
+          "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25"
         ],
         "event_ids": [
-          "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22"
+          "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
+          "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25"
         ]
       },
-      "context_summary": "Configured 16,384-token tier-C NVMe-backed slot; eight Practical Context checkpoints passed up to 8,165 rendered tokens plus 4,096 reserve. Full-window usefulness and attempt-bound performance memory are not established."
+      "context_summary": "Strata SQ-96 and experimental Maya-S both use 16,384 configured positions with an eight-position margin. Both passed eight Practical Context checks. Full-window usefulness is not established; Advanced Long Context was deferred on Maya-S."
     }
   ],
   "profiles": [
@@ -5116,9 +5118,85 @@
         "published_date": "2026-12-22",
         "note": "Profile revision 9d6e2a08071690bfb93fd51862ee0c96030fbcdb0d37f00962c8b151e9ac3969."
       }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "ling-3.2-air",
+      "model_display_name": "Ling-3.2-Air",
+      "profile_id": "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+      "profile_display_name": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH",
+      "runtime_family": "Project Maya (HIP; experimental memory placement and corrected native frontend)",
+      "runtime_version": "v1.2.39 cc01646f2ce1cc27e4587415f3d645723b469714 with local changes; engine SHA-256 d5aca5f3f603db8a621bab19fcc7135c587512b28d5b49ada3264249a857dad9",
+      "artifact": "peasantsmith/Ling-3.2-air-Maya-GGUF; Ling-3.2-air-Maya-S-IQ2_XXS.gguf; revision 55c2cdbbe76c02aaf2cb88d7a8e247a9c94a6e3f; 36,912,008,640 bytes; SHA-256 9fed99fc3beff053b96f8ef1cc40bb1b1cf926e201a121803d38f7927f60dd74",
+      "artifact_precision": "Maya-S IQ2_XXS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / HIP",
+      "deployment_topology": "One 16,384-position slot (16,376 usable), FP16 KV, HIGH greedy, seed 42. Concentrated placement and direct staged loading: 17,840 GPU / 2,640 unique host / zero SSD expert slots; 6 GiB host expert cap. Local tool-result association correction. No speculation or vision.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/ling-3.2-air/profiles/ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+      "event_ids": [
+        "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-26",
+        "note": "Profile revision be0cf749d3f3f29b87fc287cc6dc31c88e36015cf7c35c65237416b6b37a30af. Tested local modifications, not stock Maya."
+      }
     }
   ],
   "records": [
+    {
+      "slug": "eval-ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+      "event_date": "2026-12-25",
+      "event_id": "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+      "event_type": "welp-recharacterization",
+      "model_id": "ling-3.2-air",
+      "profile_id": "ling-3.2-air-maya-s-e-r9700-hip-greedy-on-2026-12-25",
+      "event_title": "Ling-3.2-Air Maya-S IQ2_XXS: experimental R9700 HIP Core, Advanced Reasoning, Coding and Tool Use",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "record_date": "2026-12-26",
+      "profile_name": "Maya-S IQ2_XXS: experimental Project Maya v1.2.39 / R9700 HIP 16K HIGH",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / HIP",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Experimental Maya HIP 16K HIGH: Core 55/59, both performance workloads complete. Advanced Reasoning 3/3, Coding 3/3, Tool Use 2/3 (recovery sequence failed). Advanced Long Context deferred.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-26",
+        "campaign": "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "50471d5a2c5ac0e88c6c175eda715a59019b0b7e2e8b02646c951eed0d247472",
+        "note": "Manifest-bound owner acceptance of Core and three Advanced sections, including the failed recovery sequence."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "58c7388df42f81d2ef98abf275d30d9a7c29f7c3",
+        "path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/58c7388df42f81d2ef98abf275d30d9a7c29f7c3/models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md"
+      },
+      "source": {
+        "path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/website-publication.json",
+        "sha256": "8508655db65be56d95105109a5d704c8bcbde215c13f853465337eeaea47f49a",
+        "commit": "58c7388df42f81d2ef98abf275d30d9a7c29f7c3"
+      },
+      "body_source": {
+        "path": "models/ling-3.2-air/events/ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25/REPORT.md",
+        "sha256": "50471d5a2c5ac0e88c6c175eda715a59019b0b7e2e8b02646c951eed0d247472",
+        "commit": "58c7388df42f81d2ef98abf275d30d9a7c29f7c3"
+      }
+    },
     {
       "slug": "eval-inkling-2-mini-maya-r9700-association-2026-12-23",
       "event_id": "inkling-2-mini-maya-r9700-association-2026-12-23",
@@ -13229,6 +13307,7 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
     "inkling-2-mini-maya-r9700-association-2026-12-23",
     "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",
     "qwen4-35b-a3b-r9700-vulkan-b13006-dio-cpu-32k-2026-12-05",
