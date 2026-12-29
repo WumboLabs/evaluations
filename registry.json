@@ -2379,6 +2379,36 @@
         ]
       },
       "context_summary": "Strata SQ-96 and experimental Maya-S both use 16,384 configured positions with an eight-position margin. Both passed eight Practical Context checks. Full-window usefulness is not established; Advanced Long Context was deferred on Maya-S."
+    },
+    {
+      "model_id": "nemochonk-nano-gsq-rco",
+      "display_name": "Mistral 5 Nano Preview (GSQ-RCO)",
+      "vendor": "Mistral AI / NVIDIA",
+      "weight": 72,
+      "website_slug": "nemochonk-nano-gsq-rco",
+      "website_url": "https://wumbolabs.dev/evaluations/nemochonk-nano-gsq-rco/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+        "capabilities": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+        "serving-profile": null,
+        "specialized": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+        "practical-use": null,
+        "context": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+        "reliability": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27"
+        ],
+        "event_ids": [
+          "nemochonk-nano-gsq-rco-r9700-vulkan-batch19"
+        ]
+      },
+      "context_summary": "Practical Context 7/8 on tested geometries. The configured 16,384-token slot is not a verified useful context maximum."
     }
   ],
   "profiles": [
@@ -5141,6 +5171,54 @@
         "kind": "native",
         "published_date": "2026-12-26",
         "note": "Profile revision be0cf749d3f3f29b87fc287cc6dc31c88e36015cf7c35c65237416b6b37a30af. Tested local modifications, not stock Maya."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemochonk-nano-gsq-rco",
+      "model_display_name": "Mistral 5 Nano Preview (GSQ-RCO)",
+      "profile_id": "nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27",
+      "profile_display_name": "GSQ-RCO IQ2_XXS LOW: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b13735-fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "artifact": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF; NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ2_XXS.gguf; revision e91443894077fb5c48c426c242fe05e277bf9137; 28141301344 bytes; SHA-256 b989bc6f1353aae89e4678e8c46031fb3d699c4a245674e8d875a4c1f46b7906",
+      "artifact_precision": "IQ2_XXS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 16,384-token slot; FP16 K/V; native LOW reasoning; text only; all transformer layers on GPU; no draft or speculation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemochonk-nano-gsq-rco/profiles/nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27",
+      "event_ids": [
+        "nemochonk-nano-gsq-rco-r9700-vulkan-batch19"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "note": "Profile revision f18f72c20b01652e669fb5d81dff2320aadae4180b4ff30b1b76eae98bfddde1."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "model_display_name": "Mistral 5 Nano Preview",
+      "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-b13735-on-2026-12-29",
+      "profile_display_name": "UD-IQ2_XXS LOW: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b13735-fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "artifact": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF; NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf; revision 230bd63684ec5070de38c6feecec8ce2767de429; 26760020512 bytes; SHA-256 72a642e0b534291b6af359d08813d31d674d33cd0c5312ee035c0dc081b55839",
+      "artifact_precision": "UD-IQ2_XXS",
+      "hardware_scope": "AMD Radeon AI PRO R9700 / Vulkan",
+      "deployment_topology": "One 16,384-token slot; FP16 K/V; native LOW reasoning; text only; all transformer layers on GPU; no draft or speculation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemochonk-nano-95b-a7b-preview/profiles/nemochonk-nano-95b-a7b-preview-r9700-vulkan-b13735-on-2026-12-29",
+      "event_ids": [
+        "nemochonk-nano-ud-b13735-v5-match"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "note": "Profile revision 9957dd1ed8957a032360b43aacea1cb0c39fc29ce312780f85a4e3b9cd0ea785."
       }
     }
   ],
@@ -12398,6 +12476,110 @@
         "sha256": "15eeecfa42d31efd0d6e034aee4332145795b5e7e1b0efd209466bea7713a23e",
         "commit": "294c99229b02d120de368bc31780c815c6e12434"
       }
+    },
+    {
+      "slug": "eval-nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+      "event_id": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+      "event_type": "welp-recharacterization",
+      "event_title": "Mistral 5 Nano Preview: GSQ-RCO IQ2_XXS on Vulkan b13735",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-27",
+      "record_date": "2026-12-27",
+      "model_id": "nemochonk-nano-gsq-rco",
+      "profile_id": "nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27",
+      "profile_name": "GSQ-RCO IQ2_XXS LOW: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 54 PASS / 5 FAIL; both performance workloads complete. Advanced Coding and Advanced Tool Use each passed 3/3. Optional coding profile; no overall capability gain over matched Unsloth.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "campaign": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "24c7b5a4bcec5f6e22b00f9236f501876eb2fe759fa031a7f3ba49d9d37226a0",
+        "note": "Manifest-bound acceptance of Core /5, Advanced Coding /2 and Advanced Tool Use /1."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+        "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/cc24124d764dd09c99bd4e2e5892f34cf104d426/models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/REPORT.md"
+      },
+      "source": {
+        "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/website-publication.json",
+        "sha256": "6cf7d49d82a096cce0c1b28ce27560d61e5042001d459d440ae12131e806f505",
+        "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426"
+      },
+      "body_source": {
+        "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/REPORT.md",
+        "sha256": "24c7b5a4bcec5f6e22b00f9236f501876eb2fe759fa031a7f3ba49d9d37226a0",
+        "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426"
+      }
+    },
+    {
+      "slug": "eval-nemochonk-nano-ud-b13735-v5-match",
+      "event_id": "nemochonk-nano-ud-b13735-v5-match",
+      "event_type": "welp-recharacterization",
+      "event_title": "Mistral 5 Nano Preview: Unsloth UD-IQ2_XXS on b13735 and matched comparison",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "event_date": "2026-12-29",
+      "record_date": "2026-12-29",
+      "model_id": "nemochonk-nano-95b-a7b-preview",
+      "profile_id": "nemochonk-nano-95b-a7b-preview-r9700-vulkan-b13735-on-2026-12-29",
+      "profile_name": "UD-IQ2_XXS LOW: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+      "profile_status": "current",
+      "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Core: 54 PASS / 5 FAIL; both performance workloads complete. Advanced Coding and Advanced Tool Use each passed 3/3. Matched stacks tied on capability; Unsloth used less storage and returned tool responses faster in aggregate.",
+      "welp_status": "NOT_ASSIGNED",
+      "authoring": "generated",
+      "event_path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match",
+      "publication_state": "published",
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "campaign": "nemochonk-nano-ud-b13735-v5-match",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "93f020d7dc4c6f561676fa4975ea816a42f8fbbbbe0ec9f4d9918a578b480c5a",
+        "note": "Manifest-bound acceptance of Core /5, Advanced Coding /2 and Advanced Tool Use /1."
+      },
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+        "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/cc24124d764dd09c99bd4e2e5892f34cf104d426/models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match/REPORT.md"
+      },
+      "source": {
+        "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match/website-publication.json",
+        "sha256": "10c6eec85a5f58aa9e466577e468c4aca28ca11211c6295d62cb3226e32e54ad",
+        "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426"
+      },
+      "body_source": {
+        "path": "models/nemochonk-nano-95b-a7b-preview/events/nemochonk-nano-ud-b13735-v5-match/REPORT.md",
+        "sha256": "93f020d7dc4c6f561676fa4975ea816a42f8fbbbbe0ec9f4d9918a578b480c5a",
+        "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426"
+      }
     }
   ],
   "shared_events": [
@@ -13307,6 +13489,8 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "nemochonk-nano-ud-b13735-v5-match",
+    "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
     "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
     "inkling-2-mini-maya-r9700-association-2026-12-23",
     "ling-3-2-air-strata-r9700-ordinary-core-2026-12-22",

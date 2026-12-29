@@ -1,0 +1,30 @@
+{
+  "model_id": "nemochonk-nano-gsq-rco",
+  "display_name": "Mistral 5 Nano Preview (GSQ-RCO)",
+  "vendor": "Mistral AI / NVIDIA",
+  "weight": 72,
+  "website_slug": "nemochonk-nano-gsq-rco",
+  "website_url": "https://wumbolabs.dev/evaluations/nemochonk-nano-gsq-rco/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+    "capabilities": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+    "serving-profile": null,
+    "specialized": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+    "practical-use": null,
+    "context": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+    "reliability": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27"
+    ],
+    "event_ids": [
+      "nemochonk-nano-gsq-rco-r9700-vulkan-batch19"
+    ]
+  },
+  "context_summary": "Practical Context 7/8 on tested geometries. The configured 16,384-token slot is not a verified useful context maximum."
+}

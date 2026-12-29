@@ -4,7 +4,7 @@
 
 | Model | Classification | Profiles | Events | Website |
 |---|---|---:|---:|---|
-| [Mistral 5 Nano Preview](models/nemochonk-nano-95b-a7b-preview/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemochonk-nano-95b-a7b-preview/) |
+| [Mistral 5 Nano Preview](models/nemochonk-nano-95b-a7b-preview/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nemochonk-nano-95b-a7b-preview/) |
 | [Nanbeige4.3-3B](models/nanbeige4.3-3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nanbeige4-3-3b/) |
 | [IBM Granite 4.2 3B](models/granite-4.2-3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-2-3b/) |
 | [Tiiny OpenFrogNano-4B Round 2](models/openfrognano-4b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/openfrognano-4b/) |
@@ -78,3 +78,4 @@
 | [Muse Glimmer 1.5-30B](models/muse-glimmer-1.5-30b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-1-5-30b/) |
 | [NVIDIA Nemotron Cascade-3-30B-A3B](models/nemotron-labs-cascade-3-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/) |
 | [Ling-3.2-Air](models/ling-3.2-air/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/ling-3.2-air/) |
+| [Mistral 5 Nano Preview (GSQ-RCO)](models/nemochonk-nano-gsq-rco/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemochonk-nano-gsq-rco/) |

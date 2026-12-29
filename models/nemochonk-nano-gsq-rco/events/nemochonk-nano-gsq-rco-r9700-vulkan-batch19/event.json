@@ -1,0 +1,52 @@
+{
+  "slug": "eval-nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+  "event_id": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+  "event_type": "welp-recharacterization",
+  "event_title": "Mistral 5 Nano Preview: GSQ-RCO IQ2_XXS on Vulkan b13735",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "event_date": "2026-12-27",
+  "record_date": "2026-12-27",
+  "model_id": "nemochonk-nano-gsq-rco",
+  "profile_id": "nemochonk-nano-gsq-rco-r9700-vulkan-on-2026-12-27",
+  "profile_name": "GSQ-RCO IQ2_XXS LOW: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+  "profile_status": "current",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Core: 54 PASS / 5 FAIL; both performance workloads complete. Advanced Coding and Advanced Tool Use each passed 3/3. Optional coding profile; no overall capability gain over matched Unsloth.",
+  "welp_status": "NOT_ASSIGNED",
+  "authoring": "generated",
+  "event_path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+  "publication_state": "published",
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-29",
+    "campaign": "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "24c7b5a4bcec5f6e22b00f9236f501876eb2fe759fa031a7f3ba49d9d37226a0",
+    "note": "Manifest-bound acceptance of Core /5, Advanced Coding /2 and Advanced Tool Use /1."
+  },
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426",
+    "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/cc24124d764dd09c99bd4e2e5892f34cf104d426/models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/REPORT.md"
+  },
+  "source": {
+    "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/website-publication.json",
+    "sha256": "6cf7d49d82a096cce0c1b28ce27560d61e5042001d459d440ae12131e806f505",
+    "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426"
+  },
+  "body_source": {
+    "path": "models/nemochonk-nano-gsq-rco/events/nemochonk-nano-gsq-rco-r9700-vulkan-batch19/REPORT.md",
+    "sha256": "24c7b5a4bcec5f6e22b00f9236f501876eb2fe759fa031a7f3ba49d9d37226a0",
+    "commit": "cc24124d764dd09c99bd4e2e5892f34cf104d426"
+  }
+}
