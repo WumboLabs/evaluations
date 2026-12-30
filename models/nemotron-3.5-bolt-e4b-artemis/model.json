@@ -1,0 +1,30 @@
+{
+  "model_id": "nemotron-3.5-bolt-e4b-artemis",
+  "display_name": "Nemotron 3.5 Bolt E4B Artemis",
+  "vendor": "NVIDIA / TurinTech AI",
+  "weight": 73,
+  "website_slug": "nemotron-3-5-bolt-e4b-artemis",
+  "website_url": "https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b-artemis/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "capabilities": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "serving-profile": null,
+    "specialized": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "practical-use": null,
+    "context": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "reliability": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29"
+    ],
+    "event_ids": [
+      "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+    ]
+  },
+  "context_summary": "The eight Practical Context prompts occupied 3,042 (twice), 4,054 (twice), 6,099, 8,111 (twice) and 8,161 positions. All passed. A 16,384-position configuration is not a demonstrated useful-context maximum."
+}

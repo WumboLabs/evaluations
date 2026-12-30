@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-29",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+  "event_type": "welp-recharacterization",
+  "model_id": "nemotron-3.5-bolt-e4b",
+  "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "slug": "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+  "event_title": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+  "profile_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Text Core /2: 45/58 capabilities passed, 13 failed. Both performance workloads complete. Advanced Coding /2: 3/3. Native tool execution not qualified.",
+  "authoring": "generated",
+  "event_path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+    "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+    "sha256": "e2c9c472d275ddaa10a1ad1e9b04a635fa6f74e23831349afc912aef7e84604f",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+  },
+  "source": {
+    "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+    "sha256": "169d572316d25a60a52a556d63f02e9f757893294696e64c194ac8d1a195a510",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-29",
+    "campaign": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "e2c9c472d275ddaa10a1ad1e9b04a635fa6f74e23831349afc912aef7e84604f",
+    "note": "Text Core /2 and Advanced Coding /2 only."
+  }
+}

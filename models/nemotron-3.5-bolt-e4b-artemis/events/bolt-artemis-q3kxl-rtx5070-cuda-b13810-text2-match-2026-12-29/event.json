@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-29",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+  "event_type": "welp-recharacterization",
+  "model_id": "nemotron-3.5-bolt-e4b-artemis",
+  "profile_id": "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "slug": "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+  "event_title": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+  "profile_name": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Text Core /2: 47/58 capabilities passed, 11 failed. Both performance workloads complete. Advanced Coding /2: 3/3. Native tool execution not qualified.",
+  "authoring": "generated",
+  "event_path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+    "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+    "sha256": "595067379be4fa98d7fe4a3da06825e18b83bc0a62869c107b99935e0aebfc1f",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+  },
+  "source": {
+    "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+    "sha256": "a41df1814cc93ae975e15b66b6eba75a4dfccff5b4a120f2f51064e7c2b07f0a",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-29",
+    "campaign": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "595067379be4fa98d7fe4a3da06825e18b83bc0a62869c107b99935e0aebfc1f",
+    "note": "Text Core /2 and Advanced Coding /2 only."
+  }
+}

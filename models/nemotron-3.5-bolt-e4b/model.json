@@ -10,20 +10,20 @@
     "protocol-development": null,
     "model-classification": null,
     "localmaxxing": null,
-    "performance": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
-    "capabilities": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "performance": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "capabilities": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
     "serving-profile": null,
-    "specialized": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "specialized": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
     "practical-use": null,
-    "context": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
-    "reliability": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+    "context": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "reliability": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
     "recommended_profile_id": null,
     "classification": null,
     "profile_ids": [
-      "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+      "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29"
     ],
     "event_ids": [
-      "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+      "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29"
     ]
   },
   "context_summary": "All six controlled Family A context checks and both Multi-Document checks passed. The 16,384-token configured capacity is not a validated useful-context default."

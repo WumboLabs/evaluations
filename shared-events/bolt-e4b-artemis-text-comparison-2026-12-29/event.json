@@ -1,0 +1,61 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-29",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "slug": "bolt-e4b-artemis-text-comparison-2026-12-29",
+  "event_id": "bolt-e4b-artemis-text-comparison-2026-12-29",
+  "shared_event_id": "bolt-e4b-artemis-text-comparison-2026-12-29",
+  "event_type": "follow-up",
+  "event_title": "Bolt E4B: what did Artemis compression change?",
+  "profile_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "performance"
+  ],
+  "headline": "Artemis saved 31.74% on disk and 168 MiB in sampled GPU occupancy. None of the earlier reasoning or reliability misses was recovered by Artemis alone.",
+  "authoring": "hand-authored",
+  "related_model_ids": [
+    "nemotron-3.5-bolt-e4b",
+    "nemotron-3.5-bolt-e4b-artemis"
+  ],
+  "related_profile_ids": [
+    "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+    "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29"
+  ],
+  "shared_model_notes": {
+    "nemotron-3.5-bolt-e4b-artemis": "Artemis passed 47/58 vs 45/58 for NVIDIA. Both passed 14/20 reliability checks and 3/3 Advanced Coding tasks."
+  },
+  "website_attribution": {
+    "model_id": "nemotron-3.5-bolt-e4b",
+    "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-29",
+    "report_role": "Paired analysis of two accepted deployments; not an additional run.",
+    "campaigns": [
+      "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+    ],
+    "published_report_sha256": "33f001d83e7ff9951db0b5bae31599cbae3d0458cc5646b2f1d8492016047e0d"
+  },
+  "event_path": "shared-events/bolt-e4b-artemis-text-comparison-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+    "path": "shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md",
+    "sha256": "33f001d83e7ff9951db0b5bae31599cbae3d0458cc5646b2f1d8492016047e0d",
+    "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+  }
+}

@@ -4,6 +4,36 @@
   "description": "Canonical public WumboLabs model/profile/event evidence registry. Website datasets and Markdown indexes are deterministic derivatives. Repository topology is not scientific identity.",
   "models": [
     {
+      "model_id": "nemotron-3.5-bolt-e4b-artemis",
+      "display_name": "Nemotron 3.5 Bolt E4B Artemis",
+      "vendor": "NVIDIA / TurinTech AI",
+      "weight": 73,
+      "website_slug": "nemotron-3-5-bolt-e4b-artemis",
+      "website_url": "https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b-artemis/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "capabilities": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "serving-profile": null,
+        "specialized": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "practical-use": null,
+        "context": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "reliability": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29"
+        ],
+        "event_ids": [
+          "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+        ]
+      },
+      "context_summary": "The eight Practical Context prompts occupied 3,042 (twice), 4,054 (twice), 6,099, 8,111 (twice) and 8,161 positions. All passed. A 16,384-position configuration is not a demonstrated useful-context maximum."
+    },
+    {
       "model_id": "nemochonk-nano-95b-a7b-preview",
       "display_name": "Mistral 5 Nano Preview",
       "vendor": "Mistral AI / NVIDIA",
@@ -1411,20 +1441,20 @@
         "protocol-development": null,
         "model-classification": null,
         "localmaxxing": null,
-        "performance": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
-        "capabilities": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "performance": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "capabilities": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
         "serving-profile": null,
-        "specialized": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "specialized": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
         "practical-use": null,
-        "context": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
-        "reliability": "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27",
+        "context": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "reliability": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
         "recommended_profile_id": null,
         "classification": null,
         "profile_ids": [
-          "nemotron-3.5-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+          "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29"
         ],
         "event_ids": [
-          "nemotron35-bolt-e4b-rtx5070-cuda-off-2026-11-27"
+          "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29"
         ]
       },
       "context_summary": "All six controlled Family A context checks and both Multi-Document checks passed. The 16,384-token configured capacity is not a validated useful-context default."
@@ -5220,9 +5250,163 @@
         "published_date": "2026-12-29",
         "note": "Profile revision 9957dd1ed8957a032360b43aacea1cb0c39fc29ce312780f85a4e3b9cd0ea785."
       }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "model_display_name": "Nemotron 3.5 Bolt E4B",
+      "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "profile_display_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b13810-2bbde6cd123cb9e344cb7fe4f58746c7f28a204d",
+      "artifact": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB; Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf; revision 1db54d5b12533ff1bcaa8e42cf4c667988a1f1be; 6180446208 bytes; SHA-256 c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "One 16,384-position slot; FP16 K/V; FlashAttention; reasoning OFF; text only; no speculative decoding. GPU layers with host embedding mappings.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemotron-3.5-bolt-e4b/profiles/nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "event_ids": [
+        "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "bolt-e4b-artemis-text-comparison-2026-12-29"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "note": "Frozen profile 13d6b56a3623ee0d6726bc7823a3ebb9834d70eb06f8fcb862be9c96bdde241b."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "nemotron-3.5-bolt-e4b-artemis",
+      "model_display_name": "Nemotron 3.5 Bolt E4B Artemis",
+      "profile_id": "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "profile_display_name": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b13810-2bbde6cd123cb9e344cb7fe4f58746c7f28a204d",
+      "artifact": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF; Nemotron-3.5-Bolt-E4B-Artemis-Q3_K_XL.gguf; revision 05bdadeeeab4678c065cf425ba7368c56f5dd224; 4218776576 bytes; SHA-256 2f6b97cae43c795d95b2047f1963f536cba332bf17a3ff384c994206aa0b4bd7",
+      "artifact_precision": "Q3_K_XL",
+      "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+      "deployment_topology": "One 16,384-position slot; FP16 K/V; FlashAttention; reasoning OFF; text only; no speculative decoding. GPU layers with host embedding mappings.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/nemotron-3.5-bolt-e4b-artemis/profiles/nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "event_ids": [
+        "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "bolt-e4b-artemis-text-comparison-2026-12-29"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "note": "Frozen profile 3eef0ca7e8ea0c2a54984e3023f2dd248737adfb2d4ab255333f01803f12db5d."
+      }
     }
   ],
   "records": [
+    {
+      "event_date": "2026-12-29",
+      "record_date": "2026-12-29",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "event_id": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "event_type": "welp-recharacterization",
+      "model_id": "nemotron-3.5-bolt-e4b-artemis",
+      "profile_id": "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "slug": "eval-bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "event_title": "Nemotron 3.5 Bolt E4B: TurinTech Artemis Q3_K_XL on RTX 5070",
+      "profile_name": "TurinTech Artemis Q3_K_XL OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Text Core /2: 47/58 capabilities passed, 11 failed. Both performance workloads complete. Advanced Coding /2: 3/3. Native tool execution not qualified.",
+      "authoring": "generated",
+      "event_path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+        "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+        "sha256": "595067379be4fa98d7fe4a3da06825e18b83bc0a62869c107b99935e0aebfc1f",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+      },
+      "source": {
+        "path": "models/nemotron-3.5-bolt-e4b-artemis/events/bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+        "sha256": "a41df1814cc93ae975e15b66b6eba75a4dfccff5b4a120f2f51064e7c2b07f0a",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "campaign": "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "595067379be4fa98d7fe4a3da06825e18b83bc0a62869c107b99935e0aebfc1f",
+        "note": "Text Core /2 and Advanced Coding /2 only."
+      }
+    },
+    {
+      "event_date": "2026-12-29",
+      "record_date": "2026-12-29",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "event_id": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "event_type": "welp-recharacterization",
+      "model_id": "nemotron-3.5-bolt-e4b",
+      "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+      "slug": "eval-bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "event_title": "Nemotron 3.5 Bolt E4B: NVIDIA Q4_K_M on RTX 5070",
+      "profile_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Text Core /2: 45/58 capabilities passed, 13 failed. Both performance workloads complete. Advanced Coding /2: 3/3. Native tool execution not qualified.",
+      "authoring": "generated",
+      "event_path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+        "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/REPORT.md",
+        "sha256": "e2c9c472d275ddaa10a1ad1e9b04a635fa6f74e23831349afc912aef7e84604f",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+      },
+      "source": {
+        "path": "models/nemotron-3.5-bolt-e4b/events/bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29/website-publication.json",
+        "sha256": "169d572316d25a60a52a556d63f02e9f757893294696e64c194ac8d1a195a510",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "campaign": "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "e2c9c472d275ddaa10a1ad1e9b04a635fa6f74e23831349afc912aef7e84604f",
+        "note": "Text Core /2 and Advanced Coding /2 only."
+      }
+    },
     {
       "slug": "eval-ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",
       "event_date": "2026-12-25",
@@ -12739,6 +12923,67 @@
         "path": "shared-events/practical-use-comparison-2026-07-04/REPORT.md",
         "basis": "Published Runs and Runtime tables identify the named artifacts and llama.cpp surface; mapped to existing profile IDs without changing measurements or display precedence."
       }
+    },
+    {
+      "event_date": "2026-12-29",
+      "record_date": "2026-12-29",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "slug": "bolt-e4b-artemis-text-comparison-2026-12-29",
+      "event_id": "bolt-e4b-artemis-text-comparison-2026-12-29",
+      "shared_event_id": "bolt-e4b-artemis-text-comparison-2026-12-29",
+      "event_type": "follow-up",
+      "event_title": "Bolt E4B: what did Artemis compression change?",
+      "profile_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "performance"
+      ],
+      "headline": "Artemis saved 31.74% on disk and 168 MiB in sampled GPU occupancy. None of the earlier reasoning or reliability misses was recovered by Artemis alone.",
+      "authoring": "hand-authored",
+      "related_model_ids": [
+        "nemotron-3.5-bolt-e4b",
+        "nemotron-3.5-bolt-e4b-artemis"
+      ],
+      "related_profile_ids": [
+        "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+        "nemotron-3.5-bolt-e4b-artemis-rtx5070-cuda-b13810-text2-off-2026-12-29"
+      ],
+      "shared_model_notes": {
+        "nemotron-3.5-bolt-e4b-artemis": "Artemis passed 47/58 vs 45/58 for NVIDIA. Both passed 14/20 reliability checks and 3/3 Advanced Coding tasks."
+      },
+      "website_attribution": {
+        "model_id": "nemotron-3.5-bolt-e4b",
+        "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-29",
+        "report_role": "Paired analysis of two accepted deployments; not an additional run.",
+        "campaigns": [
+          "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+          "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29"
+        ],
+        "published_report_sha256": "33f001d83e7ff9951db0b5bae31599cbae3d0458cc5646b2f1d8492016047e0d"
+      },
+      "event_path": "shared-events/bolt-e4b-artemis-text-comparison-2026-12-29",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082",
+        "path": "shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/6be1f879e0ff9d5f835c4d0eb061ace921523082/shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md"
+      },
+      "body_source": {
+        "path": "shared-events/bolt-e4b-artemis-text-comparison-2026-12-29/REPORT.md",
+        "sha256": "33f001d83e7ff9951db0b5bae31599cbae3d0458cc5646b2f1d8492016047e0d",
+        "commit": "6be1f879e0ff9d5f835c4d0eb061ace921523082"
+      }
     }
   ],
   "legacy_sources": [
@@ -13489,6 +13734,9 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "bolt-artemis-q3kxl-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "bolt-e4b-artemis-text-comparison-2026-12-29",
     "nemochonk-nano-ud-b13735-v5-match",
     "nemochonk-nano-gsq-rco-r9700-vulkan-batch19",
     "ling-3-2-air-maya-s-e16-high-r9700-core-2026-12-25",

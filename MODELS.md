@@ -4,6 +4,7 @@
 
 | Model | Classification | Profiles | Events | Website |
 |---|---|---:|---:|---|
+| [Nemotron 3.5 Bolt E4B Artemis](models/nemotron-3.5-bolt-e4b-artemis/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b-artemis/) |
 | [Mistral 5 Nano Preview](models/nemochonk-nano-95b-a7b-preview/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nemochonk-nano-95b-a7b-preview/) |
 | [Nanbeige4.3-3B](models/nanbeige4.3-3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nanbeige4-3-3b/) |
 | [IBM Granite 4.2 3B](models/granite-4.2-3b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/granite-4-2-3b/) |
@@ -46,7 +47,7 @@
 | [Nanbeige4.2-3B](models/nanbeige4.2-3b/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/nanbeige4-2-3b/) |
 | [Muse Glimmer 30B](models/muse-glimmer-30b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/muse-glimmer-30b/) |
 | [Devstral Small 2 24B](models/devstral-small-2-24b-instruct-2512/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/devstral-small-2-24b-instruct-2512/) |
-| [Nemotron 3.5 Bolt E4B](models/nemotron-3.5-bolt-e4b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b/) |
+| [Nemotron 3.5 Bolt E4B](models/nemotron-3.5-bolt-e4b/) | No model-level classification published | 2 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-3-5-bolt-e4b/) |
 | [Gemma 4 31B IT](models/gemma-4-31b-it/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/gemma-4-31b-it/) |
 | [Mellum2.1-12B-A2.5B-Thinking](models/mellum2.1-12b-a2.5b-thinking/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/mellum2-1-12b-a2-5b-thinking/) |
 | [LFM3-1.7B](models/lfm3-1.7b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/lfm3-1-7b/) |

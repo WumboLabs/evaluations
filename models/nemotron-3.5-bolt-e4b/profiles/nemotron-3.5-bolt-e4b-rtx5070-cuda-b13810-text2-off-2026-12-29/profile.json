@@ -1,0 +1,25 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "nemotron-3.5-bolt-e4b",
+  "model_display_name": "Nemotron 3.5 Bolt E4B",
+  "profile_id": "nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "profile_display_name": "NVIDIA Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b13810-2bbde6cd123cb9e344cb7fe4f58746c7f28a204d",
+  "artifact": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB; Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf; revision 1db54d5b12533ff1bcaa8e42cf4c667988a1f1be; 6180446208 bytes; SHA-256 c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "One 16,384-position slot; FP16 K/V; FlashAttention; reasoning OFF; text only; no speculative decoding. GPU layers with host embedding mappings.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/nemotron-3.5-bolt-e4b/profiles/nemotron-3.5-bolt-e4b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "event_ids": [
+    "bolt-nvidia-q4km-rtx5070-cuda-b13810-text2-match-2026-12-29",
+    "bolt-e4b-artemis-text-comparison-2026-12-29"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-29",
+    "note": "Frozen profile 13d6b56a3623ee0d6726bc7823a3ebb9834d70eb06f8fcb862be9c96bdde241b."
+  }
+}
