@@ -1,0 +1,71 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-30",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA · AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "slug": "text-core-recovery-a-comparison-2026-12-29",
+  "event_id": "text-core-recovery-a-comparison-2026-12-29",
+  "shared_event_id": "text-core-recovery-a-comparison-2026-12-29",
+  "event_type": "follow-up",
+  "event_title": "Text Core Recovery A: four deployments under model-baseline-text/2",
+  "profile_name": "Q4_K_M ON: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Atlantic 27B 1.0 led at 55/58 Text Core /2 (3/3 Coding, 3/3 Reasoning, 2/3 Long Context). Affine-I-9B passed 49/58 (3/3 Reasoning), SmolSwarm-9B 46/58, and Hermes 4 14B 39/58 (3/3 Coding).",
+  "authoring": "hand-authored",
+  "related_model_ids": [
+    "affine-i-9b",
+    "smolswarm-9b",
+    "atlantic-27b-1.0",
+    "hermes-4-14b"
+  ],
+  "related_profile_ids": [
+    "affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29",
+    "smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+    "atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29",
+    "hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29"
+  ],
+  "shared_model_notes": {
+    "affine-i-9b": "Affine-I-9B passed 49/58 Text Core /2, 2/3 Advanced Coding, and 3/3 Advanced Reasoning on RTX 5070 CUDA b13810 (reasoning ON).",
+    "smolswarm-9b": "SmolSwarm-9B passed 46/58 Text Core /2 and 2/3 Advanced Coding on RTX 5070 CUDA b13810 (reasoning OFF).",
+    "hermes-4-14b": "Hermes 4 14B passed 39/58 Text Core /2 and 3/3 Advanced Coding on R9700 Vulkan b13735 (reasoning OFF)."
+  },
+  "website_attribution": {
+    "model_id": "atlantic-27b-1.0",
+    "profile_id": "atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "report_role": "Comparative analysis of four accepted deployments; not an additional run.",
+    "campaigns": [
+      "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+      "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+      "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29"
+    ],
+    "published_report_sha256": "97ca0927bcede6c5b93afb02581bc4413eb55c1e929b43c7b4bcb6bdf3c56ee4"
+  },
+  "event_path": "shared-events/text-core-recovery-a-comparison-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523",
+    "path": "shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md",
+    "sha256": "97ca0927bcede6c5b93afb02581bc4413eb55c1e929b43c7b4bcb6bdf3c56ee4",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  }
+}

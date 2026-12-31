@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-30",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+  "event_type": "welp-recharacterization",
+  "model_id": "affine-i-9b",
+  "profile_id": "affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29",
+  "slug": "eval-affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+  "event_title": "Affine-I-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+  "profile_name": "Q4_K_M ON: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Text Core /2: 49/58 capabilities passed, 9 failed. Both performance workloads complete. Advanced Coding /2: 2/3. Advanced Reasoning /1: 3/3. Native tool execution not qualified.",
+  "authoring": "generated",
+  "event_path": "models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523",
+    "path": "models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+    "sha256": "57dc9c3cdacda18005b7112193625b94d9eabcb6a98de6c363e16d9da25e55dd",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  },
+  "source": {
+    "path": "models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+    "sha256": "11d0a0d4da4eb18ce99d7bc276f3073e0de50cdf63b08e6bf615e2a0a3a8ead1",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "campaign": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "57dc9c3cdacda18005b7112193625b94d9eabcb6a98de6c363e16d9da25e55dd",
+    "note": "Text Core /2, Advanced Coding /2, and Advanced Reasoning /1 only."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model_id": "atlantic-27b-1.0",
+  "display_name": "Atlantic 27B 1.0",
+  "vendor": "krummholz-ai",
+  "weight": 76,
+  "website_slug": "atlantic-27b-1-0",
+  "website_url": "https://wumbolabs.dev/evaluations/atlantic-27b-1-0/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+    "capabilities": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+    "serving-profile": null,
+    "specialized": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+    "practical-use": null,
+    "context": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+    "reliability": "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29"
+    ],
+    "event_ids": [
+      "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2"
+    ]
+  },
+  "context_summary": "All eight Practical Context prompts (3,060–8,169 tokens) passed. Advanced Long Context passed retrieval and synthesis at 6,981 and 7,010 actual tokens; retention failed at 10,400. Configured 16,384 positions is not a demonstrated useful-context maximum."
+}

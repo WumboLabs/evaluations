@@ -1,0 +1,25 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "smolswarm-9b",
+  "model_display_name": "SmolSwarm-9B",
+  "profile_id": "smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "profile_display_name": "Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b13810-2bbde6cd123cb9e344cb7fe4f58746c7f28a204d",
+  "artifact": "HuggingFaceSwarms/SmolSwarm-9B-GGUF; revision 610fb7db8056e97f54ee9ade9e97d038504cda4b; 5680522464 bytes; SHA-256 325e01002d8832098c6ef927afe2831ef1dc217112c166993389a0975ed84a10",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "NVIDIA GeForce RTX 5070 / CUDA",
+  "deployment_topology": "One 16,384-position slot; 33/33 GPU layers; FP16 K/V; FlashAttention; reasoning OFF; text only; no speculative decoding.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "event_ids": [
+    "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "text-core-recovery-a-comparison-2026-12-29"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "note": "Frozen profile 2f9908b114852e3708b84f65424d1d705d7f73c3a90ec555d6a764e42d4c49f3."
+  }
+}

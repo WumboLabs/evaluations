@@ -1,0 +1,30 @@
+{
+  "model_id": "affine-i-9b",
+  "display_name": "Affine-I-9B",
+  "vendor": "ggufvault",
+  "weight": 74,
+  "website_slug": "affine-i-9b",
+  "website_url": "https://wumbolabs.dev/evaluations/affine-i-9b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "capabilities": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "serving-profile": null,
+    "specialized": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "practical-use": null,
+    "context": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "reliability": "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29"
+    ],
+    "event_ids": [
+      "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29"
+    ]
+  },
+  "context_summary": "Qualification rendered eight prompts from 3,054 to 8,164 tokens. Six of eight Practical Context checks passed; both multi-document checks failed. Configured 16,384 positions is not a demonstrated useful-context maximum."
+}

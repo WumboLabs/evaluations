@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-30",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+  "event_type": "welp-recharacterization",
+  "model_id": "hermes-4-14b",
+  "profile_id": "hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29",
+  "slug": "eval-hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+  "event_title": "Hermes 4 14B: Q4_K_M on R9700 Vulkan (Text Core /2)",
+  "profile_name": "Q4_K_M OFF: llama.cpp b13735 / AMD Radeon AI PRO R9700 / Vulkan",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Text Core /2: 39/58 capabilities passed, 19 failed. Both performance workloads complete. Advanced Coding /2: 3/3. Native tool execution not qualified.",
+  "authoring": "generated",
+  "event_path": "models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523",
+    "path": "models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/REPORT.md",
+    "sha256": "989cd090ab63f00bdba77c9a14327b8b7198ccac000ac3a5f110e8195636a6e4",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  },
+  "source": {
+    "path": "models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/website-publication.json",
+    "sha256": "b115ac5a92bd94f8a827d8333d1d4a962f02cdb53e010ebcb6a2a782ea421029",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "campaign": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "989cd090ab63f00bdba77c9a14327b8b7198ccac000ac3a5f110e8195636a6e4",
+    "note": "Text Core /2 and Advanced Coding /2 only."
+  }
+}

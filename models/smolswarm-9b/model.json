@@ -1,0 +1,30 @@
+{
+  "model_id": "smolswarm-9b",
+  "display_name": "SmolSwarm-9B",
+  "vendor": "HuggingFaceSwarms",
+  "weight": 75,
+  "website_slug": "smolswarm-9b",
+  "website_url": "https://wumbolabs.dev/evaluations/smolswarm-9b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "capabilities": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "serving-profile": null,
+    "specialized": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "practical-use": null,
+    "context": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "reliability": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29"
+    ],
+    "event_ids": [
+      "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29"
+    ]
+  },
+  "context_summary": "Qualification rendered eight prompts from 3,052 to 8,170 tokens. Six of eight Practical Context checks passed; both multi-document checks failed. Configured 16,384 positions is not a demonstrated useful-context maximum."
+}

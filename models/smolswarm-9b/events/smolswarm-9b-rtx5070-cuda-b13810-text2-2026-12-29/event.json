@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-29",
+  "record_date": "2026-12-30",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+  "event_type": "welp-recharacterization",
+  "model_id": "smolswarm-9b",
+  "profile_id": "smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+  "slug": "eval-smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+  "event_title": "SmolSwarm-9B: Q4_K_M on RTX 5070 (Text Core /2)",
+  "profile_name": "Q4_K_M OFF: llama.cpp b13810 / NVIDIA GeForce RTX 5070 / CUDA",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "Text Core /2: 46/58 capabilities passed, 12 failed. Both performance workloads complete. Advanced Coding /2: 2/3. Native tool execution not qualified.",
+  "authoring": "generated",
+  "event_path": "models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523",
+    "path": "models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/60b91729d8235b1a83f35592d1caee3882321523/models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md",
+    "sha256": "3936074b4b1c6a6e448df82f9d31c94bf412b63f4539870722efe5a99c0c9739",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  },
+  "source": {
+    "path": "models/smolswarm-9b/events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/website-publication.json",
+    "sha256": "5729835335e0fd1ff6ad47fa1361ddcd530ec8e8f640eb3b01e27e5b81839f31",
+    "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "campaign": "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "3936074b4b1c6a6e448df82f9d31c94bf412b63f4539870722efe5a99c0c9739",
+    "note": "Text Core /2 and Advanced Coding /2 only."
+  }
+}

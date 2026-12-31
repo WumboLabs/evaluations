@@ -1,0 +1,30 @@
+{
+  "model_id": "hermes-4-14b",
+  "display_name": "Hermes 4 14B",
+  "vendor": "NousResearch / bartowski",
+  "weight": 77,
+  "website_slug": "hermes-4-14b",
+  "website_url": "https://wumbolabs.dev/evaluations/hermes-4-14b/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+    "capabilities": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+    "serving-profile": null,
+    "specialized": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+    "practical-use": null,
+    "context": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+    "reliability": "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29"
+    ],
+    "event_ids": [
+      "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29"
+    ]
+  },
+  "context_summary": "Qualification rendered eight prompts from 3,055 to 8,160 tokens. One of eight Practical Context checks passed; five family-A checks failed strict response form despite retrieval and both multi-document checks failed. Configured 16,384 positions is not a demonstrated useful-context maximum."
+}
