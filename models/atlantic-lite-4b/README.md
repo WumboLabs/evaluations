@@ -6,7 +6,7 @@
 
 **Recommended profile:** Not assigned; a tested profile is not automatically a recommendation
 
-**Context:** Practical Context 7/8, with 3,054–8,168 rendered tokens. Configured capacity is not a demonstrated useful maximum.
+**Context:** Practical Context 7/8, with 3,054–8,168 rendered tokens. Configured capacity is not a demonstrated useful maximum. Report erratum: the list marked sorted places 8,135 before 8,134. Both measurements are correct.
 
 [Human-facing Evaluation](https://wumbolabs.dev/evaluations/atlantic-lite-4b/)
 

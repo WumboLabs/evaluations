@@ -2618,7 +2618,7 @@
           "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30"
         ]
       },
-      "context_summary": "Practical Context 7/8, with 3,054\u20138,168 rendered tokens. Configured capacity is not a demonstrated useful maximum."
+      "context_summary": "Practical Context 7/8, with 3,054\u20138,168 rendered tokens. Configured capacity is not a demonstrated useful maximum. Report erratum: the list marked sorted places 8,135 before 8,134. Both measurements are correct."
     },
     {
       "model_id": "mistral-small-3.2-24b-instruct-2506",
@@ -2648,7 +2648,7 @@
           "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
         ]
       },
-      "context_summary": "Practical Context 6/8, with 3,054\u20138,160 rendered tokens. Configured capacity is not a demonstrated useful maximum."
+      "context_summary": "Practical Context 6/8, with 3,054\u20138,160 rendered tokens. Configured capacity is not a demonstrated useful maximum. Report erratum: the list marked sorted places 8,135 before 8,134. Both measurements are correct."
     }
   ],
   "profiles": [

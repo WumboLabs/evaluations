@@ -6,7 +6,7 @@
 
 **Recommended profile:** Not assigned; a tested profile is not automatically a recommendation
 
-**Context:** Practical Context 6/8, with 3,054–8,160 rendered tokens. Configured capacity is not a demonstrated useful maximum.
+**Context:** Practical Context 6/8, with 3,054–8,160 rendered tokens. Configured capacity is not a demonstrated useful maximum. Report erratum: the list marked sorted places 8,135 before 8,134. Both measurements are correct.
 
 [Human-facing Evaluation](https://wumbolabs.dev/evaluations/mistral-small-3-2-24b-instruct-2506/)
 
