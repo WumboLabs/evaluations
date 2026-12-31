@@ -18,6 +18,7 @@
 
 - 2026-12-29 — [Hermes 4 14B: Q4_K_M on R9700 Vulkan (Text Core /2)](../../../../models/hermes-4-14b/events/hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29/)
 - 2026-12-29 — [Text Core Recovery A: four deployments under model-baseline-text/2](../../../../shared-events/text-core-recovery-a-comparison-2026-12-29/)
+- 2026-12-30 — [Seven previously blocked local models evaluated through WELP Text Core](../../../../shared-events/seven-model-text-core-recovery-2026-12-30/)
 
 ## Provenance
 

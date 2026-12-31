@@ -2559,6 +2559,96 @@
         ]
       },
       "context_summary": "Qualification rendered eight prompts from 3,055 to 8,160 tokens. One of eight Practical Context checks passed; five family-A checks failed strict response form despite retrieval and both multi-document checks failed. Configured 16,384 positions is not a demonstrated useful-context maximum."
+    },
+    {
+      "model_id": "loyal-6gb-ptq1-0",
+      "display_name": "Loyal 6GB 27B",
+      "vendor": "LoyalAI / DogukanUrker",
+      "weight": 78,
+      "website_slug": "loyal-6gb-ptq1-0",
+      "website_url": "https://wumbolabs.dev/evaluations/loyal-6gb-ptq1-0/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "capabilities": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "serving-profile": null,
+        "specialized": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "practical-use": null,
+        "context": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "reliability": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30"
+        ],
+        "event_ids": [
+          "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30"
+        ]
+      },
+      "context_summary": "Practical Context 8/8, with 3,052\u20138,170 rendered tokens. Configured capacity is not a demonstrated useful maximum."
+    },
+    {
+      "model_id": "atlantic-lite-4b",
+      "display_name": "Atlantic Lite 4B 1.0",
+      "vendor": "Krummholz AI",
+      "weight": 79,
+      "website_slug": "atlantic-lite-4b",
+      "website_url": "https://wumbolabs.dev/evaluations/atlantic-lite-4b/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "capabilities": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "serving-profile": null,
+        "specialized": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "practical-use": null,
+        "context": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "reliability": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30"
+        ],
+        "event_ids": [
+          "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30"
+        ]
+      },
+      "context_summary": "Practical Context 7/8, with 3,054\u20138,168 rendered tokens. Configured capacity is not a demonstrated useful maximum."
+    },
+    {
+      "model_id": "mistral-small-3.2-24b-instruct-2506",
+      "display_name": "Mistral Small 3.2 24B Instruct 2506",
+      "vendor": "Mistral AI / bartowski",
+      "weight": 80,
+      "website_slug": "mistral-small-3-2-24b-instruct-2506",
+      "website_url": "https://wumbolabs.dev/evaluations/mistral-small-3-2-24b-instruct-2506/",
+      "current_state": {
+        "agent-backend": null,
+        "protocol-development": null,
+        "model-classification": null,
+        "localmaxxing": null,
+        "performance": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "capabilities": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "serving-profile": null,
+        "specialized": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "practical-use": null,
+        "context": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "reliability": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "recommended_profile_id": null,
+        "classification": null,
+        "profile_ids": [
+          "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30"
+        ],
+        "event_ids": [
+          "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
+        ]
+      },
+      "context_summary": "Practical Context 6/8, with 3,054\u20138,160 rendered tokens. Configured capacity is not a demonstrated useful maximum."
     }
   ],
   "profiles": [
@@ -5438,7 +5528,8 @@
       "profile_path": "models/affine-i-9b/profiles/affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29",
       "event_ids": [
         "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
-        "text-core-recovery-a-comparison-2026-12-29"
+        "text-core-recovery-a-comparison-2026-12-29",
+        "seven-model-text-core-recovery-2026-12-30"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -5463,7 +5554,8 @@
       "profile_path": "models/smolswarm-9b/profiles/smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
       "event_ids": [
         "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
-        "text-core-recovery-a-comparison-2026-12-29"
+        "text-core-recovery-a-comparison-2026-12-29",
+        "seven-model-text-core-recovery-2026-12-30"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -5488,7 +5580,8 @@
       "profile_path": "models/atlantic-27b-1.0/profiles/atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29",
       "event_ids": [
         "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
-        "text-core-recovery-a-comparison-2026-12-29"
+        "text-core-recovery-a-comparison-2026-12-29",
+        "seven-model-text-core-recovery-2026-12-30"
       ],
       "publication_provenance": {
         "kind": "native",
@@ -5513,12 +5606,91 @@
       "profile_path": "models/hermes-4-14b/profiles/hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29",
       "event_ids": [
         "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
-        "text-core-recovery-a-comparison-2026-12-29"
+        "text-core-recovery-a-comparison-2026-12-29",
+        "seven-model-text-core-recovery-2026-12-30"
       ],
       "publication_provenance": {
         "kind": "native",
         "published_date": "2026-12-30",
         "note": "Frozen profile a989dd3fc87f2a06e0937a6d665d27519e7cb2769509ee4c75cfb250bf243c51."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "loyal-6gb-ptq1-0",
+      "model_display_name": "Loyal 6GB 27B",
+      "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+      "profile_display_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+      "runtime_family": "PrismML-Eng/llama.cpp (CUDA, explicit-post)",
+      "runtime_version": "Prism explicit-post 751851bfd6e0cb217eadcb5d086b5affc391db66",
+      "artifact": "DogukanUrker/loyal-6gb-PTQ1_0-GGUF; revision 465a0e4947a13f3f5fbd6846e4fe088518c71371; 6,353,893,920 bytes; SHA-256 350af85d2483e14f279d8bbfea94410ee0c0885eccc8be9ffc96e1843daee687",
+      "artifact_precision": "PTQ1_0",
+      "hardware_scope": "RTX 5070 12 GB / CUDA",
+      "deployment_topology": "One 16,384-position slot; 66/66 layers on GPU; FP16 K/V; FlashAttention on; reasoning OFF; batch/ubatch 512/128; text only, no speculation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/loyal-6gb-ptq1-0/profiles/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+      "event_ids": [
+        "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "text-core-recovery-b-comparison-2026-12-30",
+        "seven-model-text-core-recovery-2026-12-30"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "note": "Frozen profile 14a7d69e9a9f7702e64e21b28cc8babb09474d43ca7eea6e826c558803d6609c. DogukanUrker repacked LoyalAI/loyal-6gb from TQ1_0 to PTQ1_0. The generic b0-unknown identifier is not a stock build: this MIT-licensed Prism fork requires the explicit-post Hadamard patch, SHA-256 `82b0070d8c51e2fce57e80295a362ad3a4df66fe2bc95a5f8ae70dd2304ee86d`."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "atlantic-lite-4b",
+      "model_display_name": "Atlantic Lite 4B 1.0",
+      "profile_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+      "profile_display_name": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "runtime_family": "llama.cpp (CUDA)",
+      "runtime_version": "b13735-fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "artifact": "krummholz-ai/Atlantic-Lite-4B-1.0; revision d40559f4fb93e3c3eb94a7b696b84535bc97d14f; 2,741,241,664 bytes; SHA-256 532c329d6c9a350a9d67aa46069397276f2c609e3e676bd1d8ba4d519d7f9773",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "deployment_topology": "One 16,384-position slot; 33/33 layers on GPU; FP16 K/V; FlashAttention off; reasoning ON; batch/ubatch 512/128; text only, no speculation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/atlantic-lite-4b/profiles/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+      "event_ids": [
+        "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "text-core-recovery-b-comparison-2026-12-30",
+        "seven-model-text-core-recovery-2026-12-30"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "note": "Frozen profile ebce3056026a81990a146af091727f02ca9f8491b6470974c29ae65172272b61. Krummholz describes a Qwen3.5-4B derivative with a merged adapter. The conversion pin is not independent evidence of the exact base revision."
+      }
+    },
+    {
+      "schema": "wumbolabs-eval-profile/2",
+      "model_id": "mistral-small-3.2-24b-instruct-2506",
+      "model_display_name": "Mistral Small 3.2 24B Instruct 2506",
+      "profile_id": "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30",
+      "profile_display_name": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan",
+      "runtime_family": "llama.cpp (Vulkan)",
+      "runtime_version": "b13735-fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "artifact": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF; revision b3592d09be469bedab6be51f577824b3b6b76ba1; 14,333,915,264 bytes; SHA-256 80f5bda68f156f12650ca03a0a2dbfae06a215ac41caa773b8631a479f82415e",
+      "artifact_precision": "Q4_K_M",
+      "hardware_scope": "Radeon AI PRO R9700 32 GB / Vulkan",
+      "deployment_topology": "One 16,384-position slot; 41/41 layers on GPU; FP16 K/V; FlashAttention on; reasoning NOT_CONFIGURABLE; batch/ubatch 512/128; text only, no speculation.",
+      "repository": "WumboLabs/evaluations",
+      "current_status": "current",
+      "profile_path": "models/mistral-small-3.2-24b-instruct-2506/profiles/mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30",
+      "event_ids": [
+        "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "text-core-recovery-b-comparison-2026-12-30",
+        "seven-model-text-core-recovery-2026-12-30"
+      ],
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "note": "Frozen profile e13fd93c64a9728971bc114784ef2059ca0883f42f3fcfa6ad7a54734c7bc6d9. Mistral AI model, bartowski conversion. The pinned publisher-compatible Jinja template has SHA-256 `0c47bc5f04d8f1b2bd2642f3a41ec5a782132892e3d11c38a292729681b113ec`. The server removed one terminal LF when exposing it. No tool-ID repair was made."
       }
     }
   ],
@@ -13192,6 +13364,162 @@
         "published_report_sha256": "989cd090ab63f00bdba77c9a14327b8b7198ccac000ac3a5f110e8195636a6e4",
         "note": "Text Core /2 and Advanced Coding /2 only."
       }
+    },
+    {
+      "event_date": "2026-12-30",
+      "record_date": "2026-12-30",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "RTX 5070 12 GB / CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "event_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+      "event_type": "welp-recharacterization",
+      "model_id": "loyal-6gb-ptq1-0",
+      "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+      "slug": "eval-loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+      "event_title": "Loyal 6GB 27B: PTQ1_0 on RTX 5070 12 GB / CUDA (Text Core /2)",
+      "profile_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "50/58 Text Core, 8 failures. Advanced Coding 3/3 and Advanced Long Context 3/3. Reasoning was not eligible for advancement. Both performance workloads complete. No native tool credit.",
+      "authoring": "generated",
+      "event_path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+        "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md",
+        "sha256": "924e34fbcfb1de232c263dea66a5686d49682f4cbddb10b398f48f476c640ffa",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      },
+      "source": {
+        "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/website-publication.json",
+        "sha256": "1fed9508ef5ebeb960bd8aa062dbf117a52c3902eac2e5151675534224be0160",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "campaign": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "924e34fbcfb1de232c263dea66a5686d49682f4cbddb10b398f48f476c640ffa",
+        "note": "WELP v1.11.1, Text Core /2 and earned Advanced sections."
+      }
+    },
+    {
+      "event_date": "2026-12-30",
+      "record_date": "2026-12-30",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "event_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+      "event_type": "welp-recharacterization",
+      "model_id": "atlantic-lite-4b",
+      "profile_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+      "slug": "eval-atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+      "event_title": "Atlantic Lite 4B 1.0: Q4_K_M on RTX 2060 SUPER 8 GB / SM75 CUDA (Text Core /2)",
+      "profile_name": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "48/58 Text Core, 9 failures and one budget-limited result. Advanced Coding 2/3, Advanced Reasoning 2/3 and Advanced Long Context 1/3. Both performance workloads complete. No native tool credit.",
+      "authoring": "generated",
+      "event_path": "models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+        "path": "models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/REPORT.md",
+        "sha256": "a055c0847b2cb880d0c58d97b87dd1807b776d8e55f8288dfc1b9dbf06530249",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      },
+      "source": {
+        "path": "models/atlantic-lite-4b/events/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30/website-publication.json",
+        "sha256": "5d907992c8b6351c03e6395a1f71367f837b0af2b3b3c65a355f7a449eefbe97",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "campaign": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "a055c0847b2cb880d0c58d97b87dd1807b776d8e55f8288dfc1b9dbf06530249",
+        "note": "WELP v1.11.1, Text Core /2 and earned Advanced sections."
+      }
+    },
+    {
+      "event_date": "2026-12-30",
+      "record_date": "2026-12-30",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "Radeon AI PRO R9700 32 GB / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "event_id": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+      "event_type": "welp-recharacterization",
+      "model_id": "mistral-small-3.2-24b-instruct-2506",
+      "profile_id": "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30",
+      "slug": "eval-mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+      "event_title": "Mistral Small 3.2 24B Instruct 2506: Q4_K_M on Radeon AI PRO R9700 32 GB / Vulkan (Text Core /2)",
+      "profile_name": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "39/58 Text Core, 19 failures. Advanced Coding 2/3. Advanced Reasoning and Long Context were not eligible. Both performance workloads complete. No native tool credit.",
+      "authoring": "generated",
+      "event_path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+        "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md"
+      },
+      "body_source": {
+        "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md",
+        "sha256": "018489923d139eb4a4f7156f63962bdbd99d6f0e00f47553e368e4a30466f7cd",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      },
+      "source": {
+        "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/website-publication.json",
+        "sha256": "9478dee8655cddd7ed5c4b2a38b7d12e4ebd45d255db3ef28560148bcc63c069",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "campaign": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+        "report_role": "Public-safe derivative; original scientific evidence governs",
+        "published_report_sha256": "018489923d139eb4a4f7156f63962bdbd99d6f0e00f47553e368e4a30466f7cd",
+        "note": "WELP v1.11.1, Text Core /2 and earned Advanced sections."
+      }
     }
   ],
   "shared_events": [
@@ -13482,6 +13810,154 @@
         "path": "shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md",
         "sha256": "97ca0927bcede6c5b93afb02581bc4413eb55c1e929b43c7b4bcb6bdf3c56ee4",
         "commit": "60b91729d8235b1a83f35592d1caee3882321523"
+      }
+    },
+    {
+      "event_date": "2026-12-30",
+      "record_date": "2026-12-30",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "RTX 5070 / CUDA \u00b7 RTX 2060 SUPER / CUDA \u00b7 R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "slug": "text-core-recovery-b-comparison-2026-12-30",
+      "event_id": "text-core-recovery-b-comparison-2026-12-30",
+      "shared_event_id": "text-core-recovery-b-comparison-2026-12-30",
+      "event_type": "follow-up",
+      "event_title": "Recovery B: coding, context and response costs on three GPUs",
+      "profile_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Loyal passed all three Advanced Coding and Long Context tasks. Atlantic Lite fit in 3.40 GiB sampled baseline occupancy but exhausted one answer budget. Mistral Small missed both structured-output tasks.",
+      "authoring": "hand-authored",
+      "related_model_ids": [
+        "loyal-6gb-ptq1-0",
+        "atlantic-lite-4b",
+        "mistral-small-3.2-24b-instruct-2506"
+      ],
+      "related_profile_ids": [
+        "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+        "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+        "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30"
+      ],
+      "shared_model_notes": {
+        "atlantic-lite-4b": "Atlantic Lite 4B 1.0: 48/58 Text Core; 2/3 Advanced Coding. One baseline result was budget-limited.",
+        "mistral-small-3.2-24b-instruct-2506": "Mistral Small 3.2 24B Instruct 2506: 39/58 Text Core; 2/3 Advanced Coding."
+      },
+      "website_attribution": {
+        "model_id": "loyal-6gb-ptq1-0",
+        "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "report_role": "Comparison of accepted deployments; no additional run.",
+        "campaigns": [
+          "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+          "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+          "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
+        ]
+      },
+      "event_path": "shared-events/text-core-recovery-b-comparison-2026-12-30",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+        "path": "shared-events/text-core-recovery-b-comparison-2026-12-30/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/text-core-recovery-b-comparison-2026-12-30/REPORT.md"
+      },
+      "body_source": {
+        "path": "shared-events/text-core-recovery-b-comparison-2026-12-30/REPORT.md",
+        "sha256": "dd58ffe3e25abd2acd4bbd359e054a944db96fe3a1c3fa5bc1f2879ea2607fad",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+      }
+    },
+    {
+      "event_date": "2026-12-30",
+      "record_date": "2026-12-30",
+      "profile_status": "current",
+      "event_kicker": "HUMAN_ACCEPTED",
+      "hardware": "RTX 5070 / CUDA \u00b7 RTX 2060 SUPER / CUDA \u00b7 R9700 / Vulkan",
+      "evidence_maturity": "CURRENT_WELP",
+      "welp_status": "NOT_ASSIGNED",
+      "publication_state": "published",
+      "slug": "seven-model-text-core-recovery-2026-12-30",
+      "event_id": "seven-model-text-core-recovery-2026-12-30",
+      "shared_event_id": "seven-model-text-core-recovery-2026-12-30",
+      "event_type": "follow-up",
+      "event_title": "Seven previously blocked local models evaluated through WELP Text Core",
+      "profile_name": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA",
+      "evidence_scope": [
+        "capabilities",
+        "reliability",
+        "context",
+        "performance",
+        "specialized"
+      ],
+      "headline": "Two batches, seven deployments, 20 accepted sections and 459 replayed identities. Text Core separated measured language capability from native-tool compatibility.",
+      "authoring": "hand-authored",
+      "related_model_ids": [
+        "affine-i-9b",
+        "smolswarm-9b",
+        "atlantic-27b-1.0",
+        "hermes-4-14b",
+        "loyal-6gb-ptq1-0",
+        "atlantic-lite-4b",
+        "mistral-small-3.2-24b-instruct-2506"
+      ],
+      "related_profile_ids": [
+        "affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29",
+        "smolswarm-9b-rtx5070-cuda-b13810-text2-off-2026-12-29",
+        "atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29",
+        "hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29",
+        "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+        "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+        "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30"
+      ],
+      "shared_model_notes": {
+        "affine-i-9b": "Affine-I-9B: 49/58 Text Core; 2/3 Advanced Coding.",
+        "smolswarm-9b": "SmolSwarm-9B: 46/58 Text Core; 2/3 Advanced Coding.",
+        "atlantic-27b-1.0": "Atlantic 27B 1.0: 55/58 Text Core; 3/3 Advanced Coding.",
+        "hermes-4-14b": "Hermes 4 14B: 39/58 Text Core; 3/3 Advanced Coding.",
+        "loyal-6gb-ptq1-0": "Loyal 6GB 27B: 50/58 Text Core; 3/3 Advanced Coding.",
+        "mistral-small-3.2-24b-instruct-2506": "Mistral Small 3.2 24B Instruct 2506: 39/58 Text Core; 2/3 Advanced Coding."
+      },
+      "website_attribution": {
+        "model_id": "atlantic-lite-4b",
+        "profile_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30"
+      },
+      "publication_provenance": {
+        "kind": "native",
+        "published_date": "2026-12-30",
+        "report_role": "Comparison of accepted deployments; no additional run.",
+        "campaigns": [
+          "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+          "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
+          "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
+          "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
+          "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+          "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+          "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
+        ]
+      },
+      "event_path": "shared-events/seven-model-text-core-recovery-2026-12-30",
+      "canonical_evidence": {
+        "state": "published",
+        "repo": "WumboLabs/evaluations",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+        "path": "shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md",
+        "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md"
+      },
+      "body_source": {
+        "path": "shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md",
+        "sha256": "f28b68a188b18d48fa07f5d2cc869899cd54c2c979eb051b396e528d3c559558",
+        "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
       }
     }
   ],
@@ -14233,6 +14709,11 @@
     "Bonsai upstream artifact identity remains unresolved; its previously published bounded summary is imported without claiming stronger provenance."
   ],
   "website_event_order": [
+    "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+    "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "text-core-recovery-b-comparison-2026-12-30",
+    "seven-model-text-core-recovery-2026-12-30",
     "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
     "smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29",
     "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",

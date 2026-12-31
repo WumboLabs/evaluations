@@ -80,7 +80,10 @@
 | [NVIDIA Nemotron Cascade-3-30B-A3B](models/nemotron-labs-cascade-3-30b-a3b/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemotron-labs-cascade-3-30b-a3b/) |
 | [Ling-3.2-Air](models/ling-3.2-air/) | No model-level classification published | 2 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/ling-3.2-air/) |
 | [Mistral 5 Nano Preview (GSQ-RCO)](models/nemochonk-nano-gsq-rco/) | No model-level classification published | 1 | 1 | [Evaluation](https://wumbolabs.dev/evaluations/nemochonk-nano-gsq-rco/) |
-| [Affine-I-9B](models/affine-i-9b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/affine-i-9b/) |
-| [SmolSwarm-9B](models/smolswarm-9b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/smolswarm-9b/) |
-| [Atlantic 27B 1.0](models/atlantic-27b-1.0/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/atlantic-27b-1-0/) |
-| [Hermes 4 14B](models/hermes-4-14b/) | No model-level classification published | 1 | 2 | [Evaluation](https://wumbolabs.dev/evaluations/hermes-4-14b/) |
+| [Affine-I-9B](models/affine-i-9b/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/affine-i-9b/) |
+| [SmolSwarm-9B](models/smolswarm-9b/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/smolswarm-9b/) |
+| [Atlantic 27B 1.0](models/atlantic-27b-1.0/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/atlantic-27b-1-0/) |
+| [Hermes 4 14B](models/hermes-4-14b/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/hermes-4-14b/) |
+| [Loyal 6GB 27B](models/loyal-6gb-ptq1-0/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/loyal-6gb-ptq1-0/) |
+| [Atlantic Lite 4B 1.0](models/atlantic-lite-4b/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/atlantic-lite-4b/) |
+| [Mistral Small 3.2 24B Instruct 2506](models/mistral-small-3.2-24b-instruct-2506/) | No model-level classification published | 1 | 3 | [Evaluation](https://wumbolabs.dev/evaluations/mistral-small-3-2-24b-instruct-2506/) |

@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-30 — [Seven previously blocked local models evaluated through WELP Text Core](../../shared-events/seven-model-text-core-recovery-2026-12-30/) — NOT_ASSIGNED; [seven-model-text-core-recovery-2026-12-30](../../shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md)
 - 2026-12-29 — [Text Core Recovery A: four deployments under model-baseline-text/2](../../shared-events/text-core-recovery-a-comparison-2026-12-29/) — NOT_ASSIGNED; [text-core-recovery-a-comparison-2026-12-29](../../shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md)
 - 2026-12-29 — [SmolSwarm-9B: Q4_K_M on RTX 5070 (Text Core /2)](events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/) — NOT_ASSIGNED; [smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29](events/smolswarm-9b-rtx5070-cuda-b13810-text2-2026-12-29/REPORT.md)
 

@@ -1,0 +1,30 @@
+{
+  "model_id": "loyal-6gb-ptq1-0",
+  "display_name": "Loyal 6GB 27B",
+  "vendor": "LoyalAI / DogukanUrker",
+  "weight": 78,
+  "website_slug": "loyal-6gb-ptq1-0",
+  "website_url": "https://wumbolabs.dev/evaluations/loyal-6gb-ptq1-0/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "capabilities": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "serving-profile": null,
+    "specialized": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "practical-use": null,
+    "context": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "reliability": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30"
+    ],
+    "event_ids": [
+      "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30"
+    ]
+  },
+  "context_summary": "Practical Context 8/8, with 3,052–8,170 rendered tokens. Configured capacity is not a demonstrated useful maximum."
+}

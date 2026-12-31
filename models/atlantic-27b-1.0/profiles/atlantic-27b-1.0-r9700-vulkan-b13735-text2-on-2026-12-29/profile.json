@@ -15,7 +15,8 @@
   "profile_path": "models/atlantic-27b-1.0/profiles/atlantic-27b-1.0-r9700-vulkan-b13735-text2-on-2026-12-29",
   "event_ids": [
     "atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2",
-    "text-core-recovery-a-comparison-2026-12-29"
+    "text-core-recovery-a-comparison-2026-12-29",
+    "seven-model-text-core-recovery-2026-12-30"
   ],
   "publication_provenance": {
     "kind": "native",

@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-30",
+  "record_date": "2026-12-30",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "RTX 5070 12 GB / CUDA",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+  "event_type": "welp-recharacterization",
+  "model_id": "loyal-6gb-ptq1-0",
+  "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+  "slug": "eval-loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+  "event_title": "Loyal 6GB 27B: PTQ1_0 on RTX 5070 12 GB / CUDA (Text Core /2)",
+  "profile_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "50/58 Text Core, 8 failures. Advanced Coding 3/3 and Advanced Long Context 3/3. Reasoning was not eligible for advancement. Both performance workloads complete. No native tool credit.",
+  "authoring": "generated",
+  "event_path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+    "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/REPORT.md",
+    "sha256": "924e34fbcfb1de232c263dea66a5686d49682f4cbddb10b398f48f476c640ffa",
+    "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+  },
+  "source": {
+    "path": "models/loyal-6gb-ptq1-0/events/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30/website-publication.json",
+    "sha256": "1fed9508ef5ebeb960bd8aa062dbf117a52c3902eac2e5151675534224be0160",
+    "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "campaign": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "924e34fbcfb1de232c263dea66a5686d49682f4cbddb10b398f48f476c640ffa",
+    "note": "WELP v1.11.1, Text Core /2 and earned Advanced sections."
+  }
+}

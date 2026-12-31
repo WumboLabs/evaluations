@@ -15,7 +15,8 @@
   "profile_path": "models/hermes-4-14b/profiles/hermes-4-14b-r9700-vulkan-b13735-text2-off-2026-12-29",
   "event_ids": [
     "hermes-4-14b-q4km-r9700-vulkan-b13735-text2-2026-12-29",
-    "text-core-recovery-a-comparison-2026-12-29"
+    "text-core-recovery-a-comparison-2026-12-29",
+    "seven-model-text-core-recovery-2026-12-30"
   ],
   "publication_provenance": {
     "kind": "native",

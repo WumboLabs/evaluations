@@ -15,7 +15,8 @@
   "profile_path": "models/affine-i-9b/profiles/affine-i-9b-rtx5070-cuda-b13810-text2-on-2026-12-29",
   "event_ids": [
     "affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29",
-    "text-core-recovery-a-comparison-2026-12-29"
+    "text-core-recovery-a-comparison-2026-12-29",
+    "seven-model-text-core-recovery-2026-12-30"
   ],
   "publication_provenance": {
     "kind": "native",

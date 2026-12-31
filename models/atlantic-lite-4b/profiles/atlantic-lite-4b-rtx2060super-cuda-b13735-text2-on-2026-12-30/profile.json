@@ -1,0 +1,26 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "atlantic-lite-4b",
+  "model_display_name": "Atlantic Lite 4B 1.0",
+  "profile_id": "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+  "profile_display_name": "Q4_K_M ON: llama.cpp b13735 / RTX 2060 SUPER 8 GB / SM75 CUDA",
+  "runtime_family": "llama.cpp (CUDA)",
+  "runtime_version": "b13735-fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+  "artifact": "krummholz-ai/Atlantic-Lite-4B-1.0; revision d40559f4fb93e3c3eb94a7b696b84535bc97d14f; 2,741,241,664 bytes; SHA-256 532c329d6c9a350a9d67aa46069397276f2c609e3e676bd1d8ba4d519d7f9773",
+  "artifact_precision": "Q4_K_M",
+  "hardware_scope": "RTX 2060 SUPER 8 GB / SM75 CUDA",
+  "deployment_topology": "One 16,384-position slot; 33/33 layers on GPU; FP16 K/V; FlashAttention off; reasoning ON; batch/ubatch 512/128; text only, no speculation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/atlantic-lite-4b/profiles/atlantic-lite-4b-rtx2060super-cuda-b13735-text2-on-2026-12-30",
+  "event_ids": [
+    "atlantic-lite-4b-rtx2060super-cuda-b13735-text2-2026-12-30",
+    "text-core-recovery-b-comparison-2026-12-30",
+    "seven-model-text-core-recovery-2026-12-30"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "note": "Frozen profile ebce3056026a81990a146af091727f02ca9f8491b6470974c29ae65172272b61. Krummholz describes a Qwen3.5-4B derivative with a merged adapter. The conversion pin is not independent evidence of the exact base revision."
+  }
+}

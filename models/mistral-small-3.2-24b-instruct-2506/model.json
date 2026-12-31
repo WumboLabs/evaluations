@@ -1,0 +1,30 @@
+{
+  "model_id": "mistral-small-3.2-24b-instruct-2506",
+  "display_name": "Mistral Small 3.2 24B Instruct 2506",
+  "vendor": "Mistral AI / bartowski",
+  "weight": 80,
+  "website_slug": "mistral-small-3-2-24b-instruct-2506",
+  "website_url": "https://wumbolabs.dev/evaluations/mistral-small-3-2-24b-instruct-2506/",
+  "current_state": {
+    "agent-backend": null,
+    "protocol-development": null,
+    "model-classification": null,
+    "localmaxxing": null,
+    "performance": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "capabilities": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "serving-profile": null,
+    "specialized": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "practical-use": null,
+    "context": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "reliability": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "recommended_profile_id": null,
+    "classification": null,
+    "profile_ids": [
+      "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30"
+    ],
+    "event_ids": [
+      "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30"
+    ]
+  },
+  "context_summary": "Practical Context 6/8, with 3,054–8,160 rendered tokens. Configured capacity is not a demonstrated useful maximum."
+}

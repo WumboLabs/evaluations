@@ -18,6 +18,7 @@
 
 - 2026-12-29 — [Affine-I-9B: Q4_K_M on RTX 5070 (Text Core /2)](../../../../models/affine-i-9b/events/affine-i-9b-rtx5070-cuda-b13810-text2-2026-12-29/)
 - 2026-12-29 — [Text Core Recovery A: four deployments under model-baseline-text/2](../../../../shared-events/text-core-recovery-a-comparison-2026-12-29/)
+- 2026-12-30 — [Seven previously blocked local models evaluated through WELP Text Core](../../../../shared-events/seven-model-text-core-recovery-2026-12-30/)
 
 ## Provenance
 

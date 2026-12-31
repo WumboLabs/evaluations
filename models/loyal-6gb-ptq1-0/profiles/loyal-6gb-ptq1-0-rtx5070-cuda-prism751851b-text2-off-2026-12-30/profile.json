@@ -1,0 +1,26 @@
+{
+  "schema": "wumbolabs-eval-profile/2",
+  "model_id": "loyal-6gb-ptq1-0",
+  "model_display_name": "Loyal 6GB 27B",
+  "profile_id": "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+  "profile_display_name": "PTQ1_0 OFF: PrismML-Eng/llama.cpp 751851b explicit-post / RTX 5070 12 GB / CUDA",
+  "runtime_family": "PrismML-Eng/llama.cpp (CUDA, explicit-post)",
+  "runtime_version": "Prism explicit-post 751851bfd6e0cb217eadcb5d086b5affc391db66",
+  "artifact": "DogukanUrker/loyal-6gb-PTQ1_0-GGUF; revision 465a0e4947a13f3f5fbd6846e4fe088518c71371; 6,353,893,920 bytes; SHA-256 350af85d2483e14f279d8bbfea94410ee0c0885eccc8be9ffc96e1843daee687",
+  "artifact_precision": "PTQ1_0",
+  "hardware_scope": "RTX 5070 12 GB / CUDA",
+  "deployment_topology": "One 16,384-position slot; 66/66 layers on GPU; FP16 K/V; FlashAttention on; reasoning OFF; batch/ubatch 512/128; text only, no speculation.",
+  "repository": "WumboLabs/evaluations",
+  "current_status": "current",
+  "profile_path": "models/loyal-6gb-ptq1-0/profiles/loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-off-2026-12-30",
+  "event_ids": [
+    "loyal-6gb-ptq1-0-rtx5070-cuda-prism751851b-text2-2026-12-30",
+    "text-core-recovery-b-comparison-2026-12-30",
+    "seven-model-text-core-recovery-2026-12-30"
+  ],
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "note": "Frozen profile 14a7d69e9a9f7702e64e21b28cc8babb09474d43ca7eea6e826c558803d6609c. DogukanUrker repacked LoyalAI/loyal-6gb from TQ1_0 to PTQ1_0. The generic b0-unknown identifier is not a stock build: this MIT-licensed Prism fork requires the explicit-post Hadamard patch, SHA-256 `82b0070d8c51e2fce57e80295a362ad3a4df66fe2bc95a5f8ae70dd2304ee86d`."
+  }
+}

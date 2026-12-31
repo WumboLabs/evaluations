@@ -1,0 +1,52 @@
+{
+  "event_date": "2026-12-30",
+  "record_date": "2026-12-30",
+  "profile_status": "current",
+  "event_kicker": "HUMAN_ACCEPTED",
+  "hardware": "Radeon AI PRO R9700 32 GB / Vulkan",
+  "evidence_maturity": "CURRENT_WELP",
+  "welp_status": "NOT_ASSIGNED",
+  "publication_state": "published",
+  "event_id": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+  "event_type": "welp-recharacterization",
+  "model_id": "mistral-small-3.2-24b-instruct-2506",
+  "profile_id": "mistral-small-3.2-24b-instruct-2506-r9700-vulkan-b13735-text2-not-configurable-2026-12-30",
+  "slug": "eval-mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+  "event_title": "Mistral Small 3.2 24B Instruct 2506: Q4_K_M on Radeon AI PRO R9700 32 GB / Vulkan (Text Core /2)",
+  "profile_name": "Q4_K_M NOT_CONFIGURABLE: llama.cpp b13735 / Radeon AI PRO R9700 32 GB / Vulkan",
+  "evidence_scope": [
+    "capabilities",
+    "reliability",
+    "context",
+    "performance",
+    "specialized"
+  ],
+  "headline": "39/58 Text Core, 19 failures. Advanced Coding 2/3. Advanced Reasoning and Long Context were not eligible. Both performance workloads complete. No native tool credit.",
+  "authoring": "generated",
+  "event_path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+  "canonical_evidence": {
+    "state": "published",
+    "repo": "WumboLabs/evaluations",
+    "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571",
+    "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md",
+    "url": "https://github.com/WumboLabs/evaluations/blob/b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571/models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md"
+  },
+  "body_source": {
+    "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/REPORT.md",
+    "sha256": "018489923d139eb4a4f7156f63962bdbd99d6f0e00f47553e368e4a30466f7cd",
+    "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+  },
+  "source": {
+    "path": "models/mistral-small-3.2-24b-instruct-2506/events/mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30/website-publication.json",
+    "sha256": "9478dee8655cddd7ed5c4b2a38b7d12e4ebd45d255db3ef28560148bcc63c069",
+    "commit": "b2a3b677ed759a87aaefb1a6ff7bfa1cb0363571"
+  },
+  "publication_provenance": {
+    "kind": "native",
+    "published_date": "2026-12-30",
+    "campaign": "mistral-small-3-2-24b-instruct-2506-q4km-r9700-vulkan-b13735-text2-2026-12-30",
+    "report_role": "Public-safe derivative; original scientific evidence governs",
+    "published_report_sha256": "018489923d139eb4a4f7156f63962bdbd99d6f0e00f47553e368e4a30466f7cd",
+    "note": "WELP v1.11.1, Text Core /2 and earned Advanced sections."
+  }
+}

@@ -16,6 +16,7 @@
 
 ## Testing history
 
+- 2026-12-30 — [Seven previously blocked local models evaluated through WELP Text Core](../../shared-events/seven-model-text-core-recovery-2026-12-30/) — NOT_ASSIGNED; [seven-model-text-core-recovery-2026-12-30](../../shared-events/seven-model-text-core-recovery-2026-12-30/REPORT.md)
 - 2026-12-29 — [Text Core Recovery A: four deployments under model-baseline-text/2](../../shared-events/text-core-recovery-a-comparison-2026-12-29/) — NOT_ASSIGNED; [text-core-recovery-a-comparison-2026-12-29](../../shared-events/text-core-recovery-a-comparison-2026-12-29/REPORT.md)
 - 2026-12-29 — [Atlantic 27B 1.0: Q4_K_M on R9700 Vulkan (Text Core /2, -r2)](events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/) — NOT_ASSIGNED; [atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2](events/atlantic-27b-1-0-q4km-r9700-vulkan-b13735-text2-2026-12-29-r2/REPORT.md)
 
