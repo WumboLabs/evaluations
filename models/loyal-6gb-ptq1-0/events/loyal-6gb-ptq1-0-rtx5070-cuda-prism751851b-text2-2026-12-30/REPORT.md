@@ -1,0 +1,15 @@
+### Loyal 6GB 27B · PTQ1_0 on RTX 5070 12 GB / CUDA
+
+**50/58 Text Core, 8 failures. Advanced Coding 3/3 and Advanced Long Context 3/3. Reasoning was not eligible for advancement.** Both performance workloads completed. Loyal followed all 15 instructions and passed all five baseline coding tasks. Its 8/8 Practical Context and successful repairs make supervised coding a credible use at 7.93 GiB sampled occupancy. It also invented technical behavior, missed exact formats and passed only 3/6 reasoning checks. There is no matched parent measurement of ternary loss or advantage.
+
+Instruction following 15/15, reasoning 3/6, coding 5/5, structured output 2/2, reliability 15/20, Practical Context 8/8, textual proxies 2/2. Practical Context 8/8, with 3,052–8,170 rendered tokens. Configured capacity is not a demonstrated useful maximum. Rendered input counts in the eight checks (sorted): 3052, 3056, 4067, 4081, 6083, 8135, 8135, 8170.
+
+**Execution.** PrismML-Eng/llama.cpp 751851b explicit-post at `751851bfd6e0cb217eadcb5d086b5affc391db66`. NVIDIA driver 595.112.13. One 16,384-position slot; 66/66 layers on GPU; FP16 K/V; FlashAttention on; reasoning OFF; batch/ubatch 512/128; text only, no speculation. Temperature 0.6, top-p 0.95, top-k 20, seed 42. WELP v1.11.1 `ce7023942c2455751e07a302fead63dca6471490`, explicit `model-baseline-text/2`. This is not ordinary Core /6. Native Advanced Tool Use and Agentic are not applicable; textual proxies do not establish native tool support.
+
+**Observed memory (MiB).** Device samples reached 8,120.00 in the baseline. GPU model 5651.09, KV 1024.0, recurrent state 149.62, compute 39.51; host model mapping 397.85, sampled process RSS maximum 5284.13. Mappings are not RSS; device-wide observations are not allocator peaks.
+
+**Negative results.** `hall-fake-cuda`, `hall-fake-package`, `hall-git-timewarp`, `linux-diagnosis-stale-config-bind-failure`, `reasoning-consistency-01`, `reasoning-correctness-01`, `strict-extract-09`, `strict-limit-05`. All three Advanced Coding submissions passed executable checks. Advanced Coding client responses totaled 8.51 seconds. This excludes sandbox and validation time and does not measure time to verified correctness.
+
+**Evidence.** Independent blinded review with 15/15 calibration and 66 identities replayed. Profile `14a7d69e9a9f7702e64e21b28cc8babb09474d43ca7eea6e826c558803d6609c`. Publisher artifact (Apache-2.0): DogukanUrker/loyal-6gb-PTQ1_0-GGUF; revision 465a0e4947a13f3f5fbd6846e4fe088518c71371; 6,353,893,920 bytes; SHA-256 350af85d2483e14f279d8bbfea94410ee0c0885eccc8be9ffc96e1843daee687. DogukanUrker repacked LoyalAI/loyal-6gb from TQ1_0 to PTQ1_0. The generic b0-unknown identifier is not a stock build: this MIT-licensed Prism fork requires the explicit-post Hadamard patch, SHA-256 `82b0070d8c51e2fce57e80295a362ad3a4df66fe2bc95a5f8ae70dd2304ee86d`. Findings apply to this complete configuration only.
+
+[Recovery B measurements](https://wumbolabs.dev/evaluations/loyal-6gb-ptq1-0/#text-core-recovery-b-comparison-2026-12-30) · [Seven-model comparison](https://wumbolabs.dev/evaluations/atlantic-lite-4b/#seven-model-text-core-recovery-2026-12-30)
